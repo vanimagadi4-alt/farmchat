@@ -1,0 +1,94 @@
+{
+  "crops": [
+    {
+      "id": "rice",
+      "name": {"en": "Rice (Paddy)", "kn": "ಭತ್ತ (Rice)", "hi": "धान (चावल)"},
+      "season": {"en": "Kharif (Jun–Jul), Rabi (Nov–Dec)", "kn": "ಮುಂಗಾರು (ಜೂನ್–ಜುಲೈ), ಹಿಂಗಾರು (ನವೆಂ–ಡಿಸೆಂ)", "hi": "खरीफ (जून–जुलाई), रबी (नवंबर–दिसंबर)"},
+      "climate": {"en": "20–35°C, humid, high rainfall or assured irrigation", "kn": "20–35°C, ತೇವಾಂಶವುಳ್ಳ ಹವಾಮಾನ, ಉತ್ತಮ ಮಳೆ/ನೀರಾವರಿ", "hi": "20–35°C, गर्म व आर्द्र जलवायु, अच्छी वर्षा या सिंचाई"},
+      "soil": {"en": "Clay / clay-loam soil, water-retentive, pH 5.5–6.5", "kn": "ಜೇಡಿ / ಜೇಡಿ-ಗೋಡು ಮಣ್ಣು, pH 5.5–6.5", "hi": "चिकनी / दोमट मिट्टी जो पानी रोके, pH 5.5–6.5"},
+      "irrigation": {"en": "Maintain 2–5 cm standing water during vegetative phase; drain 10–14 days pre-harvest.", "kn": "ಬೆಳವಣಿಗೆಯ ಹಂತದಲ್ಲಿ 2–5 ಸೆಂ.ಮೀ ನೀರು ನಿಲ್ಲಿಸಿ; ಕೊಯ್ಲಿಗೆ 10–14 ದಿನ ಮುಂಚೆ ಬಸಿಯಿರಿ.", "hi": "बढ़वार में 2–5 सेमी पानी रखें; कटाई से 10–14 दिन पहले पानी निकालें।"},
+      "fertilizer": {"en": "FYM/compost + soil-test-based NPK (split N at basal, tillering & panicle initiation).", "kn": "ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ + ಮಣ್ಣು ಪರೀಕ್ಷೆ ಆಧಾರಿತ NPK ಹಂತ ಹಂತವಾಗಿ.", "hi": "गोबर की खाद + मिट्टी जाँच के अनुसार विभाजित NPK।"}
+    },
+    {
+      "id": "wheat",
+      "name": {"en": "Wheat", "kn": "ಗೋಧಿ (Wheat)", "hi": "गेहूँ"},
+      "season": {"en": "Rabi (Late Oct – Mid Nov)", "kn": "ಹಿಂಗಾರು (ಅಕ್ಟೋಬರ್–ನವೆಂಬರ್)", "hi": "रबी (अक्टूबर अंत – मध्य नवंबर)"},
+      "climate": {"en": "15–25°C cool growing season, sunny ripening", "kn": "15–25°C ತಂಪಾದ ಹವಾಮಾನ", "hi": "15–25°C ठंडी जलवायु, पकते समय धूप"},
+      "soil": {"en": "Well-drained loamy or clay-loam, pH 6.0–7.5", "kn": "ನೀರು ಬಸಿದುಹೋಗುವ ಗೋಡು ಮಣ್ಣು, pH 6.0–7.5", "hi": "अच्छे जल निकास वाली दोमट मिट्टी, pH 6.0–7.5"},
+      "irrigation": {"en": "4–6 irrigations (CRI at 21 days, tillering, jointing, flowering, milk, dough).", "kn": "4–6 ಬಾರಿ (21ನೇ ದಿನ, ಕವಲು, ಹೂವು, ಕಾಳು ಕಟ್ಟುವ ಹಂತ).", "hi": "4–6 सिंचाई (21 दिन CRI, कल्ले, फूल, दूधिया व दाना अवस्था)।"},
+      "fertilizer": {"en": "Compost + balanced NPK; apply nitrogen in 2–3 split doses.", "kn": "ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ + ಸಮತೋಲಿತ NPK (ಸಾರಜನಕ 2–3 ಕಂತು).", "hi": "जैविक खाद + संतुलित NPK (नाइट्रोजन 2–3 किस्तों में)।"}
+    },
+    {
+      "id": "ragi",
+      "name": {"en": "Ragi (Finger Millet)", "kn": "ರಾಗಿ (Ragi)", "hi": "रागी (मड़ुआ)"},
+      "season": {"en": "Kharif (Jun–Aug); Rabi/Summer irrigated", "kn": "ಮುಂಗಾರು (ಜೂನ್–ಆಗಸ್ಟ್)", "hi": "खरीफ (जून–अगस्त); सिंचित रबी"},
+      "climate": {"en": "20–32°C, drought-tolerant", "kn": "20–32°C, ಬರ ಸಹಿಷ್ಣು", "hi": "20–32°C, सूखा सहनशील"},
+      "soil": {"en": "Red loamy / sandy loam, pH 5.0–7.5", "kn": "ಕೆಂಪು ಗೋಡು / ಮರಳು ಮಿಶ್ರಿತ ಮಣ್ಣು, pH 5.0–7.5", "hi": "लाल दोमट / बलुई दोमट, pH 5.0–7.5"},
+      "irrigation": {"en": "Mostly rainfed; irrigate during dry spells at flowering/grain filling.", "kn": "ಮಳೆ ಆಧಾರಿತ; ಹೂವು ಬಿಡುವಾಗ ಒಣಹವೆ ಇದ್ದರೆ ನೀರು ನೀಡಿ.", "hi": "मुख्यतः वर्षा आधारित; फूल व दाना बनते समय नमी दें।"},
+      "fertilizer": {"en": "FYM + moderate NPK as advised by local KVK.", "kn": "ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ + ಮಿತವಾದ NPK.", "hi": "गोबर की खाद + संतुलित NPK।"}
+    },
+    {
+      "id": "maize",
+      "name": {"en": "Maize (Corn)", "kn": "ಮೆಕ್ಕೆಜೋಳ (Maize)", "hi": "मक्का"},
+      "season": {"en": "Kharif, Rabi & Spring", "kn": "ಮುಂಗಾರು, ಹಿಂಗಾರು, ಬೇಸಿಗೆ", "hi": "खरीफ, रबी और बसंत"},
+      "climate": {"en": "21–30°C, warm sunny weather", "kn": "21–30°C, ಬೆಚ್ಚಗಿನ ಬಿಸಿಲು", "hi": "21–30°C, गर्म व धूप वाला मौसम"},
+      "soil": {"en": "Deep fertile well-drained loam, pH 5.8–7.0", "kn": "ಫಲವತ್ತಾದ ಗೋಡು ಮಣ್ಣು, pH 5.8–7.0", "hi": "गहरी उपजाऊ दोमट मिट्टी, pH 5.8–7.0"},
+      "irrigation": {"en": "Critical at knee-high, tasseling, silking & grain filling.", "kn": "ಮೊಳಕಾಲುದ್ದ, ತೆನೆ ಮತ್ತು ಕಾಳು ಕಟ್ಟುವ ಹಂತದಲ್ಲಿ ನೀರು.", "hi": "घुटने तक ऊँचाई, मंजर, सिल्किंग व दाना भरते समय।"},
+      "fertilizer": {"en": "FYM + split nitrogen (basal, knee-high, tasseling) with P & K.", "kn": "ಸಾವಯವ ಗೊಬ್ಬರ + ಹಂತ ಹಂತವಾಗಿ NPK.", "hi": "गोबर खाद + विभाजित नाइट्रोजन, फास्फोरस व पोटाश।"}
+    },
+    {
+      "id": "cotton",
+      "name": {"en": "Cotton", "kn": "ಹತ್ತಿ (Cotton)", "hi": "कपास"},
+      "season": {"en": "Kharif (May–Jul)", "kn": "ಮುಂಗಾರು (ಮೇ–ಜುಲೈ)", "hi": "खरीफ (मई–जुलाई)"},
+      "climate": {"en": "21–30°C, warm, bright sunshine during boll opening", "kn": "21–30°C, ಬೆಚ್ಚಗಿನ ಹವಾಮಾನ", "hi": "21–30°C, टिंडे खुलते समय धूप"},
+      "soil": {"en": "Deep black cotton soil or loam, pH 6.0–8.0", "kn": "ಆಳವಾದ ಕಪ್ಪು ಮಣ್ಣು, pH 6.0–8.0", "hi": "गहरी काली मिट्टी या दोमट, pH 6.0–8.0"},
+      "irrigation": {"en": "Avoid waterlogging; irrigate at squaring, flowering & boll stages.", "kn": "ನೀರು ನಿಲ್ಲದಂತೆ ನೋಡಿ; ಹೂವು ಮತ್ತು ಕಾಯಿ ಹಂತದಲ್ಲಿ ನೀರು.", "hi": "जलभराव से बचें; फूल व टिंडे बनते समय सिंचाई।"},
+      "fertilizer": {"en": "FYM + soil-test NPK; monitor pests with pheromone traps.", "kn": "ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ + NPK; ಮೋಹಕ ಬಲೆ ಬಳಸಿ.", "hi": "जैविक खाद + संतुलित NPK; फेरोमोन ट्रैप लगाएँ।"}
+    },
+    {
+      "id": "tomato",
+      "name": {"en": "Tomato", "kn": "ಟೊಮ್ಯಾಟೊ (Tomato)", "hi": "टमाटर"},
+      "season": {"en": "Nearly year-round in mild climates", "kn": "ಸಮಶೀತೋಷ್ಣ ಪ್ರದೇಶಗಳಲ್ಲಿ ವರ್ಷಪೂರ್ತಿ", "hi": "समशीतोष्ण मौसम में लगभग पूरे वर्ष"},
+      "climate": {"en": "20–28°C, low humidity reduces fungal issues", "kn": "20–28°C, ಕಡಿಮೆ ತೇವಾಂಶ ಉತ್ತಮ", "hi": "20–28°C, मध्यम नमी"},
+      "soil": {"en": "Rich sandy loam, well-drained, pH 6.0–7.0", "kn": "ಫಲವತ್ತಾದ ಮರಳು-ಗೋಡು ಮಣ್ಣು, pH 6.0–7.0", "hi": "उपजाऊ बलुई दोमट, pH 6.0–7.0"},
+      "irrigation": {"en": "Drip every 2–3 days; avoid wetting leaves.", "kn": "2–3 ದಿನಕ್ಕೊಮ್ಮೆ ಹನಿ ನೀರಾವರಿ.", "hi": "हर 2–3 दिन में ड्रिप सिंचाई; पत्ते न भिगोएँ।"},
+      "fertilizer": {"en": "Well-rotted FYM + balanced NPK + calcium/boron if deficient.", "kn": "ಕೊಳೆತ ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ + NPK + ಸೂಕ್ಷ್ಮ ಪೋಷಕಾಂಶ.", "hi": "सड़ी गोबर खाद + संतुलित NPK + कैल्शियम/बोरॉन।"}
+    },
+    {
+      "id": "sugarcane",
+      "name": {"en": "Sugarcane", "kn": "ಕಬ್ಬು (Sugarcane)", "hi": "गन्ना"},
+      "season": {"en": "Spring (Jan–Feb), Autumn (Oct–Nov), Adsali (Jul–Aug)", "kn": "ಜನವರಿ–ಫೆಬ್ರವರಿ, ಅಕ್ಟೋಬರ್–ನವೆಂಬರ್", "hi": "वसंत (जन–फर), शरद (अक्टू–नव), अड़साली"},
+      "climate": {"en": "25–35°C, tropical warm climate", "kn": "25–35°C, ಬೆಚ್ಚಗಿನ ಹವಾಮಾನ", "hi": "25–35°C, गर्म उष्णकटिबंधीय"},
+      "soil": {"en": "Deep fertile loam, pH 6.5–7.5", "kn": "ಆಳವಾದ ಫಲವತ್ತಾದ ಗೋಡು ಮಣ್ಣು, pH 6.5–7.5", "hi": "गहरी उपजाऊ दोमट मिट्टी, pH 6.5–7.5"},
+      "irrigation": {"en": "Furrow or drip irrigation; withhold 3–4 weeks pre-harvest.", "kn": "ಹನಿ/ಸಾಲು ನೀರಾವರಿ; ಕೊಯ್ಲಿಗೆ 3–4 ವಾರ ಮುಂಚೆ ನಿಲ್ಲಿಸಿ.", "hi": "ड्रिप/नाली सिंचाई; कटाई से 3–4 सप्ताह पहले बंद।"},
+      "fertilizer": {"en": "Heavy FYM + split NPK + earthing up + trash mulching.", "kn": "ಹೆಚ್ಚು ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ + NPK + ಮಲ್ಚಿಂಗ್.", "hi": "भरपूर गोबर खाद + विभाजित NPK + मल्चिंग।"}
+    },
+    {
+      "id": "groundnut",
+      "name": {"en": "Groundnut (Peanut)", "kn": "ಶೇಂಗಾ (Groundnut)", "hi": "मूंगफली"},
+      "season": {"en": "Kharif (Jun–Jul), Rabi/Summer (Dec–Jan)", "kn": "ಮುಂಗಾರು (ಜೂನ್–ಜುಲೈ), ಬೇಸಿಗೆ (ಡಿಸೆಂ–ಜನ)", "hi": "खरीफ (जून–जुलाई), गर्मी (दिसंबर–जनवरी)"},
+      "climate": {"en": "22–30°C, sunny with moderate rainfall", "kn": "22–30°C, ಬಿಸಿಲು ಮತ್ತು ಮಿತ ಮಳೆ", "hi": "22–30°C, धूप और मध्यम वर्षा"},
+      "soil": {"en": "Friable sandy loam (easy pegging), pH 6.0–7.0", "kn": "ಸಡಿಲವಾದ ಮರಳು ಮಿಶ್ರಿತ ಗೋಡು ಮಣ್ಣು, pH 6.0–7.0", "hi": "भुरभुरी बलुई दोमट मिट्टी, pH 6.0–7.0"},
+      "irrigation": {"en": "Critical at flowering, pegging, and pod development.", "kn": "ಹೂವು ಮತ್ತು ಕಾಯಿ ಬೆಳೆಯುವ ಹಂತದಲ್ಲಿ ನೀರು ಮುಖ್ಯ.", "hi": "फूल, सुइयाँ बनते और फली विकास में सिंचाई।"},
+      "fertilizer": {"en": "Rhizobium seed treatment + gypsum at flowering + soil-test NPK.", "kn": "ರೈಜೋಬಿಯಂ ಬೀಜೋಪಚಾರ + ಜಿಪ್ಸಮ್ + NPK.", "hi": "राइजोबियम बीजोपचार + जिप्सम + NPK।"}
+    },
+    {
+      "id": "potato",
+      "name": {"en": "Potato", "kn": "ಆಲೂಗಡ್ಡೆ (Potato)", "hi": "आलू"},
+      "season": {"en": "Rabi / Cool season (Oct–Nov)", "kn": "ಹಿಂಗಾರು / ತಂಪಾದ ಹಂಗಾಮು (ಅಕ್ಟೋ–ನವೆಂ)", "hi": "रबी / ठंडा मौसम (अक्टूबर–नवंबर)"},
+      "climate": {"en": "15–22°C ideal for tuber formation", "kn": "15–22°C ಗಡ್ಡೆ ಬೆಳವಣಿಗೆಗೆ ಉತ್ತಮ", "hi": "15–22°C कंद निर्माण के लिए उत्तम"},
+      "soil": {"en": "Loose sandy loam, well-drained, pH 5.5–6.5", "kn": "ಸಡಿಲ ಮರಳು-ಗೋಡು ಮಣ್ಣು, pH 5.5–6.5", "hi": "भुरभुरी बलुई दोमट, pH 5.5–6.5"},
+      "irrigation": {"en": "Light, frequent irrigation; stop 10–15 days before harvest.", "kn": "ಲಘು ನೀರಾವರಿ; ಕೊಯ್ಲಿಗೆ 10–15 ದಿನ ಮುಂಚೆ ನಿಲ್ಲಿಸಿ.", "hi": "हल्की व नियमित सिंचाई; कटाई से 10–15 दिन पहले बंद।"},
+      "fertilizer": {"en": "FYM + balanced NPK + earthing up to protect tubers.", "kn": "ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ + NPK + ಮಣ್ಣು ಏರಿಸುವಿಕೆ.", "hi": "गोबर खाद + NPK + मिट्टी चढ़ाना।"}
+    },
+    {
+      "id": "chilli",
+      "name": {"en": "Chilli", "kn": "ಮೆಣಸಿನಕಾಯಿ (Chilli)", "hi": "मिर्च"},
+      "season": {"en": "Kharif (Jun–Jul), Rabi (Sep–Oct), Summer", "kn": "ಮುಂಗಾರು, ಹಿಂಗಾರು, ಬೇಸಿಗೆ", "hi": "खरीफ, रबी और गर्मी"},
+      "climate": {"en": "20–30°C warm humid weather", "kn": "20–30°C ಬೆಚ್ಚಗಿನ ಹವಾಮಾನ", "hi": "20–30°C गर्म मौसम"},
+      "soil": {"en": "Well-drained loamy soil, rich in humus, pH 6.0–7.0", "kn": "ಫಲವತ್ತಾದ ಗೋಡು ಮಣ್ಣು, pH 6.0–7.0", "hi": "अच्छे जल निकास वाली दोमट मिट्टी, pH 6.0–7.0"},
+      "irrigation": {"en": "Avoid water stress during flowering & fruiting; drip preferred.", "kn": "ಹೂವು ಮತ್ತು ಕಾಯಿ ಹಂತದಲ್ಲಿ ನೀರಿನ ಕೊರತೆಯಾಗದಂತೆ ನೋಡಿ.", "hi": "फूल व फल बनते समय नमी बनाए रखें; ड्रिप बेहतर।"},
+      "fertilizer": {"en": "Compost + balanced NPK + watch for thrips/mites.", "kn": "ಸಾವಯವ ಗೊಬ್ಬರ + NPK + ಕೀಟಗಳ ನಿಗಾ.", "hi": "कम्पोस्ट + संतुलित NPK + थ्रिप्स/माइट्स निगरानी।"}
+    }
+  ]
+}

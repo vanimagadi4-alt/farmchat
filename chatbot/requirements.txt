@@ -1,0 +1,23 @@
+# Core AI / ML & NLP
+scikit-learn>=1.3.0,<1.6.0
+pandas>=2.0.0,<2.3.0
+numpy>=1.24.0,<2.0.0
+nltk>=3.8.1
+joblib>=1.3.0
+
+# Mobile Application UI
+kivy>=2.2.1,<2.4.0
+
+# API & Configuration
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# Visualization & Model Evaluation
+matplotlib>=3.7.0
+
+# Automated Testing
+pytest>=7.4.0,<9.0.0
+
+# Optional Voice Input (install manually if microphone needed)
+# SpeechRecognition>=3.10.0
+# PyAudio>=0.2.14

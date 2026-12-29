@@ -1,0 +1,480 @@
+{
+  "metadata": {
+    "name": "Smart Farming Assistant Multilingual Intent Dataset",
+    "version": "1.1.0",
+    "languages": ["en", "kn", "hi"],
+    "note": "Verified general agricultural guidance suitable for educational and farmer-assistance use. Always consult local KVK / agricultural officers for field-specific diagnosis and scheme updates."
+  },
+  "intents": [
+    {
+      "tag": "greeting",
+      "category": "conversation",
+      "patterns": [
+        "hello", "hi", "hey", "hi there", "hello there", "good morning",
+        "good afternoon", "good evening", "namaste", "namaskara", "hello assistant",
+        "hi smart farming bot", "is anyone there", "start chat", "hey farmer friend",
+        "hello chatbot", "hi friend", "greetings",
+        "ನಮಸ್ಕಾರ", "ನಮಸ್ಕಾರ ಸರ್", "ಹಲೋ", "ಹಲೋ ಮಿತ್ರ", "ಹಾಯ್",
+        "ಶುಭೋದಯ", "ಶುಭ ಮಧ್ಯಾಹ್ನ", "ಶುಭ ಸಂಜೆ", "ನಮಸ್ಕಾರ ಮಿತ್ರ", "ನಮಸ್ತೆ",
+        "नमस्ते", "नमस्ते जी", "नमस्कार", "हेलो", "हेलो दोस्त", "हाय",
+        "सुप्रभात", "शुभ दोपहर", "शुभ संध्या", "राम राम"
+      ],
+      "responses": {
+        "en": "Namaste! Welcome to the Smart Farming Assistant Chatbot. I can help you with crop cultivation, soil management, plant diseases, weather tips, and government schemes. How can I assist you today?",
+        "kn": "ನಮಸ್ಕಾರ! ಸ್ಮಾರ್ಟ್ ಫಾರ್ಮಿಂಗ್ ಅಸಿಸ್ಟೆಂಟ್ ಚಾಟ್‌ಬಾಟ್‌ಗೆ ಸ್ವಾಗತ. ಬೆಳೆ ಬೆಳೆಸುವಿಕೆ, ಮಣ್ಣಿನ ನಿರ್ವಹಣೆ, ಸಸ್ಯ ರೋಗಗಳು, ಹವಾಮಾನ ಮತ್ತು ಸರ್ಕಾರಿ ಯೋಜನೆಗಳ ಬಗ್ಗೆ ನಾನು ನಿಮಗೆ ಸಹಾಯ ಮಾಡಬಲ್ಲೆ. ಇಂದು ನಾನು ಹೇಗೆ ಸಹಾಯ ಮಾಡಲಿ?",
+        "hi": "नमस्ते! स्मार्ट फार्मिंग असिस्टेंट चैटबॉट में आपका स्वागत है। मैं फसल की खेती, मिट्टी प्रबंधन, पौधों की बीमारियों, मौसम की जानकारी और सरकारी योजनाओं में आपकी मदद कर सकता हूँ। आज मैं आपकी क्या सहायता करूँ?"
+      }
+    },
+    {
+      "tag": "goodbye",
+      "category": "conversation",
+      "patterns": [
+        "bye", "bye bye", "goodbye", "see you later", "see you soon", "exit",
+        "quit", "take care", "talk to you later", "good night", "have a nice day",
+        "close chat", "i am leaving", "end conversation", "catch you later",
+        "ವಿದಾಯ", "ಮತ್ತೆ ಸಿಗೋಣ", "ಶುಭ ರಾತ್ರಿ", "ಬೈ", "ಬೈ ಬೈ",
+        "ಹೋಗುತ್ತೇನೆ", "ನಂತರ ಮಾತನಾಡೋಣ", "ಸರಿ ಹೋಗ್ತೀನಿ", "ಚಾಟ್ ಮುಗಿಸಿ",
+        "अलविदा", "फिर मिलेंगे", "बाय", "बाय बाय", "शुभ रात्रि",
+        "चलता हूँ", "बाद में बात करेंगे", "नमस्ते फिर मिलेंगे", "बंद करो"
+      ],
+      "responses": {
+        "en": "Goodbye! Wishing you a healthy and bountiful harvest. Come back anytime you have farming questions.",
+        "kn": "ವಿದಾಯ! ನಿಮಗೆ ಉತ್ತಮ ಮತ್ತು ಸಮೃದ್ಧ ಬೆಳೆ ಸಿಗಲಿ ಎಂದು ಹಾರೈಸುತ್ತೇನೆ. ಕೃಷಿ ಪ್ರಶ್ನೆಗಳಿದ್ದರೆ ಯಾವಾಗ ಬೇಕಾದರೂ ಮತ್ತೆ ಬನ್ನಿ.",
+        "hi": "अलविदा! आपकी फसल स्वस्थ और भरपूर हो। खेती से जुड़ा कोई भी प्रश्न हो तो कभी भी वापस आएँ।"
+      }
+    },
+    {
+      "tag": "thanks",
+      "category": "conversation",
+      "patterns": [
+        "thank you", "thanks", "thanks a lot", "thank you very much", "very helpful",
+        "great help", "appreciate your help", "useful information", "thank you so much",
+        "good answer", "awesome thanks", "nice info thanks", "helpful bot",
+        "ಧನ್ಯವಾದ", "ಧನ್ಯವಾದಗಳು", "ತುಂಬಾ ಧನ್ಯವಾದಗಳು", "ತುಂಬಾ ಸಹಾಯವಾಯಿತು",
+        "ಉಪಯುಕ್ತ ಮಾಹಿತಿ", "ಥ್ಯಾಂಕ್ಸ್", "ಒಳ್ಳೆಯ ಮಾಹಿತಿ", "ಬಹಳ ಉಪಯುಕ್ತ",
+        "धन्यवाद", "बहुत धन्यवाद", "शुक्रिया", "बहुत मदद मिली",
+        "उपयोगी जानकारी", "बहुत बहुत धन्यवाद", "अच्छी जानकारी शुक्रिया", "थैंक्स"
+      ],
+      "responses": {
+        "en": "You are very welcome! I am glad to help. Ask me anytime about crops, soil, diseases, weather, or government schemes.",
+        "kn": "ನಿಮಗೆ ತುಂಬಾ ಸ್ವಾಗತ! ಸಹಾಯ ಮಾಡಲು ಸಂತೋಷವಾಗಿದೆ. ಬೆಳೆ, ಮಣ್ಣು, ರೋಗ, ಹವಾಮಾನ ಅಥವಾ ಸರ್ಕಾರಿ ಯೋಜನೆಗಳ ಬಗ್ಗೆ ಯಾವಾಗ ಬೇಕಾದರೂ ಕೇಳಿ.",
+        "hi": "आपका बहुत-बहुत स्वागत है! आपकी सहायता करके खुशी हुई। फसल, मिट्टी, रोग, मौसम या सरकारी योजनाओं के बारे में कभी भी पूछें।"
+      }
+    },
+    {
+      "tag": "help",
+      "category": "conversation",
+      "patterns": [
+        "help", "help me", "what can you do", "how to use this app", "features",
+        "show me options", "guide me", "what questions can i ask", "menu",
+        "app guide", "list features", "how does this chatbot work",
+        "ಸಹಾಯ", "ನನಗೆ ಸಹಾಯ ಮಾಡಿ", "ನೀವು ಏನು ಮಾಡಬಹುದು", "ಹೇಗೆ ಬಳಸುವುದು",
+        "ಮಾಹಿತಿ ತೋರಿಸಿ", "ಆಪ್ ಬಳಸುವ ವಿಧಾನ", "ಆಯ್ಕೆಗಳನ್ನು ತೋರಿಸಿ", "ಸಹಾಯ ಬೇಕು",
+        "मदद", "मेरी मदद करो", "आप क्या कर सकते हैं", "ऐप कैसे उपयोग करें",
+        "विकल्प दिखाएँ", "सहायता", "कैसे इस्तेमाल करें", "चैटबॉट की सुविधाएँ"
+      ],
+      "responses": {
+        "en": "I can help you with:\n1. Crop guidance (Rice, Wheat, Ragi, Maize, Tomato, Cotton, Sugarcane, etc.)\n2. Soil testing & improvement tips\n3. Plant disease symptoms & prevention\n4. Weather-based farming tips\n5. Government schemes (PM-KISAN, PMFBY, KCC, Soil Health Card)\nTry asking: 'How to grow rice?', 'Tomato leaf blight prevention', or 'Tell me about PM-KISAN'.",
+        "kn": "ನಾನು ನಿಮಗೆ ಇವುಗಳಲ್ಲಿ ಸಹಾಯ ಮಾಡಬಲ್ಲೆ:\n1. ಬೆಳೆ ಮಾರ್ಗದರ್ಶನ (ಭತ್ತ, ಗೋಧಿ, ರಾಗಿ, ಮೆಕ್ಕೆಜೋಳ, ಟೊಮ್ಯಾಟೊ, ಹತ್ತಿ, ಕಬ್ಬು)\n2. ಮಣ್ಣು ಪರೀಕ್ಷೆ ಮತ್ತು ಸುಧಾರಣೆ\n3. ಸಸ್ಯ ರೋಗ ಲಕ್ಷಣಗಳು ಮತ್ತು ತಡೆಗಟ್ಟುವಿಕೆ\n4. ಹವಾಮಾನ ಆಧಾರಿತ ಕೃಷಿ ಸಲಹೆ\n5. ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು (PM-KISAN, PMFBY, KCC, ಮಣ್ಣು ಆರೋಗ್ಯ ಕಾರ್ಡ್)\nಉದಾಹರಣೆಗೆ ಕೇಳಿ: 'ಭತ್ತ ಬೆಳೆಯುವುದು ಹೇಗೆ?' ಅಥವಾ 'PM-KISAN ಮಾಹಿತಿ'.",
+        "hi": "मैं आपकी इन विषयों में मदद कर सकता हूँ:\n1. फसल मार्गदर्शन (धान, गेहूँ, रागी, मक्का, टमाटर, कपास, गन्ना)\n2. मिट्टी की जाँच और सुधार के उपाय\n3. पौधों के रोग के लक्षण और बचाव\n4. मौसम आधारित खेती सलाह\n5. सरकारी योजनाएँ (PM-KISAN, PMFBY, KCC, मृदा स्वास्थ्य कार्ड)\nपूछकर देखें: 'धान की खेती कैसे करें?' या 'PM-KISAN की जानकारी'।"
+      }
+    },
+    {
+      "tag": "crop_rice",
+      "category": "crop",
+      "patterns": [
+        "how to grow rice", "rice cultivation", "paddy farming guide", "best season for paddy",
+        "rice irrigation schedule", "fertilizer for rice crop", "paddy soil requirement",
+        "bhatta cultivation", "how much water does rice need", "rice farming tips",
+        "paddy transplanting guide", "grow paddy crop", "rice yield tips",
+        "ಭತ್ತ ಬೆಳೆಯುವುದು ಹೇಗೆ", "ಭತ್ತದ ಕೃಷಿ ಮಾಹಿತಿ", "ಭತ್ತಕ್ಕೆ ನೀರು ಮತ್ತು ಗೊಬ್ಬರ",
+        "ಭತ್ತ ಬೆಳೆಯುವ ವಿಧಾನ", "ಭತ್ತದ ನಾಟಿ", "ಭತ್ತಕ್ಕೆ ಸೂಕ್ತ ಮಣ್ಣು", "ಭತ್ತದ ಹಂಗಾಮು",
+        "धान की खेती कैसे करें", "चावल उगाने की विधि", "धान में खाद और सिंचाई",
+        "धान की फसल के लिए मौसम", "dhan ki kheti", "धान की रोपाई", "धान के लिए मिट्टी"
+      ],
+      "responses": {
+        "en": "Rice (Paddy) Cultivation Guide:\n- Season: Kharif (June–July) and Rabi (Nov–Dec in irrigated areas).\n- Climate & Soil: Warm, humid climate (20–35°C) with clay or clay-loam soil that holds water well (pH 5.5–6.5).\n- Irrigation: Keep 2–5 cm standing water during transplanting and vegetative growth; drain 10–14 days before harvest.\n- Fertilizer: Apply FYM/compost before puddling and balanced NPK based on soil testing (split nitrogen into basal, tillering, and panicle initiation stages).",
+        "kn": "ಭತ್ತ (Paddy) ಬೆಳೆಯುವ ಮಾರ್ಗದರ್ಶಿ:\n- ಹಂಗಾಮು: ಮುಂಗಾರು (ಜೂನ್–ಜುಲೈ) ಮತ್ತು ನೀರಾವರಿ ಪ್ರದೇಶಗಳಲ್ಲಿ ಹಿಂಗಾರು (ನವೆಂಬರ್–ಡಿಸೆಂಬರ್).\n- ಹವಾಮಾನ ಮತ್ತು ಮಣ್ಣು: ಬೆಚ್ಚಗಿನ ಮತ್ತು ತೇವಾಂಶವುಳ್ಳ ಹವಾಮಾನ (20–35°C), ನೀರು ಹಿಡಿದಿಡುವ ಜೇಡಿ ಅಥವಾ ಜೇಡಿ-ಮರಳು ಮಿಶ್ರಿತ ಮಣ್ಣು (pH 5.5–6.5).\n- ನೀರಾವರಿ: ನಾಟಿ ಮತ್ತು ಬೆಳವಣಿಗೆಯ ಹಂತದಲ್ಲಿ 2–5 ಸೆಂ.ಮೀ ನೀರು ನಿಲ್ಲಿಸಿ; ಕೊಯ್ಲಿಗೆ 10–14 ದಿನ ಮುಂಚೆ ನೀರು ಬಸಿದುಬಿಡಿ.\n- ಗೊಬ್ಬರ: ಭೂಮಿ ಸಿದ್ಧತೆ ವೇಳೆ ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ ಹಾಕಿ; ಮಣ್ಣು ಪರೀಕ್ಷೆಯ ಆಧಾರದಲ್ಲಿ NPK ಗೊಬ್ಬರವನ್ನು ಹಂತ ಹಂತವಾಗಿ ಬಳಸಿ.",
+        "hi": "धान (चावल) की खेती का मार्गदर्शन:\n- मौसम: खरीफ (जून–जुलाई) और सिंचित क्षेत्रों में रबी (नवंबर–दिसंबर)।\n- जलवायु व मिट्टी: गर्म व आर्द्र मौसम (20–35°C) तथा चिकनी या दोमट मिट्टी जो पानी रोक सके (pH 5.5–6.5)।\n- सिंचाई: रोपाई और बढ़वार के समय खेत में 2–5 सेमी पानी रखें; कटाई से 10–14 दिन पहले पानी निकाल दें।\n- उर्वरक: जुताई से पहले गोबर की खाद डालें और मिट्टी जाँच के अनुसार NPK का संतुलित व विभाजित उपयोग करें।"
+      }
+    },
+    {
+      "tag": "crop_wheat",
+      "category": "crop",
+      "patterns": [
+        "how to grow wheat", "wheat cultivation", "wheat farming tips", "best time to sow wheat",
+        "wheat irrigation stages", "fertilizer for wheat", "gehu ki kheti", "rabi wheat crop",
+        "wheat soil requirement", "wheat yield improvement", "wheat sowing guide", "grow wheat",
+        "ಗೋಧಿ ಬೆಳೆಯುವುದು ಹೇಗೆ", "ಗೋಧಿ ಕೃಷಿ ಮಾಹಿತಿ", "ಗೋಧಿಗೆ ನೀರಾವರಿ ಮತ್ತು ಗೊಬ್ಬರ",
+        "ಗೋಧಿ ಬಿತ್ತನೆ ಸಮಯ", "ಗೋಧಿ ಬೆಳೆ ವಿಧಾನ", "ಗೋಧಿಗೆ ಸೂಕ್ತ ಮಣ್ಣು",
+        "गेहूँ की खेती कैसे करें", "गेहूँ बोने का सही समय", "गेहूँ में सिंचाई कब करें",
+        "गेहूँ की फसल में खाद", "गेहूँ उगाने का तरीका", "गेहूँ के लिए मिट्टी"
+      ],
+      "responses": {
+        "en": "Wheat Cultivation Guide:\n- Season: Rabi (optimal sowing: late October to mid-November).\n- Climate & Soil: Cool growing weather (15–25°C) and well-drained loamy or clay-loam soil (pH 6.0–7.5).\n- Irrigation: Key stages are CRI (21 days after sowing), tillering, late jointing, flowering, milking, and dough stage (about 4–6 irrigations).\n- Fertilizer: Mix compost before sowing and apply NPK based on soil test results; give nitrogen in 2–3 split doses.",
+        "kn": "ಗೋಧಿ ಬೆಳೆಯುವ ಮಾರ್ಗದರ್ಶಿ:\n- ಹಂಗಾಮು: ಹಿಂಗಾರು (ಅಕ್ಟೋಬರ್ ಕೊನೆಯಿಂದ ನವೆಂಬರ್ ಮಧ್ಯದವರೆಗೆ).\n- ಹವಾಮಾನ ಮತ್ತು ಮಣ್ಣು: ತಂಪಾದ ಹವಾಮಾನ (15–25°C), ಉತ್ತಮ ನೀರು ಬಸಿದುಹೋಗುವ ಗೋಡು ಮಣ್ಣು (pH 6.0–7.5).\n- ನೀರಾವರಿ: ಬಿತ್ತನೆಯ 21 ದಿನಗಳ ನಂತರ (CRI ಹಂತ), ಕವಲೊಡೆಯುವ, ಹೂವು ಬಿಡುವ ಮತ್ತು ಕಾಳು ಕಟ್ಟುವ ಹಂತಗಳಲ್ಲಿ ನೀರು ಕೊಡಿ (4–6 ಬಾರಿ).\n- ಗೊಬ್ಬರ: ಸಾವಯವ ಗೊಬ್ಬರ ಮತ್ತು ಮಣ್ಣು ಪರೀಕ್ಷೆ ಆಧಾರಿತ NPK ಬಳಸಿ.",
+        "hi": "गेहूँ की खेती का मार्गदर्शन:\n- मौसम: रबी (बुवाई का उत्तम समय: अक्टूबर अंत से मध्य नवंबर)।\n- जलवायु व मिट्टी: ठंडा मौसम (15–25°C) और अच्छे जल निकास वाली दोमट मिट्टी (pH 6.0–7.5)।\n- सिंचाई: मुख्य अवस्थाएँ—CRI (21 दिन), कल्ले निकलना, गाँठ बनना, फूल आना, दूधिया और दाना पकने की अवस्था (4–6 सिंचाई)।\n- उर्वरक: बुवाई से पहले जैविक खाद और मिट्टी जाँच के अनुसार NPK दें; नाइट्रोजन 2–3 किस्तों में डालें।"
+      }
+    },
+    {
+      "tag": "crop_ragi",
+      "category": "crop",
+      "patterns": [
+        "how to grow ragi", "ragi cultivation", "finger millet farming", "ragi crop guide",
+        "ragi in karnataka", "best soil for ragi", "ragi fertilizer and water", "millet farming",
+        "grow finger millet", "ragi sowing season", "ragi irrigation",
+        "ರಾಗಿ ಬೆಳೆಯುವುದು ಹೇಗೆ", "ರಾಗಿ ಕೃಷಿ ಮಾಹಿತಿ", "ರಾಗಿ ಬೆಳೆ ವಿಧಾನ",
+        "ರಾಗಿಗೆ ಗೊಬ್ಬರ", "ರಾಗಿ ಬಿತ್ತನೆ", "ರಾಗಿಗೆ ನೀರು", "ರಾಗಿ ಕೃಷಿ",
+        "रागी की खेती कैसे करें", "मड़ुआ खेती", "रागी उगाने की जानकारी",
+        "मिलेट खेती", "रागी की बुवाई", "रागी में खाद"
+      ],
+      "responses": {
+        "en": "Ragi (Finger Millet) Cultivation Guide:\n- Season: Mainly Kharif (June–August), also Rabi/Summer with irrigation.\n- Climate & Soil: Drought-tolerant crop thriving in 20–32°C; grows well in red loamy, sandy loam, and light soils (pH 5.0–7.5).\n- Irrigation: Rainfed in Kharif; provide protective irrigation during flowering and grain filling if dry spells occur.\n- Fertilizer: Apply FYM/compost before sowing and moderate NPK as recommended by your local agricultural university/KVK.",
+        "kn": "ರಾಗಿ ಬೆಳೆಯುವ ಮಾರ್ಗದರ್ಶಿ:\n- ಹಂಗಾಮು: ಮುಖ್ಯವಾಗಿ ಮುಂಗಾರು (ಜೂನ್–ಆಗಸ್ಟ್), ನೀರಾವರಿಯಲ್ಲಿ ಹಿಂಗಾರು/ಬೇಸಿಗೆಯಲ್ಲೂ ಬೆಳೆಯಬಹುದು.\n- ಹವಾಮಾನ ಮತ್ತು ಮಣ್ಣು: ಬರ ಸಹಿಷ್ಣು ಬೆಳೆ (20–32°C). ಕೆಂಪು ಗೋಡು ಮತ್ತು ಮರಳು ಮಿಶ್ರಿತ ಮಣ್ಣು ಉತ್ತಮ (pH 5.0–7.5).\n- ನೀರಾವರಿ: ಮುಂಗಾರಿನಲ್ಲಿ ಮಳೆ ಆಧಾರಿತ; ಹೂವು ಬಿಡುವ ಮತ್ತು ಕಾಳು ಕಟ್ಟುವ ಸಮಯದಲ್ಲಿ ಒಣಹವೆ ಇದ್ದರೆ ರಕ್ಷಣಾತ್ಮಕ ನೀರು ನೀಡಿ.\n- ಗೊಬ್ಬರ: ಬಿತ್ತನೆಗೆ ಮುನ್ನ ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ ಮತ್ತು ಸ್ಥಳೀಯ ಕೃಷಿ ಕೇಂದ್ರದ ಸಲಹೆಯಂತೆ NPK ಬಳಸಿ.",
+        "hi": "रागी (मड़ुआ / फिंगर मिलेट) की खेती:\n- मौसम: मुख्यतः खरीफ (जून–अगस्त), सिंचित क्षेत्रों में रबी/गर्मी में भी।\n- जलवायु व मिट्टी: सूखा सहने वाली फसल (20–32°C); लाल दोमट व हल्की मिट्टी उपयुक्त (pH 5.0–7.5)।\n- सिंचाई: खरीफ में वर्षा आधारित; सूखा पड़ने पर फूल व दाना बनते समय हल्की सिंचाई करें।\n- उर्वरक: बुवाई से पहले गोबर की खाद व कृषि विज्ञान केंद्र की सलाह अनुसार संतुलित NPK दें।"
+      }
+    },
+    {
+      "tag": "crop_maize",
+      "category": "crop",
+      "patterns": [
+        "how to grow maize", "maize cultivation", "corn farming guide", "makka ki kheti",
+        "maize fertilizer schedule", "irrigation for corn", "maize sowing season",
+        "corn cultivation tips", "grow maize crop", "maize soil requirement",
+        "ಮೆಕ್ಕೆಜೋಳ ಬೆಳೆಯುವುದು ಹೇಗೆ", "ಮೆಕ್ಕೆಜೋಳ ಕೃಷಿ", "ಜೋಳ ಬೆಳೆಯುವ ಮಾಹಿತಿ",
+        "ಮೆಕ್ಕೆಜೋಳಕ್ಕೆ ಗೊಬ್ಬರ", "ಮೆಕ್ಕೆಜೋಳ ನೀರಾವರಿ", "ಮೆಕ್ಕೆಜೋಳ ಬಿತ್ತನೆ",
+        "मक्का की खेती कैसे करें", "मक्का उगाने की विधि", "मक्का में खाद और पानी",
+        "मक्का बोने का समय", "मक्का की सिंचाई", "मक्का फसल जानकारी"
+      ],
+      "responses": {
+        "en": "Maize (Corn) Cultivation Guide:\n- Season: Kharif (June–July), Rabi (Oct–Nov), and Spring/Summer.\n- Climate & Soil: 21–30°C in deep, fertile, well-drained sandy loam to clay-loam soil (pH 5.8–7.0). Avoid waterlogging.\n- Irrigation: Critical stages are knee-high, tasseling, silking, and grain filling.\n- Fertilizer: Incorporate compost at land preparation and apply NPK in split doses (nitrogen at sowing, knee-high, and tasseling stages).",
+        "kn": "ಮೆಕ್ಕೆಜೋಳ ಬೆಳೆಯುವ ಮಾರ್ಗದರ್ಶಿ:\n- ಹಂಗಾಮು: ಮುಂಗಾರು (ಜೂನ್–ಜುಲೈ), ಹಿಂಗಾರು (ಅಕ್ಟೋಬರ್–ನವೆಂಬರ್) ಮತ್ತು ಬೇಸಿಗೆ.\n- ಹವಾಮಾನ ಮತ್ತು ಮಣ್ಣು: 21–30°C, ನೀರು ನಿಲ್ಲದ ಫಲವತ್ತಾದ ಗೋಡು ಮಣ್ಣು (pH 5.8–7.0).\n- ನೀರಾವರಿ: ಮೊಳಕಾಲುದ್ದ ಹಂತ, ತೆನೆ ಬರುವ ಮತ್ತು ಕಾಳು ಕಟ್ಟುವ ಹಂತಗಳಲ್ಲಿ ನೀರು ಬಹಳ ಮುಖ್ಯ.\n- ಗೊಬ್ಬರ: ಸಾವಯವ ಗೊಬ್ಬರ ಮತ್ತು NPK ಗೊಬ್ಬರವನ್ನು ಹಂತ ಹಂತವಾಗಿ (ಬಿತ್ತನೆ, ಮೊಳಕಾಲುದ್ದ, ತೆನೆ ಹಂತ) ನೀಡಿ.",
+        "hi": "मक्का की खेती का मार्गदर्शन:\n- मौसम: खरीफ (जून–जुलाई), रबी (अक्टूबर–नवंबर) और बसंत/गर्मी।\n- जलवायु व मिट्टी: 21–30°C तापमान और अच्छे जल निकास वाली उपजाऊ दोमट मिट्टी (pH 5.8–7.0)। जलभराव से बचें।\n- सिंचाई: घुटने तक ऊँचाई, मंजर आने, सिल्किंग और दाना भरने की अवस्था सबसे महत्वपूर्ण हैं।\n- उर्वरक: खेत तैयारी में जैविक खाद और नाइट्रोजन को 2–3 बार में विभाजित कर दें।"
+      }
+    },
+    {
+      "tag": "crop_tomato",
+      "category": "crop",
+      "patterns": [
+        "how to grow tomato", "tomato cultivation", "tomato farming tips", "tomato plant care",
+        "tamatar ki kheti", "tomato soil and water", "fertilizer for tomato", "tomato staking",
+        "tomato seedling transplanting", "grow tomatoes at farm", "tomato irrigation",
+        "ಟೊಮ್ಯಾಟೊ ಬೆಳೆಯುವುದು ಹೇಗೆ", "ಟೊಮ್ಯಾಟೊ ಕೃಷಿ ಮಾಹಿತಿ", "ಟೊಮ್ಯಾಟೊ ಗಿಡದ ಆರೈಕೆ",
+        "ಟೊಮ್ಯಾಟೊ ನಾಟಿ", "ಟೊಮ್ಯಾಟೊಗೆ ಗೊಬ್ಬರ", "ಟೊಮ್ಯಾಟೊ ನೀರಾವರಿ",
+        "टमाटर की खेती कैसे करें", "टमाटर उगाने की विधि", "टमाटर में खाद और सिंचाई",
+        "टमाटर के पौधे की देखभाल", "टमाटर की रोपाई", "टमाटर के लिए मिट्टी"
+      ],
+      "responses": {
+        "en": "Tomato Cultivation Guide:\n- Season: Grown nearly year-round in mild climates; transplant seedlings at 25–30 days old.\n- Climate & Soil: 20–28°C, rich well-drained sandy loam soil (pH 6.0–7.0).\n- Care & Irrigation: Provide stakes for support and mulch to conserve moisture. Drip irrigation every 2–3 days (avoid wetting leaves to reduce fungal disease).\n- Fertilizer: Add well-rotted compost + balanced NPK and calcium/micronutrients if soil test shows deficiency.",
+        "kn": "ಟೊಮ್ಯಾಟೊ ಬೆಳೆಯುವ ಮಾರ್ಗದರ್ಶಿ:\n- ಹಂಗಾಮು: ಸಮಶೀತೋಷ್ಣ ಪ್ರದೇಶಗಳಲ್ಲಿ ವರ್ಷಪೂರ್ತಿ ಬೆಳೆಯಬಹುದು; 25–30 ದಿನಗಳ ಸಸಿಗಳನ್ನು ನಾಟಿ ಮಾಡಿ.\n- ಹವಾಮಾನ ಮತ್ತು ಮಣ್ಣು: 20–28°C, ನೀರು ಬಸಿದುಹೋಗುವ ಮರಳು ಮಿಶ್ರಿತ ಗೋಡು ಮಣ್ಣು (pH 6.0–7.0).\n- ನೀರಾವರಿ ಮತ್ತು ಆರೈಕೆ: ಆಧಾರಕ್ಕೆ ಕೋಲು (staking) ಮತ್ತು ಹನಿ ನೀರಾವರಿ ಉತ್ತಮ; ಎಲೆಗಳು ಒದ್ದೆಯಾಗದಂತೆ ನೋಡಿಕೊಳ್ಳಿ.\n- ಗೊಬ್ಬರ: ಚೆನ್ನಾಗಿ ಕೊಳೆತ ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ ಮತ್ತು ಮಣ್ಣು ಪರೀಕ್ಷೆಯಂತೆ NPK/ಸೂಕ್ಷ್ಮ ಪೋಷಕಾಂಶ ನೀಡಿ.",
+        "hi": "टमाटर की खेती का मार्गदर्शन:\n- मौसम: समशीतोष्ण क्षेत्रों में लगभग पूरे वर्ष; 25–30 दिन की पौध की रोपाई करें।\n- जलवायु व मिट्टी: 20–28°C, अच्छे जल निकास वाली उपजाऊ बलुई दोमट मिट्टी (pH 6.0–7.0)।\n- सिंचाई व देखभाल: पौधों को सहारा (स्टेकिंग) दें और टपक सिंचाई अपनाएँ; पत्तियों को भीगने से बचाएँ।\n- उर्वरक: सड़ी गोबर की खाद व संतुलित NPK तथा जाँच के अनुसार सूक्ष्म पोषक तत्व दें।"
+      }
+    },
+    {
+      "tag": "crop_cotton",
+      "category": "crop",
+      "patterns": [
+        "how to grow cotton", "cotton cultivation", "cotton farming guide", "kapas ki kheti",
+        "black soil for cotton", "cotton crop care", "cotton irrigation", "cotton fertilizer",
+        "cotton season", "grow cotton plant", "cotton farming tips",
+        "ಹತ್ತಿ ಬೆಳೆಯುವುದು ಹೇಗೆ", "ಹತ್ತಿ ಕೃಷಿ ಮಾಹಿತಿ", "ಕಪ್ಪು ಮಣ್ಣಿನಲ್ಲಿ ಹತ್ತಿ",
+        "ಹತ್ತಿಗೆ ಗೊಬ್ಬರ", "ಹತ್ತಿ ನೀರಾವರಿ", "ಹತ್ತಿ ಬೆಳೆ ವಿಧಾನ",
+        "कपास की खेती कैसे करें", "कपास उगाने का तरीका", "कपास की फसल में खाद",
+        "कपास के लिए काली मिट्टी", "कपास में सिंचाई", "कपास की खेती"
+      ],
+      "responses": {
+        "en": "Cotton Cultivation Guide:\n- Season: Mainly Kharif (May–July depending on monsoon onset).\n- Climate & Soil: Warm weather (21–30°C) with deep black cotton soil or well-drained loam (pH 6.0–8.0).\n- Irrigation: Avoid waterlogging; critical stages are squaring, flowering, and boll development.\n- Fertilizer & Care: Use FYM and soil-test-based NPK; monitor regularly for bollworms and sucking pests using pheromone traps.",
+        "kn": "ಹತ್ತಿ ಬೆಳೆಯುವ ಮಾರ್ಗದರ್ಶಿ:\n- ಹಂಗಾಮು: ಮುಖ್ಯವಾಗಿ ಮುಂಗಾರು (ಮೇ–ಜುಲೈ).\n- ಹವಾಮಾನ ಮತ್ತು ಮಣ್ಣು: ಬೆಚ್ಚಗಿನ ಹವಾಮಾನ (21–30°C), ಆಳವಾದ ಕಪ್ಪು ಮಣ್ಣು ಅಥವಾ ಗೋಡು ಮಣ್ಣು (pH 6.0–8.0).\n- ನೀರಾವರಿ: ನೀರು ನಿಲ್ಲದಂತೆ ನೋಡಿಕೊಳ್ಳಿ; ಹೂವು ಮತ್ತು ಕಾಯಿ ಕಟ್ಟುವ ಹಂತದಲ್ಲಿ ತೇವಾಂಶ ಅಗತ್ಯ.\n- ಗೊಬ್ಬರ ಮತ್ತು ರಕ್ಷಣೆ: ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ ಹಾಗೂ NPK ನೀಡಿ; ಕೀಟಗಳ ನಿಯಂತ್ರಣಕ್ಕೆ ಮೋಹಕ ಬಲೆಗಳನ್ನು ಬಳಸಿ.",
+        "hi": "कपास की खेती का मार्गदर्शन:\n- मौसम: मुख्यतः खरीफ (मई–जुलाई)।\n- जलवायु व मिट्टी: गर्म मौसम (21–30°C), गहरी काली मिट्टी या अच्छे जल निकास वाली दोमट मिट्टी (pH 6.0–8.0)।\n- सिंचाई: जलभराव न होने दें; कली, फूल और टिंडे बनते समय सिंचाई जरूरी है।\n- उर्वरक व सुरक्षा: जैविक खाद व संतुलित NPK दें; कीट निगरानी हेतु फेरोमोन ट्रैप का उपयोग करें।"
+      }
+    },
+    {
+      "tag": "crop_sugarcane",
+      "category": "crop",
+      "patterns": [
+        "how to grow sugarcane", "sugarcane cultivation", "ganna ki kheti", "sugarcane farming",
+        "sugarcane irrigation and fertilizer", "best soil for sugarcane", "sugarcane tips",
+        "sugarcane planting season", "sugarcane crop guide", "sugarcane mulching", "sugarcane farming guide",
+        "ಕಬ್ಬು ಬೆಳೆಯುವುದು ಹೇಗೆ", "ಕಬ್ಬು ಕೃಷಿ ಮಾಹಿತಿ", "ಕಬ್ಬಿಗೆ ನೀರು ಮತ್ತು ಗೊಬ್ಬರ",
+        "ಕಬ್ಬು ನಾಟಿ ವಿಧಾನ", "ಕಬ್ಬು ಬೆಳೆ", "ಕಬ್ಬಿಗೆ ಮಣ್ಣು",
+        "गन्ने की खेती कैसे करें", "गन्ना उगाने की विधि", "गन्ने में खाद और सिंचाई",
+        "गन्ने की बुवाई", "गन्ने की फसल", "गन्ने के लिए मिट्टी"
+      ],
+      "responses": {
+        "en": "Sugarcane Cultivation Guide:\n- Planting: Jan–Feb (Spring), Oct–Nov (Autumn), or July–Aug (Adsali).\n- Climate & Soil: Deep, fertile, well-drained loam (pH 6.5–7.5) and warm tropical climate (25–35°C).\n- Irrigation: Regular moisture via furrow or drip irrigation; reduce water 3–4 weeks before harvest.\n- Fertilizer & Practices: Add heavy compost/FYM, balanced NPK in split doses, earthing up, and trash mulching to retain soil moisture.",
+        "kn": "ಕಬ್ಬು ಬೆಳೆಯುವ ಮಾರ್ಗದರ್ಶಿ:\n- ನಾಟಿ: ಜನವರಿ–ಫೆಬ್ರವರಿ, ಅಕ್ಟೋಬರ್–ನವೆಂಬರ್ ಅಥವಾ ಜುಲೈ–ಆಗಸ್ಟ್.\n- ಹವಾಮಾನ ಮತ್ತು ಮಣ್ಣು: ಬೆಚ್ಚಗಿನ ಹವಾಮಾನ (25–35°C), ಆಳವಾದ ಫಲವತ್ತಾದ ಗೋಡು ಮಣ್ಣು (pH 6.5–7.5).\n- ನೀರಾವರಿ: ಹನಿ ಅಥವಾ ಸಾಲು ನೀರಾವರಿ ಉತ್ತಮ; ಕೊಯ್ಲಿಗೆ 3–4 ವಾರ ಮುಂಚೆ ನೀರು ಕಡಿಮೆ ಮಾಡಿ.\n- ಗೊಬ್ಬರ: ಹೆಚ್ಚು ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ, ಹಂತ ಹಂತವಾಗಿ NPK ಮತ್ತು ತೇವಾಂಶ ಕಾಪಾಡಲು ಹೊದಿಕೆ (mulching) ಮಾಡಿ.",
+        "hi": "गन्ने की खेती का मार्गदर्शन:\n- बुवाई: जनवरी–फरवरी (वसंत), अक्टूबर–नवंबर (शरद) या जुलाई–अगस्त।\n- जलवायु व मिट्टी: गर्म जलवायु (25–35°C), गहरी उपजाऊ दोमट मिट्टी (pH 6.5–7.5)।\n- सिंचाई: टपक या नाली सिंचाई अपनाएँ; कटाई से 3–4 सप्ताह पहले पानी बंद करें।\n- उर्वरक व देखभाल: भरपूर जैविक खाद, विभाजित NPK, मिट्टी चढ़ाना और नमी हेतु मल्चिंग करें।"
+      }
+    },
+    {
+      "tag": "crop_general",
+      "category": "crop",
+      "patterns": [
+        "which crop should i grow", "best crop for my farm", "crop cultivation advice",
+        "seasonal crops", "kharif crops", "rabi crops", "zaid crops", "crop rotation",
+        "crop selection tips", "suggest crops to grow", "farming advice", "what crops grow in monsoon",
+        "ಯಾವ ಬೆಳೆ ಬೆಳೆಯಬೇಕು", "ಬೆಳೆ ಮಾರ್ಗದರ್ಶನ", "ಮುಂಗಾರು ಬೆಳೆಗಳು",
+        "ಹಿಂಗಾರು ಬೆಳೆಗಳು", "ಬೆಳೆ ಪರಿವರ್ತನೆ", "ಕೃಷಿ ಸಲಹೆ", "ಬೆಳೆ ಆಯ್ಕೆ",
+        "कौन सी फसल उगाएँ", "फसल मार्गदर्शन", "खरीफ फसलें",
+        "रबी फसलें", "फसल चक्र", "जायद फसलें", "फसल चुनाव की सलाह"
+      ],
+      "responses": {
+        "en": "Choosing the right crop depends on season, soil, and water:\n- Kharif (Monsoon: June–Oct): Rice, Ragi, Maize, Cotton, Groundnut, Tur.\n- Rabi (Winter: Oct–March): Wheat, Bengal gram, Mustard, Onion, Sunflower.\n- Summer/Zaid: Watermelon, Cucumber, Green gram, Vegetables.\nPractice crop rotation (e.g., cereals followed by legumes) to maintain soil fertility. Open the 'Crop Guidance' screen for detailed cards!",
+        "kn": "ಸರಿಯಾದ ಬೆಳೆ ಆಯ್ಕೆ ಹಂಗಾಮು, ಮಣ್ಣು ಮತ್ತು ನೀರನ್ನು ಅವಲಂಬಿಸಿದೆ:\n- ಮುಂಗಾರು (ಜೂನ್–ಅಕ್ಟೋಬರ್): ಭತ್ತ, ರಾಗಿ, ಮೆಕ್ಕೆಜೋಳ, ಹತ್ತಿ, ಶೇಂಗಾ, ತೊಗರಿ.\n- ಹಿಂಗಾರು (ಅಕ್ಟೋಬರ್–ಮಾರ್ಚ್): ಗೋಧಿ, ಕಡಲೆ, ಸಾಸಿವೆ, ಈರುಳ್ಳಿ, ಸೂರ್ಯಕಾಂತಿ.\n- ಬೇಸಿಗೆ: ಕಲ್ಲಂಗಡಿ, ಸೌತೆಕಾಯಿ, ಹೆಸರು, ತರಕಾರಿಗಳು.\nಮಣ್ಣಿನ ಫಲವತ್ತತೆಗಾಗಿ ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ. ಹೆಚ್ಚಿನ ವಿವರಗಳಿಗಾಗಿ 'ಬೆಳೆ ಮಾರ್ಗದರ್ಶನ' ಪರದೆಯನ್ನು ತೆರೆಯಿರಿ.",
+        "hi": "सही फसल का चुनाव मौसम, मिट्टी और पानी पर निर्भर करता है:\n- खरीफ (जून–अक्टूबर): धान, रागी, मक्का, कपास, मूंगफली, अरहर।\n- रबी (अक्टूबर–मार्च): गेहूँ, चना, सरसों, प्याज, सूरजमुखी।\n- जायद/गर्मी: तरबूज, खीरा, मूंग, सब्जियाँ।\nमिट्टी की उर्वरता के लिए फसल चक्र अपनाएँ। विस्तृत जानकारी हेतु 'फसल मार्गदर्शन' स्क्रीन देखें!"
+      }
+    },
+    {
+      "tag": "irrigation_guidance",
+      "category": "crop",
+      "patterns": [
+        "irrigation tips", "drip irrigation", "how often to water crops", "save water in farming",
+        "sprinkler irrigation", "best irrigation method", "watering schedule", "water management",
+        "micro irrigation benefits", "when to irrigate crops", "irrigation advice",
+        "ನೀರಾವರಿ ಸಲಹೆ", "ಹನಿ ನೀರಾವರಿ", "ಬೆಳೆಗೆ ಎಷ್ಟು ನೀರು ಕೊಡಬೇಕು",
+        "ನೀರು ಉಳಿತಾಯ", "ತುಂತುರು ನೀರಾವರಿ", "ಸ್ಪ್ರಿಂಕ್ಲರ್ ನೀರಾವರಿ", "ನೀರು ನಿರ್ವಹಣೆ",
+        "सिंचाई की जानकारी", "टपक सिंचाई", "फसल को पानी कब दें",
+        "पानी बचाने के उपाय", "फव्वारा सिंचाई", "ड्रिप सिंचाई फायदे", "सिंचाई विधि"
+      ],
+      "responses": {
+        "en": "Smart Irrigation Tips:\n- Use drip irrigation for vegetables, fruits, and sugarcane to save up to 40–60% water.\n- Use sprinklers for closely spaced crops like wheat, pulses, and groundnut.\n- Water early in the morning or evening to minimize evaporation.\n- Apply organic mulch around plants to keep soil moist longer.\n- Check soil moisture 5–8 cm deep before irrigating to avoid overwatering.",
+        "kn": "ಸ್ಮಾರ್ಟ್ ನೀರಾವರಿ ಸಲಹೆಗಳು:\n- ತರಕಾರಿ, ಹಣ್ಣು ಮತ್ತು ಕಬ್ಬಿಗೆ ಹನಿ ನೀರಾವರಿ ಬಳಸಿ 40–60% ನೀರು ಉಳಿಸಬಹುದು.\n- ಗೋಧಿ, ದ್ವಿದಳ ಧಾನ್ಯ ಮತ್ತು ಶೇಂಗಾಗೆ ತುಂತುರು (ಸ್ಪ್ರಿಂಕ್ಲರ್) ನೀರಾವರಿ ಉತ್ತಮ.\n- ಆವಿಯಾಗುವುದನ್ನು ತಡೆಯಲು ಮುಂಜಾನೆ ಅಥವಾ ಸಂಜೆ ನೀರು ಹಾಯಿಸಿ.\n- ಮಣ್ಣಿನ ತೇವಾಂಶ ಉಳಿಸಲು ಹೊದಿಕೆ (mulching) ಬಳಸಿ.",
+        "hi": "स्मार्ट सिंचाई के उपाय:\n- सब्जियों, फलों और गन्ने में टपक (ड्रिप) सिंचाई से 40–60% पानी बचाया जा सकता है।\n- गेहूँ, दलहन और मूंगफली में फव्वारा (स्प्रिंकलर) सिंचाई उपयोगी है।\n- वाष्पीकरण घटाने के लिए सुबह या शाम सिंचाई करें।\n- नमी बनाए रखने हेतु मल्चिंग का उपयोग करें।"
+      }
+    },
+    {
+      "tag": "fertilizer_guidance",
+      "category": "soil",
+      "patterns": [
+        "fertilizer recommendation", "npk fertilizer", "organic fertilizer", "vermicompost",
+        "how to use urea", "biofertilizer", "natural manure", "nutrient deficiency in plants",
+        "when to apply fertilizer", "compost making", "urea dosage tips", "manure guidance",
+        "ಗೊಬ್ಬರ ಬಳಕೆ", "ಸಾವಯವ ಗೊಬ್ಬರ", "ಎನ್ ಪಿ ಕೆ ಗೊಬ್ಬರ",
+        "ಎರೆಹುಳು ಗೊಬ್ಬರ", "ಯೂರಿಯಾ ಬಳಕೆ", "ಜೈವಿಕ ಗೊಬ್ಬರ", "ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ",
+        "खाद की जानकारी", "जैविक खाद", "NPK उर्वरक",
+        "वर्मीकम्पोस्ट", "यूरिया कब डालें", "गोबर की खाद", "उर्वरक सलाह"
+      ],
+      "responses": {
+        "en": "Balanced Fertilizer Guidance:\n- Always base chemical fertilizer doses on a recent Soil Health Card / soil test.\n- Combine organic manures (FYM, vermicompost, green manure) with NPK for long-term soil health.\n- Apply nitrogen (urea) in split doses during active growth instead of all at once to avoid leaching.\n- Phosphorus and potassium are best applied as basal doses near the root zone.\n- Consider biofertilizers (Rhizobium, Azotobacter, PSB) for eco-friendly nutrient boost.",
+        "kn": "ಸಮತೋಲಿತ ಗೊಬ್ಬರ ಮಾರ್ಗದರ್ಶನ:\n- ರಾಸಾಯನಿಕ ಗೊಬ್ಬರದ ಪ್ರಮಾಣವನ್ನು ಯಾವಾಗಲೂ ಮಣ್ಣು ಪರೀಕ್ಷೆಯ ಆಧಾರದಲ್ಲಿ ನಿರ್ಧರಿಸಿ.\n- ದೀರ್ಘಕಾಲೀನ ಮಣ್ಣಿನ ಆರೋಗ್ಯಕ್ಕೆ ಸಾವಯವ ಗೊಬ್ಬರ (ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ, ಎರೆಹುಳು ಗೊಬ್ಬರ) ಬಳಸಿ.\n- ಸಾರಜನಕ (ಯೂರಿಯಾ) ಗೊಬ್ಬರವನ್ನು ಒಂದೇ ಬಾರಿ ಹಾಕದೆ ಹಂತ ಹಂತವಾಗಿ ನೀಡಿ.\n- ರಂಜಕ ಮತ್ತು ಪೊಟ್ಯಾಷ್ ಗೊಬ್ಬರವನ್ನು ಮೂಲ ಗೊಬ್ಬರವಾಗಿ ನೀಡಿ.",
+        "hi": "संतुलित उर्वरक मार्गदर्शन:\n- रासायनिक खाद की मात्रा हमेशा मिट्टी जाँच / मृदा स्वास्थ्य कार्ड के आधार पर तय करें।\n- टिकाऊ उर्वरता के लिए गोबर की खाद, वर्मीकम्पोस्ट व हरी खाद के साथ NPK का प्रयोग करें।\n- यूरिया (नाइट्रोजन) एक बार में न डालकर 2–3 किस्तों में दें।\n- फास्फोरस व पोटाश को बुवाई के समय जड़ों के पास दें।"
+      }
+    },
+    {
+      "tag": "soil_testing",
+      "category": "soil",
+      "patterns": [
+        "soil testing", "how to test soil", "soil ph test", "test my soil",
+        "collect soil sample", "where to test soil", "soil lab near me",
+        "check soil nutrients", "soil sampling steps", "how to take soil sample",
+        "ಮಣ್ಣು ಪರೀಕ್ಷೆ", "ಮಣ್ಣಿನ ಮಾದರಿ ಸಂಗ್ರಹ", "ಮಣ್ಣಿನ pH ಪರೀಕ್ಷೆ",
+        "ಮಣ್ಣು ಪರೀಕ್ಷೆ ಹೇಗೆ", "ಮಣ್ಣು ಪರೀಕ್ಷಾ ಕೇಂದ್ರ", "ಮಣ್ಣು ತಪಾಸಣೆ",
+        "मिट्टी की जाँच कैसे करें", "मृदा परीक्षण", "मिट्टी का नमूना कैसे लें",
+        "मिट्टी का pH", "मिट्टी जाँच प्रयोगशाला", "मिट्टी टेस्ट"
+      ],
+      "responses": {
+        "en": "How to Test Your Soil:\n1. Before sowing (or after harvest), collect 8–10 sub-samples in a zig-zag pattern from 15 cm depth (avoid bunds, trees, and manure pits).\n2. Mix them well in a clean bucket, shade-dry, and take about 500 g by quartering.\n3. Label with name, survey number, previous crop, and planned crop.\n4. Submit to your nearest government Soil Testing Lab / Krishi Vigyan Kendra (KVK) to get a Soil Health Card with pH, EC, NPK, and micronutrient advice.",
+        "kn": "ಮಣ್ಣು ಪರೀಕ್ಷೆ ಮಾಡುವ ವಿಧಾನ:\n1. ಬಿತ್ತನೆಗೆ ಮುನ್ನ ಹೊಲದ 8–10 ಜಾಗಗಳಿಂದ (15 ಸೆಂ.ಮೀ ಆಳದಿಂದ) ಮಣ್ಣಿನ ಮಾದರಿಗಳನ್ನು ಸಂಗ್ರಹಿಸಿ.\n2. ಎಲ್ಲವನ್ನೂ ಚೆನ್ನಾಗಿ ಮಿಶ್ರಣ ಮಾಡಿ, ನೆರಳಿನಲ್ಲಿ ಒಣಗಿಸಿ ಸುಮಾರು 500 ಗ್ರಾಂ ಮಾದರಿ ತೆಗೆದುಕೊಳ್ಳಿ.\n3. ಹೆಸರು, ಸರ್ವೆ ಸಂಖ್ಯೆ ಮತ್ತು ಮುಂದಿನ ಬೆಳೆಯ ವಿವರ ಬರೆದು ಲೇಬಲ್ ಮಾಡಿ.\n4. ಹತ್ತಿರದ ಸರ್ಕಾರಿ ಮಣ್ಣು ಪರೀಕ್ಷಾ ಕೇಂದ್ರ ಅಥವಾ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರ (KVK) ಗೆ ನೀಡಿ.",
+        "hi": "मिट्टी की जाँच करने की विधि:\n1. बुवाई से पहले खेत में 8–10 जगहों से 15 सेमी गहराई तक मिट्टी के नमूने लें।\n2. इन्हें अच्छी तरह मिलाकर छाया में सुखाएँ और लगभग 500 ग्राम नमूना अलग करें।\n3. नाम, खसरा नंबर व अगली फसल का विवरण लिखकर लेबल लगाएँ।\n4. नजदीकी सरकारी मृदा परीक्षण प्रयोगशाला या कृषि विज्ञान केंद्र (KVK) में जमा करें।"
+      }
+    },
+    {
+      "tag": "soil_improvement",
+      "category": "soil",
+      "patterns": [
+        "improve soil fertility", "soil management", "acidic soil fix", "alkaline soil treatment",
+        "soil erosion control", "organic matter in soil", "green manure", "poor soil quality",
+        "how to make soil fertile", "soil conservation", "lime and gypsum for soil", "healthy soil tips",
+        "ಮಣ್ಣಿನ ಫಲವತ್ತತೆ ಹೆಚ್ಚಿಸುವುದು ಹೇಗೆ", "ಮಣ್ಣಿನ ನಿರ್ವಹಣೆ", "ಮಣ್ಣು ಸುಧಾರಣೆ",
+        "ಹಸಿರೆಲೆ ಗೊಬ್ಬರ", "ಮಣ್ಣಿನ ಸವಕಳಿ ತಡೆ", "ಆಮ್ಲೀಯ ಮಣ್ಣು",
+        "मिट्टी की उर्वरता कैसे बढ़ाएँ", "मिट्टी सुधार के उपाय", "अम्लीय मिट्टी का उपचार",
+        "मृदा प्रबंधन", "हरी खाद", "क्षारीय मिट्टी सुधार"
+      ],
+      "responses": {
+        "en": "Soil Management & Improvement Tips:\n- Add compost, FYM, or vermicompost regularly to boost organic matter and water retention.\n- Grow green manure crops (like sunhemp/dhaincha) and incorporate before flowering.\n- Rotate cereals with legumes (beans, pulses, groundnut) to naturally fix nitrogen.\n- For acidic soils (low pH), apply lime; for alkaline soils (high pH), apply gypsum — only after soil testing.\n- Prevent erosion with contour bunding, cover crops, and mulching.",
+        "kn": "ಮಣ್ಣಿನ ನಿರ್ವಹಣೆ ಮತ್ತು ಸುಧಾರಣೆ:\n- ಸಾವಯವ ಅಂಶ ಹೆಚ್ಚಿಸಲು ನಿಯಮಿತವಾಗಿ ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ/ಎರೆಹುಳು ಗೊಬ್ಬರ ಬಳಸಿ.\n- ಹಸಿರೆಲೆ ಗೊಬ್ಬರ ಬೆಳೆಗಳನ್ನು (ಸೆಣಬು, ಡಯಾಂಚ) ಬೆಳೆದು ಮಣ್ಣಿಗೆ ಸೇರಿಸಿ.\n- ದ್ವಿದಳ ಧಾನ್ಯಗಳೊಂದಿಗೆ ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ.\n- ಆಮ್ಲೀಯ ಮಣ್ಣಿಗೆ ಸುಣ್ಣ ಮತ್ತು ಕ್ಷಾರೀಯ ಮಣ್ಣಿಗೆ ಜಿಪ್ಸಮ್ ಅನ್ನು ಮಣ್ಣು ಪರೀಕ್ಷೆಯ ನಂತರ ಮಾತ್ರ ಬಳಸಿ.",
+        "hi": "मिट्टी सुधार एवं प्रबंधन:\n- जैविक कार्बन बढ़ाने हेतु नियमित रूप से गोबर खाद/वर्मीकम्पोस्ट मिलाएँ।\n- हरी खाद वाली फसलें (सनई, ढैंचा) उगाकर फूल आने से पहले मिट्टी में मिला दें।\n- अनाज के बाद दलहन फसलों का फसल चक्र अपनाएँ।\n- मिट्टी जाँच के बाद ही अम्लीय मिट्टी में चूना व क्षारीय मिट्टी में जिप्सम डालें।"
+      }
+    },
+    {
+      "tag": "disease_blight",
+      "category": "disease",
+      "patterns": [
+        "leaf blight", "late blight potato", "early blight tomato", "brown spots on leaves",
+        "blight disease treatment", "leaves turning brown and drying", "fungal blight",
+        "black spots on tomato leaves", "prevent leaf blight", "blight symptoms",
+        "ಎಲೆ ಕೊಳೆ ರೋಗ", "ಅಂಗಮಾರಿ ರೋಗ", "ಟೊಮ್ಯಾಟೊ ಎಲೆ ಚುಕ್ಕೆ",
+        "ಆಲೂಗಡ್ಡೆ ಕೊಳೆ ರೋಗ", "ಎಲೆ ಮೇಲೆ ಕಂದು ಚುಕ್ಕೆ", "ಅಂಗಮಾರಿ ತಡೆಗಟ್ಟುವಿಕೆ",
+        "झुलसा रोग", "पत्ती झुलसा", "टमाटर पत्तियों पर भूरे धब्बे",
+        "आलू में पछेती झुलसा", "अगेती झुलसा", "झुलसा रोग से बचाव"
+      ],
+      "responses": {
+        "en": "Leaf Blight Information (Early / Late Blight):\n- Symptoms: Dark brown/black spots with concentric rings (early blight) or water-soaked patches with white mold under humid conditions (late blight).\n- Prevention: Use disease-free seeds, maintain good plant spacing for airflow, avoid overhead watering, remove infected leaves, and practice crop rotation.\n- Important: Consult your local agricultural officer or Krishi Vigyan Kendra (KVK) before applying any fungicide to confirm exact diagnosis and safe dosage.",
+        "kn": "ಎಲೆ ಕೊಳೆ / ಅಂಗಮಾರಿ ರೋಗ (Blight):\n- ಲಕ್ಷಣಗಳು: ಎಲೆಗಳ ಮೇಲೆ ಕಡು ಕಂದು/ಕಪ್ಪು ಚುಕ್ಕೆಗಳು ಅಥವಾ ತೇವಾಂಶ ಹೆಚ್ಚಿದ್ದಾಗ ನೀರಿನಿಂದ ತೋಯ್ದಂತಹ ಕಲೆಗಳು.\n- ತಡೆಗಟ್ಟುವಿಕೆ: ರೋಗಮುಕ್ತ ಬೀಜ ಬಳಸಿ, ಗಿಡಗಳ ನಡುವೆ ಸರಿಯಾದ ಅಂತರವಿಡಿ, ರೋಗಗ್ರಸ್ತ ಎಲೆಗಳನ್ನು ತೆಗೆಯಿರಿ, ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ.\n- ಸೂಚನೆ: ಯಾವುದೇ ಔಷಧಿ ಸಿಂಪಡಿಸುವ ಮುನ್ನ ದಯವಿಟ್ಟು ಸ್ಥಳೀಯ ಕೃಷಿ ಅಧಿಕಾರಿ ಅಥವಾ KVK ತಜ್ಞರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "hi": "झुलसा रोग (अगेती / पछेती झुलसा):\n- लक्षण: पत्तियों पर गहरे भूरे/काले छल्लेदार धब्बे या अधिक नमी में पानी भीगे जैसे धब्बे व सफेद फफूँद।\n- बचाव: रोगमुक्त बीज चुनें, पौधों में उचित दूरी रखें, ऊपर से पानी न दें, संक्रमित पत्तियाँ हटाएँ व फसल चक्र अपनाएँ।\n- महत्वपूर्ण: किसी भी फफूँदनाशक का प्रयोग करने से पहले नजदीकी कृषि अधिकारी या KVK विशेषज्ञ से जाँच अवश्य कराएँ।"
+      }
+    },
+    {
+      "tag": "disease_rust_mildew",
+      "category": "disease",
+      "patterns": [
+        "powdery mildew", "white powder on leaves", "leaf rust", "orange spots on wheat",
+        "downy mildew", "yellow fungus on leaves", "fungal infection in crops",
+        "rust disease wheat", "mildew prevention", "white fungus on leaf",
+        "ಬೂದಿ ರೋಗ", "ಎಲೆ ತುಕ್ಕು ರೋಗ", "ಎಲೆ ಮೇಲೆ ಬಿಳಿ ಪುಡಿ",
+        "ಗೋಧಿ ತುಕ್ಕು ರೋಗ", "ಬೂದಿ ರೋಗ ತಡೆಗಟ್ಟುವಿಕೆ", "ಶಿಲೀಂಧ್ರ ರೋಗ",
+        "चूर्णिल आसिता", "पत्तियों पर सफेद पाउडर", "गेहूँ में रतुआ रोग",
+        "फफूँद रोग", "पाउडरी मिल्ड्यू", "रतुआ रोग बचाव"
+      ],
+      "responses": {
+        "en": "Powdery Mildew & Rust Guidance:\n- Symptoms: White powdery coating on leaves/stems (powdery mildew) or orange/reddish-brown pustules on leaves (rust).\n- Prevention: Grow resistant varieties, avoid excess nitrogen fertilizer, keep fields weed-free, ensure proper spacing and sunlight penetration, and remove crop debris after harvest.\n- Important: Please confirm the disease with a local agricultural expert/KVK before selecting any treatment.",
+        "kn": "ಬೂದಿ ರೋಗ ಮತ್ತು ತುಕ್ಕು ರೋಗ:\n- ಲಕ್ಷಣಗಳು: ಎಲೆ/ಕಾಂಡದ ಮೇಲೆ ಬಿಳಿ ಪುಡಿ (ಬೂದಿ ರೋಗ) ಅಥವಾ ಕಿತ್ತಳೆ/ಕಂದು ಬಣ್ಣದ ಚುಕ್ಕೆಗಳು (ತುಕ್ಕು ರೋಗ).\n- ತಡೆಗಟ್ಟುವಿಕೆ: ರೋಗ ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಬೆಳೆಯಿರಿ, ಅತಿಯಾದ ಯೂರಿಯಾ ಬಳಕೆ ತಪ್ಪಿಸಿ, ಕಳೆ ನಿಯಂತ್ರಿಸಿ ಮತ್ತು ಗಿಡಗಳ ನಡುವೆ ಗಾಳಿ-ಬೆಳಕು ಇರುವಂತೆ ನೋಡಿಕೊಳ್ಳಿ.\n- ಸೂಚನೆ: ಚಿಕಿತ್ಸೆಗಾಗಿ ಸ್ಥಳೀಯ ಕೃಷಿ ತಜ್ಞರ ಸಲಹೆ ಪಡೆಯಿರಿ.",
+        "hi": "चूर्णिल आसिता (पाउडरी मिल्ड्यू) एवं रतुआ रोग:\n- लक्षण: पत्तियों पर सफेद पाउडर की परत या नारंगी/भूरे रंग के फफोले।\n- बचाव: रोगरोधी किस्में लगाएँ, अत्यधिक नाइट्रोजन न दें, खरपतवार साफ रखें व हवा-धूप का उचित प्रवाह सुनिश्चित करें।\n- महत्वपूर्ण: सटीक उपचार के लिए कृषि विशेषज्ञ / KVK से सलाह लें।"
+      }
+    },
+    {
+      "tag": "disease_pest_control",
+      "category": "disease",
+      "patterns": [
+        "pest control", "insects eating leaves", "aphids on crop", "whitefly control",
+        "bollworm", "stem borer", "neem oil spray", "organic pest management", "ipm",
+        "how to stop insects", "sticky traps for pests", "pheromone trap",
+        "ಕೀಟ ನಿಯಂತ್ರಣ", "ಗಿಡಕ್ಕೆ ಹುಳು ಬಿದ್ದಿದೆ", "ಬೇವಿನ ಎಣ್ಣೆ ಸಿಂಪಡಣೆ",
+        "ಬಿಳಿ ನೊಣ ನಿಯಂತ್ರಣ", "ಸಮಗ್ರ ಕೀಟ ನಿರ್ವಹಣೆ", "ಹುಳು ನಿಯಂತ್ರಣ",
+        "कीट नियंत्रण", "फसल में कीड़े लग गए", "सफेद मक्खी",
+        "नीम तेल का छिड़काव", "तना छेदक", "कीड़ों से बचाव"
+      ],
+      "responses": {
+        "en": "Integrated Pest Management (IPM) Tips:\n- Inspect crops weekly, especially the underside of leaves.\n- Use yellow/blue sticky traps for whiteflies/thrips and pheromone traps for borers.\n- Encourage beneficial insects (ladybugs, spiders) and try neem-based sprays for mild infestations.\n- Remove severely affected plant parts early.\n- Always consult an agricultural officer/KVK before using chemical pesticides and wear protective gear.",
+        "kn": "ಸಮಗ್ರ ಕೀಟ ನಿರ್ವಹಣೆ (IPM) ಸಲಹೆಗಳು:\n- ವಾರಕ್ಕೊಮ್ಮೆ ಬೆಳೆಗಳನ್ನು (ವಿಶೇಷವಾಗಿ ಎಲೆಯ ಕೆಳಭಾಗವನ್ನು) ಪರಿಶೀಲಿಸಿ.\n- ಬಿಳಿ ನೊಣ/ಥ್ರಿಪ್ಸ್‌ಗೆ ಹಳದಿ/ನೀಲಿ ಅಂಟು ಬಲೆ ಮತ್ತು ಕೀಟಗಳಿಗೆ ಮೋಹಕ ಬಲೆ ಬಳಸಿ.\n- ಕಡಿಮೆ ಬಾಧೆ ಇದ್ದಾಗ ಬೇವಿನ ಎಣ್ಣೆ ಆಧಾರಿತ ಸಿಂಪಡಣೆ ಉಪಯುಕ್ತ.\n- ರಾಸಾಯನಿಕ ಕೀಟನಾಶಕ ಬಳಸುವ ಮುನ್ನ ಕೃಷಿ ಅಧಿಕಾರಿ/KVK ಸಲಹೆ ಪಡೆಯಿರಿ.",
+        "hi": "समेकित कीट प्रबंधन (IPM) उपाय:\n- सप्ताह में एक बार फसल और पत्तियों की निचली सतह की जाँच करें।\n- सफेद मक्खी/थ्रिप्स हेतु पीले/नीले चिपचिपे ट्रैप और छेदक कीटों हेतु फेरोमोन ट्रैप लगाएँ।\n- हल्के प्रकोप में नीम तेल आधारित छिड़काव उपयोगी है।\n- रासायनिक कीटनाशक के उपयोग से पहले कृषि अधिकारी/KVK से सलाह लें और सुरक्षा उपकरण पहनें।"
+      }
+    },
+    {
+      "tag": "disease_general",
+      "category": "disease",
+      "patterns": [
+        "plant disease", "my plant is dying", "yellow leaves problem", "leaf curl virus",
+        "root rot", "crop disease diagnosis", "why are leaves yellowing", "wilting plants",
+        "plant health problem", "disease symptoms in crops", "sick crop advice",
+        "ಸಸ್ಯ ರೋಗ", "ಎಲೆ ಹಳದಿ ಆಗುತ್ತಿದೆ", "ಬೇರು ಕೊಳೆ ರೋಗ",
+        "ಗಿಡ ಒಣಗುತ್ತಿದೆ", "ಎಲೆ ಮುರುಟು ರೋಗ", "ಬೆಳೆ ರೋಗ ಮಾಹಿತಿ",
+        "पौधे की बीमारी", "पत्तियाँ पीली पड़ रही हैं", "पत्ता मरोड़ रोग",
+        "पौधा मुरझा रहा है", "जड़ सड़न रोग", "फसल बीमारी"
+      ],
+      "responses": {
+        "en": "Common Causes of Plant Stress & Disease:\n- Yellow leaves may be caused by nitrogen/iron deficiency, overwatering, root rot, or viral/fungal infection.\n- Wilting can result from lack of moisture, poor drainage, or soil-borne pathogens.\n- Check the 'Plant Disease Info' screen for common symptoms & prevention.\n- Recommendation: Because text descriptions cannot replace lab/field inspection, please show a fresh plant sample to your nearest Krishi Vigyan Kendra (KVK) or agricultural extension officer for accurate diagnosis.",
+        "kn": "ಸಸ್ಯ ರೋಗ ಮತ್ತು ಒತ್ತಡದ ಸಾಮಾನ್ಯ ಕಾರಣಗಳು:\n- ಎಲೆ ಹಳದಿಯಾಗುವುದು ಪೋಷಕಾಂಶಗಳ ಕೊರತೆ, ಅತಿಯಾದ ನೀರು, ಬೇರು ಕೊಳೆ ಅಥವಾ ರೋಗಗಳಿಂದ ಉಂಟಾಗಬಹುದು.\n- ಗಿಡ ಬಾಡುವುದು ನೀರಿನ ಕೊರತೆ ಅಥವಾ ಮಣ್ಣಿನ ರೋಗಗಳಿಂದ ಆಗಬಹುದು.\n- ಹೆಚ್ಚಿನ ಮಾಹಿತಿಗೆ 'ಸಸ್ಯ ರೋಗ ಮಾಹಿತಿ' ಪರದೆಯನ್ನು ನೋಡಿ.\n- ಶಿಫಾರಸು: ನಿಖರವಾದ ರೋಗ ಪತ್ತೆಗೆ ಹತ್ತಿರದ KVK ಅಥವಾ ಕೃಷಿ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "hi": "पौधों में रोग व तनाव के सामान्य कारण:\n- पत्तियाँ पीली पड़ना पोषक तत्वों की कमी, अधिक पानी, जड़ सड़न या रोग के कारण हो सकता है।\n- मुरझाना नमी की कमी, खराब जल निकास या मिट्टी जनित रोग से होता है।\n- अधिक जानकारी के लिए 'पौध रोग जानकारी' स्क्रीन देखें।\n- सलाह: सटीक निदान के लिए नमूना लेकर नजदीकी KVK या कृषि अधिकारी से संपर्क करें।"
+      }
+    },
+    {
+      "tag": "weather_query",
+      "category": "weather",
+      "patterns": [
+        "weather today", "will it rain today", "weather forecast", "temperature today",
+        "farming weather advice", "rain update", "humidity", "monsoon forecast", "mausam",
+        "live weather update", "check weather", "today rain chance",
+        "ಇಂದಿನ ಹವಾಮಾನ", "ಮಳೆ ಬರುತ್ತದೆಯೇ", "ಹವಾಮಾನ ವರದಿ",
+        "ತಾಪಮಾನ", "ಮಳೆ ಮುನ್ಸೂಚನೆ", "ಇಂದಿನ ಮಳೆ ಮಾಹಿತಿ",
+        "आज का मौसम", "क्या बारिश होगी", "मौसम पूर्वानुमान",
+        "तापमान कैसा है", "बारिश की संभावना", "मौसम अपडेट"
+      ],
+      "responses": {
+        "en": "For live weather updates and a 5-day forecast with farming advisories, please open the 'Weather' screen from the dashboard and enter your city name. General tip: avoid spraying fertilizers or pesticides right before expected rain or during strong winds.",
+        "kn": "ಲೈವ್ ಹವಾಮಾನ ಮತ್ತು 5 ದಿನಗಳ ಮುನ್ಸೂಚನೆಗಾಗಿ ದಯವಿಟ್ಟು 'ಹವಾಮಾನ' ಪರದೆಯನ್ನು ತೆರೆದು ನಿಮ್ಮ ಊರಿನ ಹೆಸರನ್ನು ನಮೂದಿಸಿ. ಸಾಮಾನ್ಯ ಸಲಹೆ: ಮಳೆ ಅಥವಾ ಜೋರು ಗಾಳಿ ಇರುವಾಗ ಗೊಬ್ಬರ ಅಥವಾ ಔಷಧಿ ಸಿಂಪಡಿಸಬೇಡಿ.",
+        "hi": "ताजा मौसम और 5 दिन के पूर्वानुमान के लिए डैशबोर्ड से 'मौसम' स्क्रीन खोलें और अपने शहर का नाम डालें। सामान्य सलाह: बारिश की संभावना या तेज हवा होने पर खाद या कीटनाशक का छिड़काव न करें।"
+      }
+    },
+    {
+      "tag": "scheme_pm_kisan",
+      "category": "scheme",
+      "patterns": [
+        "pm kisan", "pm kisan samman nidhi", "6000 rupees farmer scheme", "pm kisan eligibility",
+        "how to apply pm kisan", "pm kisan status", "farmer income support scheme",
+        "pmkisan portal", "pm kisan ekyc", "2000 installment scheme",
+        "ಪಿಎಂ ಕಿಸಾನ್", "ಪಿಎಂ ಕಿಸಾನ್ ಯೋಜನೆ", "6000 ರೂಪಾಯಿ ಯೋಜನೆ",
+        "ರೈತ ಸಮ್ಮಾನ್ ನಿಧಿ", "ಪಿಎಂ ಕಿಸಾನ್ ಅರ್ಜಿ", "ಕಿಸಾನ್ ಸಮ್ಮಾನ್",
+        "पीएम किसान", "पीएम किसान सम्मान निधि", "6000 रुपये वाली योजना",
+        "किसान योजना आवेदन", "पीएम किसान पात्रता", "पीएम किसान eKYC"
+      ],
+      "responses": {
+        "en": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi):\n- Benefit: Rs. 6,000 per year paid directly (DBT) in 3 equal installments of Rs. 2,000 to eligible landholding farmer families.\n- Eligibility: Eligible landholding farmer families as per official PM-KISAN guidelines (eKYC & Aadhaar-linked bank account required).\n- How to Apply: Register online at https://pmkisan.gov.in or visit your nearest Common Service Centre (CSC) / local revenue or agriculture office.",
+        "kn": "PM-KISAN (ಪ್ರಧಾನ ಮಂತ್ರಿ ಕಿಸಾನ್ ಸಮ್ಮಾನ್ ನಿಧಿ):\n- ಸೌಲಭ್ಯ: ಅರ್ಹ ಭೂಹಿಡುವಳಿದಾರ ರೈತ ಕುಟುಂಬಗಳಿಗೆ ವರ್ಷಕ್ಕೆ ರೂ. 6,000 (ರೂ. 2,000 ರ 3 ಕಂತುಗಳಲ್ಲಿ) ನೇರ ಬ್ಯಾಂಕ್ ವರ್ಗಾವಣೆ (DBT).\n- ಅರ್ಹತೆ: ಅಧಿಕೃತ ಮಾರ್ಗಸೂಚಿಗಳ ಪ್ರಕಾರ ಅರ್ಹ ರೈತರು (eKYC ಮತ್ತು ಆಧಾರ್ ಲಿಂಕ್ ಬ್ಯಾಂಕ್ ಖಾತೆ ಅಗತ್ಯ).\n- ಅರ್ಜಿ ಸಲ್ಲಿಕೆ: https://pmkisan.gov.in ನಲ್ಲಿ ಅಥವಾ ಹತ್ತಿರದ CSC / ಕೃಷಿ ಇಲಾಖೆ ಕಚೇರಿಯಲ್ಲಿ ನೋಂದಾಯಿಸಿ.",
+        "hi": "PM-KISAN (प्रधानमंत्री किसान सम्मान निधि):\n- लाभ: पात्र भूमिधारक किसान परिवारों को प्रति वर्ष ₹6,000 (₹2,000 की 3 किस्तों में) सीधे बैंक खाते में (DBT)।\n- पात्रता: आधिकारिक दिशा-निर्देशों के अनुसार पात्र किसान परिवार (eKYC और आधार लिंक खाता आवश्यक)।\n- आवेदन: https://pmkisan.gov.in पर ऑनलाइन या नजदीकी CSC / कृषि कार्यालय में आवेदन करें।"
+      }
+    },
+    {
+      "tag": "scheme_pmfby",
+      "category": "scheme",
+      "patterns": [
+        "pmfby", "crop insurance scheme", "fasal bima yojana", "pradhan mantri fasal bima",
+        "insurance for crop loss", "how to claim crop insurance", "rain damage insurance",
+        "pmfby premium", "pmfby apply online", "crop loss compensation",
+        "ಬೆಳೆ ವಿಮೆ", "ಫಸಲ್ ಬೀಮಾ ಯೋಜನೆ", "ಬೆಳೆ ನಷ್ಟ ವಿಮೆ",
+        "ಪ್ರಧಾನ ಮಂತ್ರಿ ಫಸಲ್ ಬೀಮಾ", "ಬೆಳೆ ವಿಮೆ ಅರ್ಜಿ", "ಬೆಳೆ ವಿಮೆ ಪ್ರೀಮಿಯಂ",
+        "फसल बीमा योजना", "प्रधानमंत्री फसल बीमा", "फसल नुकसान का मुआवजा",
+        "pmfby आवेदन", "फसल बीमा कैसे कराएँ", "बीमा प्रीमियम"
+      ],
+      "responses": {
+        "en": "PMFBY (Pradhan Mantri Fasal Bima Yojana):\n- Benefit: Affordable crop insurance against natural calamities, pests, and diseases from sowing to post-harvest.\n- Typical Farmer Premium Share: 2% for Kharif, 1.5% for Rabi, and 5% for commercial/horticultural crops (verify current notification for your district).\n- How to Apply: Visit https://pmfby.gov.in, your bank branch, CSC, or local agriculture office before the seasonal cut-off date.",
+        "kn": "PMFBY (ಪ್ರಧಾನ ಮಂತ್ರಿ ಫಸಲ್ ಬೀಮಾ ಯೋಜನೆ):\n- ಸೌಲಭ್ಯ: ಪ್ರಕೃತಿ ವಿಕೋಪ, ಕೀಟ ಮತ್ತು ರೋಗಗಳಿಂದಾಗುವ ಬೆಳೆ ನಷ್ಟಕ್ಕೆ ವಿಮಾ ರಕ್ಷಣೆ.\n- ರೈತರ ಪ್ರೀಮಿಯಂ ಪಾಲು: ಮುಂಗಾರು 2%, ಹಿಂಗಾರು 1.5%, ವಾಣಿಜ್ಯ/ತೋಟಗಾರಿಕೆ ಬೆಳೆಗಳಿಗೆ 5% (ಜಿಲ್ಲಾ ಅಧಿಸೂಚನೆ ಪರಿಶೀಲಿಸಿ).\n- ಅರ್ಜಿ: https://pmfby.gov.in, ಬ್ಯಾಂಕ್ ಅಥವಾ CSC ಕೇಂದ್ರದಲ್ಲಿ ಕೊನೆಯ ದಿನಾಂಕದೊಳಗೆ ನೋಂದಾಯಿಸಿ.",
+        "hi": "PMFBY (प्रधानमंत्री फसल बीमा योजना):\n- लाभ: प्राकृतिक आपदा, कीट और रोगों से फसल नुकसान पर बीमा सुरक्षा।\n- सामान्य किसान प्रीमियम हिस्सा: खरीफ 2%, रबी 1.5%, वाणिज्यिक/बागवानी फसलें 5% (अपने जिले की अधिसूचना देखें)।\n- आवेदन: https://pmfby.gov.in, बैंक शाखा या नजदीकी CSC केंद्र पर अंतिम तिथि से पहले करें।"
+      }
+    },
+    {
+      "tag": "scheme_kcc",
+      "category": "scheme",
+      "patterns": [
+        "kcc", "kisan credit card", "farmer loan", "low interest agriculture loan",
+        "how to apply kisan credit card", "agricultural credit", "kcc eligibility",
+        "kcc bank loan", "short term farm loan", "kcc card benefits",
+        "ಕಿಸಾನ್ ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್", "ರೈತ ಸಾಲ ಯೋಜನೆ", "ಕಡಿಮೆ ಬಡ್ಡಿ ಕೃಷಿ ಸಾಲ",
+        "ಕೆಸಿಸಿ ಕಾರ್ಡ್", "ಕೃಷಿ ಸಾಲ", "ಕೆಸಿಸಿ ಅರ್ಜಿ",
+        "किसान क्रेडिट कार्ड", "केसीसी लोन", "किसान सस्ता ऋण",
+        "खेती के लिए लोन", "केसीसी आवेदन", "केसीसी पात्रता"
+      ],
+      "responses": {
+        "en": "Kisan Credit Card (KCC):\n- Benefit: Short-term credit for seeds, fertilizers, pesticides, and farm/animal husbandry needs at subsidized interest rates.\n- Eligibility: Farmers, tenant farmers, oral lessees, and SHGs/JLGs involved in agriculture.\n- How to Apply: Submit land documents, ID/address proof (Aadhaar), and passport photos at any scheduled commercial bank, cooperative bank, or RRB (check https://www.myscheme.gov.in/schemes/kcc).",
+        "kn": "ಕಿಸಾನ್ ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್ (KCC):\n- ಸೌಲಭ್ಯ: ಬೀಜ, ಗೊಬ್ಬರ, ಕೀಟನಾಶಕ ಮತ್ತು ಕೃಷಿ/ಪಶುಸಂಗೋಪನೆ ಅಗತ್ಯಗಳಿಗೆ ಕಡಿಮೆ ಬಡ್ಡಿ ದರದಲ್ಲಿ ಅಲ್ಪಾವಧಿ ಸಾಲ.\n- ಅರ್ಹತೆ: ರೈತರು, ಗೇಣಿದಾರರು ಮತ್ತು ಸ್ವಸಹಾಯ ಗುಂಪುಗಳು.\n- ಅರ್ಜಿ: ಜಮೀನು ದಾಖಲೆ, ಆಧಾರ್ ಮತ್ತು ಫೋಟೋದೊಂದಿಗೆ ಹತ್ತಿರದ ಬ್ಯಾಂಕ್ ಅಥವಾ ಸಹಕಾರಿ ಬ್ಯಾಂಕ್‌ಗೆ ಭೇಟಿ ನೀಡಿ.",
+        "hi": "किसान क्रेडिट कार्ड (KCC):\n- लाभ: बीज, खाद, कीटनाशक और कृषि/पशुपालन आवश्यकताओं हेतु रियायती ब्याज दर पर ऋण।\n- पात्रता: किसान, बटाईदार व स्वयं सहायता समूह।\n- आवेदन: भूमि दस्तावेज, आधार और फोटो के साथ नजदीकी बैंक, सहकारी बैंक या क्षेत्रीय ग्रामीण बैंक में आवेदन करें।"
+      }
+    },
+    {
+      "tag": "scheme_soil_health_card",
+      "category": "scheme",
+      "patterns": [
+        "soil health card scheme", "free soil test government", "shc portal",
+        "government soil testing card", "soil health card benefits", "shc scheme apply",
+        "soil health card download", "soil health card 12 parameters", "soil health card",
+        "ಮಣ್ಣು ಆರೋಗ್ಯ ಕಾರ್ಡ್ ಯೋಜನೆ", "ಸರ್ಕಾರಿ ಮಣ್ಣು ಪರೀಕ್ಷೆ ಕಾರ್ಡ್", "ಮಣ್ಣು ಆರೋಗ್ಯ ಕಾರ್ಡ್",
+        "SHC ಯೋಜನೆ", "ಮಣ್ಣು ಆರೋಗ್ಯ ಕಾರ್ಡ್ ಸೌಲಭ್ಯ",
+        "मृदा स्वास्थ्य कार्ड योजना", "सरकारी मिट्टी जाँच कार्ड", "मृदा स्वास्थ्य कार्ड",
+        "सॉइल हेल्थ कार्ड लाभ", "SHC पोर्टल"
+      ],
+      "responses": {
+        "en": "Soil Health Card (SHC) Scheme:\n- Benefit: Provides farmers with a crop-wise nutrient recommendation card covering 12 soil parameters (N, P, K, S, pH, EC, OC, Zn, Fe, Cu, Mn, B).\n- How to Access: Visit your nearest Agriculture Department office / KVK or check https://soilhealth.dac.gov.in for official guidance and card downloads.",
+        "kn": "ಮಣ್ಣು ಆರೋಗ್ಯ ಕಾರ್ಡ್ ಯೋಜನೆ (SHC):\n- ಸೌಲಭ್ಯ: ಮಣ್ಣಿನ 12 ಅಂಶಗಳ (N, P, K, S, pH, EC, OC, Zn, Fe, Cu, Mn, B) ಪರೀಕ್ಷಾ ವರದಿ ಮತ್ತು ಬೆಳೆವಾರು ಗೊಬ್ಬರ ಶಿಫಾರಸು.\n- ಮಾಹಿತಿ: ಹತ್ತಿರದ ಕೃಷಿ ಇಲಾಖೆ / KVK ಅಥವಾ https://soilhealth.dac.gov.in ಗೆ ಭೇಟಿ ನೀಡಿ.",
+        "hi": "मृदा स्वास्थ्य कार्ड (SHC) योजना:\n- लाभ: मिट्टी के 12 मानकों (N, P, K, S, pH, EC, OC, Zn, Fe, Cu, Mn, B) की जाँच और फसलवार उर्वरक सिफारिश।\n- जानकारी: नजदीकी कृषि कार्यालय / KVK जाएँ या https://soilhealth.dac.gov.in देखें।"
+      }
+    },
+    {
+      "tag": "scheme_general",
+      "category": "scheme",
+      "patterns": [
+        "government schemes for farmers", "subsidy for farming", "agriculture schemes india",
+        "karnataka farmer schemes", "drip irrigation subsidy", "e-nam", "pmksy",
+        "list govt schemes", "farmer welfare programs", "online mandi portal",
+        "ಸರ್ಕಾರಿ ಕೃಷಿ ಯೋಜನೆಗಳು", "ರೈತರಿಗೆ ಸಬ್ಸಿಡಿ", "ಕರ್ನಾಟಕ ರೈತ ಯೋಜನೆಗಳು",
+        "ಹನಿ ನೀರಾವರಿ ಸಬ್ಸಿಡಿ", "ಸರ್ಕಾರಿ ಯೋಜನೆಗಳ ಪಟ್ಟಿ", "ಕೃಷಿ ಸಬ್ಸಿಡಿ",
+        "किसानों के लिए सरकारी योजनाएँ", "कृषि सब्सिडी", "सरकारी सहायता योजना",
+        "ड्रिप सिंचाई सब्सिडी", "सरकारी योजनाओं की सूची", "ई-नाम मंडी"
+      ],
+      "responses": {
+        "en": "Major Government Agricultural Schemes in India:\n- PM-KISAN (https://pmkisan.gov.in) — Income support\n- PMFBY (https://pmfby.gov.in) — Crop insurance\n- KCC — Low-interest farm credit\n- Soil Health Card (https://soilhealth.dac.gov.in) — Soil testing\n- PMKSY (https://pmksy.gov.in) — Micro/drip irrigation subsidy\n- e-NAM (https://enam.gov.in) — Online national agri market\nOpen the 'Govt Schemes' screen for complete eligibility & application steps!",
+        "kn": "ಭಾರತದ ಪ್ರಮುಖ ಸರ್ಕಾರಿ ಕೃಷಿ ಯೋಜನೆಗಳು:\n- PM-KISAN (https://pmkisan.gov.in) — ಆದಾಯ ಬೆಂಬಲ\n- PMFBY (https://pmfby.gov.in) — ಬೆಳೆ ವಿಮೆ\n- KCC — ಕಡಿಮೆ ಬಡ್ಡಿ ಕೃಷಿ ಸಾಲ\n- ಮಣ್ಣು ಆರೋಗ್ಯ ಕಾರ್ಡ್ (https://soilhealth.dac.gov.in)\n- PMKSY (https://pmksy.gov.in) — ಹನಿ ನೀರಾವರಿ ಸಬ್ಸಿಡಿ\n- e-NAM (https://enam.gov.in) — ಆನ್‌ಲೈನ್ ಮಾರುಕಟ್ಟೆ\nಹೆಚ್ಚಿನ ವಿವರಗಳಿಗೆ 'ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು' ಪರದೆಯನ್ನು ತೆರೆಯಿರಿ.",
+        "hi": "भारत की प्रमुख सरकारी कृषि योजनाएँ:\n- PM-KISAN (https://pmkisan.gov.in) — आय सहायता\n- PMFBY (https://pmfby.gov.in) — फसल बीमा\n- KCC — सस्ता कृषि ऋण\n- मृदा स्वास्थ्य कार्ड (https://soilhealth.dac.gov.in)\n- PMKSY (https://pmksy.gov.in) — टपक सिंचाई सब्सिडी\n- e-NAM (https://enam.gov.in) — ऑनलाइन राष्ट्रीय कृषि बाजार\nपूरी जानकारी के लिए 'सरकारी योजनाएँ' स्क्रीन देखें!"
+      }
+    }
+  ]
+}

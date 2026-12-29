@@ -1,0 +1,31 @@
+{
+  "soil_guide": [
+    {
+      "id": "soil_testing",
+      "title": {"en": "Step-by-Step Soil Testing", "kn": "ಮಣ್ಣು ಪರೀಕ್ಷೆಯ ಹಂತಗಳು", "hi": "मिट्टी जाँच की चरणबद्ध विधि"},
+      "details": {
+        "en": "1. Collect 8–10 sub-samples in a zig-zag pattern (15 cm depth).\n2. Avoid bunds, compost pits, and shady trees.\n3. Mix thoroughly, dry in shade, and reduce to ~500 g by quartering.\n4. Label with farmer name, survey number, previous & next crop.\n5. Submit to a government Soil Testing Lab / KVK for a Soil Health Card.",
+        "kn": "1. ಹೊಲದ 8–10 ಕಡೆಗಳಿಂದ 15 ಸೆಂ.ಮೀ ಆಳದ ಮಣ್ಣು ತೆಗೆಯಿರಿ.\n2. ಬದು, ಗೊಬ್ಬರ ಗುಂಡಿ ಮತ್ತು ಮರದ ನೆರಳು ತಪ್ಪಿಸಿ.\n3. ಚೆನ್ನಾಗಿ ಮಿಶ್ರಣ ಮಾಡಿ ನೆರಳಿನಲ್ಲಿ ಒಣಗಿಸಿ 500 ಗ್ರಾಂ ತೆಗೆಯಿರಿ.\n4. ಹೆಸರು ಮತ್ತು ಸರ್ವೆ ನಂಬರ್ ಬರೆದು KVK/ಮಣ್ಣು ಪ್ರಯೋಗಾಲಯಕ್ಕೆ ನೀಡಿ.",
+        "hi": "1. खेत में 8–10 जगहों से 15 सेमी गहराई तक नमूने लें।\n2. मेड़, खाद के गड्ढे व पेड़ के नीचे से न लें।\n3. मिलाकर छाया में सुखाएँ व 500 ग्राम नमूना रखें।\n4. नाम व खसरा नंबर लिखकर KVK/प्रयोगशाला में जमा करें।"
+      }
+    },
+    {
+      "id": "ph_management",
+      "title": {"en": "Soil pH & Amendments", "kn": "ಮಣ್ಣಿನ pH ಮತ್ತು ಸುಧಾರಣೆ", "hi": "मिट्टी का pH और सुधार"},
+      "details": {
+        "en": "- Ideal range for most crops: pH 6.0–7.5.\n- Acidic soil (pH < 5.5): Apply agricultural lime based on soil test.\n- Alkaline/Sodic soil (pH > 8.5): Apply gypsum + organic manure + good drainage.",
+        "kn": "- ಹೆಚ್ಚಿನ ಬೆಳೆಗಳಿಗೆ ಸೂಕ್ತ: pH 6.0–7.5.\n- ಆಮ್ಲೀಯ ಮಣ್ಣು (pH < 5.5): ಪರೀಕ್ಷೆಯ ನಂತರ ಸುಣ್ಣ ಬಳಸಿ.\n- ಕ್ಷಾರೀಯ ಮಣ್ಣು (pH > 8.5): ಜಿಪ್ಸಮ್ ಮತ್ತು ಸಾವಯವ ಗೊಬ್ಬರ ಬಳಸಿ.",
+        "hi": "- अधिकांश फसलों हेतु उत्तम: pH 6.0–7.5।\n- अम्लीय मिट्टी (pH < 5.5): जाँच अनुसार कृषि चूना मिलाएँ।\n- क्षारीय मिट्टी (pH > 8.5): जिप्सम + जैविक खाद + अच्छा जल निकास।"
+      }
+    },
+    {
+      "id": "organic_matter",
+      "title": {"en": "Boosting Organic Fertility", "kn": "ಸಾವಯವ ಫಲವತ್ತತೆ ಹೆಚ್ಚಳ", "hi": "जैविक उर्वरता बढ़ाना"},
+      "details": {
+        "en": "Apply FYM, vermicompost, or compost before sowing. Grow green manure crops (sunhemp, dhaincha) and rotate with legumes to build soil carbon, moisture retention, and beneficial microbes.",
+        "kn": "ಬಿತ್ತನೆಗೆ ಮುನ್ನ ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ/ಎರೆಹುಳು ಗೊಬ್ಬರ ಹಾಕಿ. ಹಸಿರೆಲೆ ಗೊಬ್ಬರ (ಸೆಣಬು, ಡಯಾಂಚ) ಮತ್ತು ದ್ವಿದಳ ಧಾನ್ಯದ ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ.",
+        "hi": "बुवाई से पहले गोबर खाद या वर्मीकम्पोस्ट डालें। हरी खाद (सनई, ढैंचा) और दलहन के साथ फसल चक्र अपनाएँ।"
+      }
+    }
+  ]
+}

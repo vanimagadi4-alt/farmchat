@@ -1,0 +1,640 @@
+﻿text,clean_text,intent,category,language
+hello,hello,greeting,conversation,en
+hi,hi,greeting,conversation,en
+hey,hey,greeting,conversation,en
+hi there,hi there,greeting,conversation,en
+hello there,hello there,greeting,conversation,en
+good morning,good morning,greeting,conversation,en
+good afternoon,good afternoon,greeting,conversation,en
+good evening,good evening,greeting,conversation,en
+namaste,namaste,greeting,conversation,en
+namaskara,namaskara,greeting,conversation,en
+hello assistant,hello assistant,greeting,conversation,en
+hi smart farming bot,hi smart farming bot,greeting,conversation,en
+is anyone there,anyone there,greeting,conversation,en
+start chat,start chat,greeting,conversation,en
+hey farmer friend,hey farmer friend,greeting,conversation,en
+hello chatbot,hello chatbot,greeting,conversation,en
+hi friend,hi friend,greeting,conversation,en
+greetings,greetings,greeting,conversation,en
+ನಮಸ್ಕಾರ,ನಮಸ್ಕಾರ,greeting,conversation,kn
+ನಮಸ್ಕಾರ ಸರ್,ನಮಸ್ಕಾರ ಸರ್,greeting,conversation,kn
+ಹಲೋ,ಹಲೋ,greeting,conversation,kn
+ಹಲೋ ಮಿತ್ರ,ಹಲೋ ಮಿತ್ರ,greeting,conversation,kn
+ಹಾಯ್,ಹಾಯ್,greeting,conversation,kn
+ಶುಭೋದಯ,ಶುಭೋದಯ,greeting,conversation,kn
+ಶುಭ ಮಧ್ಯಾಹ್ನ,ಶುಭ ಮಧ್ಯಾಹ್ನ,greeting,conversation,kn
+ಶುಭ ಸಂಜೆ,ಶುಭ ಸಂಜೆ,greeting,conversation,kn
+ನಮಸ್ಕಾರ ಮಿತ್ರ,ನಮಸ್ಕಾರ ಮಿತ್ರ,greeting,conversation,kn
+ನಮಸ್ತೆ,ನಮಸ್ತೆ,greeting,conversation,kn
+नमस्ते,नमस्ते,greeting,conversation,hi
+नमस्ते जी,नमस्ते जी,greeting,conversation,hi
+नमस्कार,नमस्कार,greeting,conversation,hi
+हेलो,हेलो,greeting,conversation,hi
+हेलो दोस्त,हेलो दोस्त,greeting,conversation,hi
+हाय,हाय,greeting,conversation,hi
+सुप्रभात,सुप्रभात,greeting,conversation,hi
+शुभ दोपहर,शुभ दोपहर,greeting,conversation,hi
+शुभ संध्या,शुभ संध्या,greeting,conversation,hi
+राम राम,राम राम,greeting,conversation,hi
+bye,bye,goodbye,conversation,en
+bye bye,bye bye,goodbye,conversation,en
+goodbye,goodbye,goodbye,conversation,en
+see you later,see later,goodbye,conversation,en
+see you soon,see soon,goodbye,conversation,en
+exit,exit,goodbye,conversation,en
+quit,quit,goodbye,conversation,en
+take care,take care,goodbye,conversation,en
+talk to you later,talk later,goodbye,conversation,en
+good night,good night,goodbye,conversation,en
+have a nice day,have nice day,goodbye,conversation,en
+close chat,close chat,goodbye,conversation,en
+i am leaving,leaving,goodbye,conversation,en
+end conversation,end conversation,goodbye,conversation,en
+catch you later,catch later,goodbye,conversation,en
+ವಿದಾಯ,ವಿದಾಯ,goodbye,conversation,kn
+ಮತ್ತೆ ಸಿಗೋಣ,ಮತ್ತೆ ಸಿಗೋಣ,goodbye,conversation,kn
+ಶುಭ ರಾತ್ರಿ,ಶುಭ ರಾತ್ರಿ,goodbye,conversation,kn
+ಬೈ,ಬೈ,goodbye,conversation,kn
+ಬೈ ಬೈ,ಬೈ ಬೈ,goodbye,conversation,kn
+ಹೋಗುತ್ತೇನೆ,ಹೋಗುತ್ತೇನೆ,goodbye,conversation,kn
+ನಂತರ ಮಾತನಾಡೋಣ,ನಂತರ ಮಾತನಾಡೋಣ,goodbye,conversation,kn
+ಸರಿ ಹೋಗ್ತೀನಿ,ಸರಿ ಹೋಗ್ತೀನಿ,goodbye,conversation,kn
+ಚಾಟ್ ಮುಗಿಸಿ,ಚಾಟ್ ಮುಗಿಸಿ,goodbye,conversation,kn
+अलविदा,अलविदा,goodbye,conversation,hi
+फिर मिलेंगे,फिर मिलेंगे,goodbye,conversation,hi
+बाय,बाय,goodbye,conversation,hi
+बाय बाय,बाय बाय,goodbye,conversation,hi
+शुभ रात्रि,शुभ रात्रि,goodbye,conversation,hi
+चलता हूँ,चलता हूँ,goodbye,conversation,hi
+बाद में बात करेंगे,बाद में बात करेंगे,goodbye,conversation,hi
+नमस्ते फिर मिलेंगे,नमस्ते फिर मिलेंगे,goodbye,conversation,hi
+बंद करो,बंद करो,goodbye,conversation,hi
+thank you,thank,thanks,conversation,en
+thanks,thanks,thanks,conversation,en
+thanks a lot,thanks lot,thanks,conversation,en
+thank you very much,thank very much,thanks,conversation,en
+very helpful,very helpful,thanks,conversation,en
+great help,great help,thanks,conversation,en
+appreciate your help,appreciate help,thanks,conversation,en
+useful information,useful information,thanks,conversation,en
+thank you so much,thank so much,thanks,conversation,en
+good answer,good answer,thanks,conversation,en
+awesome thanks,awesome thanks,thanks,conversation,en
+nice info thanks,nice info thanks,thanks,conversation,en
+helpful bot,helpful bot,thanks,conversation,en
+ಧನ್ಯವಾದ,ಧನ್ಯವಾದ,thanks,conversation,kn
+ಧನ್ಯವಾದಗಳು,ಧನ್ಯವಾದಗಳು,thanks,conversation,kn
+ತುಂಬಾ ಧನ್ಯವಾದಗಳು,ತುಂಬಾ ಧನ್ಯವಾದಗಳು,thanks,conversation,kn
+ತುಂಬಾ ಸಹಾಯವಾಯಿತು,ತುಂಬಾ ಸಹಾಯವಾಯಿತು,thanks,conversation,kn
+ಉಪಯುಕ್ತ ಮಾಹಿತಿ,ಉಪಯುಕ್ತ ಮಾಹಿತಿ,thanks,conversation,kn
+ಥ್ಯಾಂಕ್ಸ್,ಥ್ಯಾಂಕ್ಸ್,thanks,conversation,kn
+ಒಳ್ಳೆಯ ಮಾಹಿತಿ,ಒಳ್ಳೆಯ ಮಾಹಿತಿ,thanks,conversation,kn
+ಬಹಳ ಉಪಯುಕ್ತ,ಬಹಳ ಉಪಯುಕ್ತ,thanks,conversation,kn
+धन्यवाद,धन्यवाद,thanks,conversation,hi
+बहुत धन्यवाद,बहुत धन्यवाद,thanks,conversation,hi
+शुक्रिया,शुक्रिया,thanks,conversation,hi
+बहुत मदद मिली,बहुत मदद मिली,thanks,conversation,hi
+उपयोगी जानकारी,उपयोगी जानकारी,thanks,conversation,hi
+बहुत बहुत धन्यवाद,बहुत बहुत धन्यवाद,thanks,conversation,hi
+अच्छी जानकारी शुक्रिया,अच्छी जानकारी शुक्रिया,thanks,conversation,hi
+थैंक्स,थैंक्स,thanks,conversation,hi
+help,help,help,conversation,en
+help me,help,help,conversation,en
+what can you do,what,help,conversation,en
+how to use this app,how use app,help,conversation,en
+features,features,help,conversation,en
+show me options,show options,help,conversation,en
+guide me,guide,help,conversation,en
+what questions can i ask,what questions ask,help,conversation,en
+menu,menu,help,conversation,en
+app guide,app guide,help,conversation,en
+list features,list features,help,conversation,en
+how does this chatbot work,how chatbot work,help,conversation,en
+ಸಹಾಯ,ಸಹಾಯ,help,conversation,kn
+ನನಗೆ ಸಹಾಯ ಮಾಡಿ,ನನಗೆ ಸಹಾಯ ಮಾಡಿ,help,conversation,kn
+ನೀವು ಏನು ಮಾಡಬಹುದು,ನೀವು ಏನು ಮಾಡಬಹುದು,help,conversation,kn
+ಹೇಗೆ ಬಳಸುವುದು,ಹೇಗೆ ಬಳಸುವುದು,help,conversation,kn
+ಮಾಹಿತಿ ತೋರಿಸಿ,ಮಾಹಿತಿ ತೋರಿಸಿ,help,conversation,kn
+ಆಪ್ ಬಳಸುವ ವಿಧಾನ,ಆಪ್ ಬಳಸುವ ವಿಧಾನ,help,conversation,kn
+ಆಯ್ಕೆಗಳನ್ನು ತೋರಿಸಿ,ಆಯ್ಕೆಗಳನ್ನು ತೋರಿಸಿ,help,conversation,kn
+ಸಹಾಯ ಬೇಕು,ಸಹಾಯ ಬೇಕು,help,conversation,kn
+मदद,मदद,help,conversation,hi
+मेरी मदद करो,मेरी मदद करो,help,conversation,hi
+आप क्या कर सकते हैं,आप क्या कर सकते हैं,help,conversation,hi
+ऐप कैसे उपयोग करें,ऐप कैसे उपयोग करें,help,conversation,hi
+विकल्प दिखाएँ,विकल्प दिखाएँ,help,conversation,hi
+सहायता,सहायता,help,conversation,hi
+कैसे इस्तेमाल करें,कैसे इस्तेमाल करें,help,conversation,hi
+चैटबॉट की सुविधाएँ,चैटबॉट की सुविधाएँ,help,conversation,hi
+how to grow rice,how grow rice,crop_rice,crop,en
+rice cultivation,rice cultivation,crop_rice,crop,en
+paddy farming guide,paddy farming guide,crop_rice,crop,en
+best season for paddy,best season paddy,crop_rice,crop,en
+rice irrigation schedule,rice irrigation schedule,crop_rice,crop,en
+fertilizer for rice crop,fertilizer rice crop,crop_rice,crop,en
+paddy soil requirement,paddy soil requirement,crop_rice,crop,en
+bhatta cultivation,bhatta cultivation,crop_rice,crop,en
+how much water does rice need,how much water rice need,crop_rice,crop,en
+rice farming tips,rice farming tips,crop_rice,crop,en
+paddy transplanting guide,paddy transplanting guide,crop_rice,crop,en
+grow paddy crop,grow paddy crop,crop_rice,crop,en
+rice yield tips,rice yield tips,crop_rice,crop,en
+ಭತ್ತ ಬೆಳೆಯುವುದು ಹೇಗೆ,ಭತ್ತ ಬೆಳೆಯುವುದು ಹೇಗೆ,crop_rice,crop,kn
+ಭತ್ತದ ಕೃಷಿ ಮಾಹಿತಿ,ಭತ್ತದ ಕೃಷಿ ಮಾಹಿತಿ,crop_rice,crop,kn
+ಭತ್ತಕ್ಕೆ ನೀರು ಮತ್ತು ಗೊಬ್ಬರ,ಭತ್ತಕ್ಕೆ ನೀರು ಮತ್ತು ಗೊಬ್ಬರ,crop_rice,crop,kn
+ಭತ್ತ ಬೆಳೆಯುವ ವಿಧಾನ,ಭತ್ತ ಬೆಳೆಯುವ ವಿಧಾನ,crop_rice,crop,kn
+ಭತ್ತದ ನಾಟಿ,ಭತ್ತದ ನಾಟಿ,crop_rice,crop,kn
+ಭತ್ತಕ್ಕೆ ಸೂಕ್ತ ಮಣ್ಣು,ಭತ್ತಕ್ಕೆ ಸೂಕ್ತ ಮಣ್ಣು,crop_rice,crop,kn
+ಭತ್ತದ ಹಂಗಾಮು,ಭತ್ತದ ಹಂಗಾಮು,crop_rice,crop,kn
+धान की खेती कैसे करें,धान की खेती कैसे करें,crop_rice,crop,hi
+चावल उगाने की विधि,चावल उगाने की विधि,crop_rice,crop,hi
+धान में खाद और सिंचाई,धान में खाद और सिंचाई,crop_rice,crop,hi
+धान की फसल के लिए मौसम,धान की फसल के लिए मौसम,crop_rice,crop,hi
+dhan ki kheti,dhan ki kheti,crop_rice,crop,en
+धान की रोपाई,धान की रोपाई,crop_rice,crop,hi
+धान के लिए मिट्टी,धान के लिए मिट्टी,crop_rice,crop,hi
+how to grow wheat,how grow wheat,crop_wheat,crop,en
+wheat cultivation,wheat cultivation,crop_wheat,crop,en
+wheat farming tips,wheat farming tips,crop_wheat,crop,en
+best time to sow wheat,best time sow wheat,crop_wheat,crop,en
+wheat irrigation stages,wheat irrigation stages,crop_wheat,crop,en
+fertilizer for wheat,fertilizer wheat,crop_wheat,crop,en
+gehu ki kheti,gehu ki kheti,crop_wheat,crop,en
+rabi wheat crop,rabi wheat crop,crop_wheat,crop,en
+wheat soil requirement,wheat soil requirement,crop_wheat,crop,en
+wheat yield improvement,wheat yield improvement,crop_wheat,crop,en
+wheat sowing guide,wheat sowing guide,crop_wheat,crop,en
+grow wheat,grow wheat,crop_wheat,crop,en
+ಗೋಧಿ ಬೆಳೆಯುವುದು ಹೇಗೆ,ಗೋಧಿ ಬೆಳೆಯುವುದು ಹೇಗೆ,crop_wheat,crop,kn
+ಗೋಧಿ ಕೃಷಿ ಮಾಹಿತಿ,ಗೋಧಿ ಕೃಷಿ ಮಾಹಿತಿ,crop_wheat,crop,kn
+ಗೋಧಿಗೆ ನೀರಾವರಿ ಮತ್ತು ಗೊಬ್ಬರ,ಗೋಧಿಗೆ ನೀರಾವರಿ ಮತ್ತು ಗೊಬ್ಬರ,crop_wheat,crop,kn
+ಗೋಧಿ ಬಿತ್ತನೆ ಸಮಯ,ಗೋಧಿ ಬಿತ್ತನೆ ಸಮಯ,crop_wheat,crop,kn
+ಗೋಧಿ ಬೆಳೆ ವಿಧಾನ,ಗೋಧಿ ಬೆಳೆ ವಿಧಾನ,crop_wheat,crop,kn
+ಗೋಧಿಗೆ ಸೂಕ್ತ ಮಣ್ಣು,ಗೋಧಿಗೆ ಸೂಕ್ತ ಮಣ್ಣು,crop_wheat,crop,kn
+गेहूँ की खेती कैसे करें,गेहूँ की खेती कैसे करें,crop_wheat,crop,hi
+गेहूँ बोने का सही समय,गेहूँ बोने का सही समय,crop_wheat,crop,hi
+गेहूँ में सिंचाई कब करें,गेहूँ में सिंचाई कब करें,crop_wheat,crop,hi
+गेहूँ की फसल में खाद,गेहूँ की फसल में खाद,crop_wheat,crop,hi
+गेहूँ उगाने का तरीका,गेहूँ उगाने का तरीका,crop_wheat,crop,hi
+गेहूँ के लिए मिट्टी,गेहूँ के लिए मिट्टी,crop_wheat,crop,hi
+how to grow ragi,how grow ragi,crop_ragi,crop,en
+ragi cultivation,ragi cultivation,crop_ragi,crop,en
+finger millet farming,finger millet farming,crop_ragi,crop,en
+ragi crop guide,ragi crop guide,crop_ragi,crop,en
+ragi in karnataka,ragi karnataka,crop_ragi,crop,en
+best soil for ragi,best soil ragi,crop_ragi,crop,en
+ragi fertilizer and water,ragi fertilizer water,crop_ragi,crop,en
+millet farming,millet farming,crop_ragi,crop,en
+grow finger millet,grow finger millet,crop_ragi,crop,en
+ragi sowing season,ragi sowing season,crop_ragi,crop,en
+ragi irrigation,ragi irrigation,crop_ragi,crop,en
+ರಾಗಿ ಬೆಳೆಯುವುದು ಹೇಗೆ,ರಾಗಿ ಬೆಳೆಯುವುದು ಹೇಗೆ,crop_ragi,crop,kn
+ರಾಗಿ ಕೃಷಿ ಮಾಹಿತಿ,ರಾಗಿ ಕೃಷಿ ಮಾಹಿತಿ,crop_ragi,crop,kn
+ರಾಗಿ ಬೆಳೆ ವಿಧಾನ,ರಾಗಿ ಬೆಳೆ ವಿಧಾನ,crop_ragi,crop,kn
+ರಾಗಿಗೆ ಗೊಬ್ಬರ,ರಾಗಿಗೆ ಗೊಬ್ಬರ,crop_ragi,crop,kn
+ರಾಗಿ ಬಿತ್ತನೆ,ರಾಗಿ ಬಿತ್ತನೆ,crop_ragi,crop,kn
+ರಾಗಿಗೆ ನೀರು,ರಾಗಿಗೆ ನೀರು,crop_ragi,crop,kn
+ರಾಗಿ ಕೃಷಿ,ರಾಗಿ ಕೃಷಿ,crop_ragi,crop,kn
+रागी की खेती कैसे करें,रागी की खेती कैसे करें,crop_ragi,crop,hi
+मड़ुआ खेती,मड़ुआ खेती,crop_ragi,crop,hi
+रागी उगाने की जानकारी,रागी उगाने की जानकारी,crop_ragi,crop,hi
+मिलेट खेती,मिलेट खेती,crop_ragi,crop,hi
+रागी की बुवाई,रागी की बुवाई,crop_ragi,crop,hi
+रागी में खाद,रागी में खाद,crop_ragi,crop,hi
+how to grow maize,how grow maize,crop_maize,crop,en
+maize cultivation,maize cultivation,crop_maize,crop,en
+corn farming guide,corn farming guide,crop_maize,crop,en
+makka ki kheti,makka ki kheti,crop_maize,crop,en
+maize fertilizer schedule,maize fertilizer schedule,crop_maize,crop,en
+irrigation for corn,irrigation corn,crop_maize,crop,en
+maize sowing season,maize sowing season,crop_maize,crop,en
+corn cultivation tips,corn cultivation tips,crop_maize,crop,en
+grow maize crop,grow maize crop,crop_maize,crop,en
+maize soil requirement,maize soil requirement,crop_maize,crop,en
+ಮೆಕ್ಕೆಜೋಳ ಬೆಳೆಯುವುದು ಹೇಗೆ,ಮೆಕ್ಕೆಜೋಳ ಬೆಳೆಯುವುದು ಹೇಗೆ,crop_maize,crop,kn
+ಮೆಕ್ಕೆಜೋಳ ಕೃಷಿ,ಮೆಕ್ಕೆಜೋಳ ಕೃಷಿ,crop_maize,crop,kn
+ಜೋಳ ಬೆಳೆಯುವ ಮಾಹಿತಿ,ಜೋಳ ಬೆಳೆಯುವ ಮಾಹಿತಿ,crop_maize,crop,kn
+ಮೆಕ್ಕೆಜೋಳಕ್ಕೆ ಗೊಬ್ಬರ,ಮೆಕ್ಕೆಜೋಳಕ್ಕೆ ಗೊಬ್ಬರ,crop_maize,crop,kn
+ಮೆಕ್ಕೆಜೋಳ ನೀರಾವರಿ,ಮೆಕ್ಕೆಜೋಳ ನೀರಾವರಿ,crop_maize,crop,kn
+ಮೆಕ್ಕೆಜೋಳ ಬಿತ್ತನೆ,ಮೆಕ್ಕೆಜೋಳ ಬಿತ್ತನೆ,crop_maize,crop,kn
+मक्का की खेती कैसे करें,मक्का की खेती कैसे करें,crop_maize,crop,hi
+मक्का उगाने की विधि,मक्का उगाने की विधि,crop_maize,crop,hi
+मक्का में खाद और पानी,मक्का में खाद और पानी,crop_maize,crop,hi
+मक्का बोने का समय,मक्का बोने का समय,crop_maize,crop,hi
+मक्का की सिंचाई,मक्का की सिंचाई,crop_maize,crop,hi
+मक्का फसल जानकारी,मक्का फसल जानकारी,crop_maize,crop,hi
+how to grow tomato,how grow tomato,crop_tomato,crop,en
+tomato cultivation,tomato cultivation,crop_tomato,crop,en
+tomato farming tips,tomato farming tips,crop_tomato,crop,en
+tomato plant care,tomato plant care,crop_tomato,crop,en
+tamatar ki kheti,tamatar ki kheti,crop_tomato,crop,en
+tomato soil and water,tomato soil water,crop_tomato,crop,en
+fertilizer for tomato,fertilizer tomato,crop_tomato,crop,en
+tomato staking,tomato staking,crop_tomato,crop,en
+tomato seedling transplanting,tomato seedling transplanting,crop_tomato,crop,en
+grow tomatoes at farm,grow tomatoes farm,crop_tomato,crop,en
+tomato irrigation,tomato irrigation,crop_tomato,crop,en
+ಟೊಮ್ಯಾಟೊ ಬೆಳೆಯುವುದು ಹೇಗೆ,ಟೊಮ್ಯಾಟೊ ಬೆಳೆಯುವುದು ಹೇಗೆ,crop_tomato,crop,kn
+ಟೊಮ್ಯಾಟೊ ಕೃಷಿ ಮಾಹಿತಿ,ಟೊಮ್ಯಾಟೊ ಕೃಷಿ ಮಾಹಿತಿ,crop_tomato,crop,kn
+ಟೊಮ್ಯಾಟೊ ಗಿಡದ ಆರೈಕೆ,ಟೊಮ್ಯಾಟೊ ಗಿಡದ ಆರೈಕೆ,crop_tomato,crop,kn
+ಟೊಮ್ಯಾಟೊ ನಾಟಿ,ಟೊಮ್ಯಾಟೊ ನಾಟಿ,crop_tomato,crop,kn
+ಟೊಮ್ಯಾಟೊಗೆ ಗೊಬ್ಬರ,ಟೊಮ್ಯಾಟೊಗೆ ಗೊಬ್ಬರ,crop_tomato,crop,kn
+ಟೊಮ್ಯಾಟೊ ನೀರಾವರಿ,ಟೊಮ್ಯಾಟೊ ನೀರಾವರಿ,crop_tomato,crop,kn
+टमाटर की खेती कैसे करें,टमाटर की खेती कैसे करें,crop_tomato,crop,hi
+टमाटर उगाने की विधि,टमाटर उगाने की विधि,crop_tomato,crop,hi
+टमाटर में खाद और सिंचाई,टमाटर में खाद और सिंचाई,crop_tomato,crop,hi
+टमाटर के पौधे की देखभाल,टमाटर के पौधे की देखभाल,crop_tomato,crop,hi
+टमाटर की रोपाई,टमाटर की रोपाई,crop_tomato,crop,hi
+टमाटर के लिए मिट्टी,टमाटर के लिए मिट्टी,crop_tomato,crop,hi
+how to grow cotton,how grow cotton,crop_cotton,crop,en
+cotton cultivation,cotton cultivation,crop_cotton,crop,en
+cotton farming guide,cotton farming guide,crop_cotton,crop,en
+kapas ki kheti,kapas ki kheti,crop_cotton,crop,en
+black soil for cotton,black soil cotton,crop_cotton,crop,en
+cotton crop care,cotton crop care,crop_cotton,crop,en
+cotton irrigation,cotton irrigation,crop_cotton,crop,en
+cotton fertilizer,cotton fertilizer,crop_cotton,crop,en
+cotton season,cotton season,crop_cotton,crop,en
+grow cotton plant,grow cotton plant,crop_cotton,crop,en
+cotton farming tips,cotton farming tips,crop_cotton,crop,en
+ಹತ್ತಿ ಬೆಳೆಯುವುದು ಹೇಗೆ,ಹತ್ತಿ ಬೆಳೆಯುವುದು ಹೇಗೆ,crop_cotton,crop,kn
+ಹತ್ತಿ ಕೃಷಿ ಮಾಹಿತಿ,ಹತ್ತಿ ಕೃಷಿ ಮಾಹಿತಿ,crop_cotton,crop,kn
+ಕಪ್ಪು ಮಣ್ಣಿನಲ್ಲಿ ಹತ್ತಿ,ಕಪ್ಪು ಮಣ್ಣಿನಲ್ಲಿ ಹತ್ತಿ,crop_cotton,crop,kn
+ಹತ್ತಿಗೆ ಗೊಬ್ಬರ,ಹತ್ತಿಗೆ ಗೊಬ್ಬರ,crop_cotton,crop,kn
+ಹತ್ತಿ ನೀರಾವರಿ,ಹತ್ತಿ ನೀರಾವರಿ,crop_cotton,crop,kn
+ಹತ್ತಿ ಬೆಳೆ ವಿಧಾನ,ಹತ್ತಿ ಬೆಳೆ ವಿಧಾನ,crop_cotton,crop,kn
+कपास की खेती कैसे करें,कपास की खेती कैसे करें,crop_cotton,crop,hi
+कपास उगाने का तरीका,कपास उगाने का तरीका,crop_cotton,crop,hi
+कपास की फसल में खाद,कपास की फसल में खाद,crop_cotton,crop,hi
+कपास के लिए काली मिट्टी,कपास के लिए काली मिट्टी,crop_cotton,crop,hi
+कपास में सिंचाई,कपास में सिंचाई,crop_cotton,crop,hi
+कपास की खेती,कपास की खेती,crop_cotton,crop,hi
+how to grow sugarcane,how grow sugarcane,crop_sugarcane,crop,en
+sugarcane cultivation,sugarcane cultivation,crop_sugarcane,crop,en
+ganna ki kheti,ganna ki kheti,crop_sugarcane,crop,en
+sugarcane farming,sugarcane farming,crop_sugarcane,crop,en
+sugarcane irrigation and fertilizer,sugarcane irrigation fertilizer,crop_sugarcane,crop,en
+best soil for sugarcane,best soil sugarcane,crop_sugarcane,crop,en
+sugarcane tips,sugarcane tips,crop_sugarcane,crop,en
+sugarcane planting season,sugarcane planting season,crop_sugarcane,crop,en
+sugarcane crop guide,sugarcane crop guide,crop_sugarcane,crop,en
+sugarcane mulching,sugarcane mulching,crop_sugarcane,crop,en
+sugarcane farming guide,sugarcane farming guide,crop_sugarcane,crop,en
+ಕಬ್ಬು ಬೆಳೆಯುವುದು ಹೇಗೆ,ಕಬ್ಬು ಬೆಳೆಯುವುದು ಹೇಗೆ,crop_sugarcane,crop,kn
+ಕಬ್ಬು ಕೃಷಿ ಮಾಹಿತಿ,ಕಬ್ಬು ಕೃಷಿ ಮಾಹಿತಿ,crop_sugarcane,crop,kn
+ಕಬ್ಬಿಗೆ ನೀರು ಮತ್ತು ಗೊಬ್ಬರ,ಕಬ್ಬಿಗೆ ನೀರು ಮತ್ತು ಗೊಬ್ಬರ,crop_sugarcane,crop,kn
+ಕಬ್ಬು ನಾಟಿ ವಿಧಾನ,ಕಬ್ಬು ನಾಟಿ ವಿಧಾನ,crop_sugarcane,crop,kn
+ಕಬ್ಬು ಬೆಳೆ,ಕಬ್ಬು ಬೆಳೆ,crop_sugarcane,crop,kn
+ಕಬ್ಬಿಗೆ ಮಣ್ಣು,ಕಬ್ಬಿಗೆ ಮಣ್ಣು,crop_sugarcane,crop,kn
+गन्ने की खेती कैसे करें,गन्ने की खेती कैसे करें,crop_sugarcane,crop,hi
+गन्ना उगाने की विधि,गन्ना उगाने की विधि,crop_sugarcane,crop,hi
+गन्ने में खाद और सिंचाई,गन्ने में खाद और सिंचाई,crop_sugarcane,crop,hi
+गन्ने की बुवाई,गन्ने की बुवाई,crop_sugarcane,crop,hi
+गन्ने की फसल,गन्ने की फसल,crop_sugarcane,crop,hi
+गन्ने के लिए मिट्टी,गन्ने के लिए मिट्टी,crop_sugarcane,crop,hi
+which crop should i grow,which crop grow,crop_general,crop,en
+best crop for my farm,best crop farm,crop_general,crop,en
+crop cultivation advice,crop cultivation advice,crop_general,crop,en
+seasonal crops,seasonal crops,crop_general,crop,en
+kharif crops,kharif crops,crop_general,crop,en
+rabi crops,rabi crops,crop_general,crop,en
+zaid crops,zaid crops,crop_general,crop,en
+crop rotation,crop rotation,crop_general,crop,en
+crop selection tips,crop selection tips,crop_general,crop,en
+suggest crops to grow,suggest crops grow,crop_general,crop,en
+farming advice,farming advice,crop_general,crop,en
+what crops grow in monsoon,what crops grow monsoon,crop_general,crop,en
+ಯಾವ ಬೆಳೆ ಬೆಳೆಯಬೇಕು,ಯಾವ ಬೆಳೆ ಬೆಳೆಯಬೇಕು,crop_general,crop,kn
+ಬೆಳೆ ಮಾರ್ಗದರ್ಶನ,ಬೆಳೆ ಮಾರ್ಗದರ್ಶನ,crop_general,crop,kn
+ಮುಂಗಾರು ಬೆಳೆಗಳು,ಮುಂಗಾರು ಬೆಳೆಗಳು,crop_general,crop,kn
+ಹಿಂಗಾರು ಬೆಳೆಗಳು,ಹಿಂಗಾರು ಬೆಳೆಗಳು,crop_general,crop,kn
+ಬೆಳೆ ಪರಿವರ್ತನೆ,ಬೆಳೆ ಪರಿವರ್ತನೆ,crop_general,crop,kn
+ಕೃಷಿ ಸಲಹೆ,ಕೃಷಿ ಸಲಹೆ,crop_general,crop,kn
+ಬೆಳೆ ಆಯ್ಕೆ,ಬೆಳೆ ಆಯ್ಕೆ,crop_general,crop,kn
+कौन सी फसल उगाएँ,कौन सी फसल उगाएँ,crop_general,crop,hi
+फसल मार्गदर्शन,फसल मार्गदर्शन,crop_general,crop,hi
+खरीफ फसलें,खरीफ फसलें,crop_general,crop,hi
+रबी फसलें,रबी फसलें,crop_general,crop,hi
+फसल चक्र,फसल चक्र,crop_general,crop,hi
+जायद फसलें,जायद फसलें,crop_general,crop,hi
+फसल चुनाव की सलाह,फसल चुनाव की सलाह,crop_general,crop,hi
+irrigation tips,irrigation tips,irrigation_guidance,crop,en
+drip irrigation,drip irrigation,irrigation_guidance,crop,en
+how often to water crops,how often water crops,irrigation_guidance,crop,en
+save water in farming,save water farming,irrigation_guidance,crop,en
+sprinkler irrigation,sprinkler irrigation,irrigation_guidance,crop,en
+best irrigation method,best irrigation method,irrigation_guidance,crop,en
+watering schedule,watering schedule,irrigation_guidance,crop,en
+water management,water management,irrigation_guidance,crop,en
+micro irrigation benefits,micro irrigation benefits,irrigation_guidance,crop,en
+when to irrigate crops,when irrigate crops,irrigation_guidance,crop,en
+irrigation advice,irrigation advice,irrigation_guidance,crop,en
+ನೀರಾವರಿ ಸಲಹೆ,ನೀರಾವರಿ ಸಲಹೆ,irrigation_guidance,crop,kn
+ಹನಿ ನೀರಾವರಿ,ಹನಿ ನೀರಾವರಿ,irrigation_guidance,crop,kn
+ಬೆಳೆಗೆ ಎಷ್ಟು ನೀರು ಕೊಡಬೇಕು,ಬೆಳೆಗೆ ಎಷ್ಟು ನೀರು ಕೊಡಬೇಕು,irrigation_guidance,crop,kn
+ನೀರು ಉಳಿತಾಯ,ನೀರು ಉಳಿತಾಯ,irrigation_guidance,crop,kn
+ತುಂತುರು ನೀರಾವರಿ,ತುಂತುರು ನೀರಾವರಿ,irrigation_guidance,crop,kn
+ಸ್ಪ್ರಿಂಕ್ಲರ್ ನೀರಾವರಿ,ಸ್ಪ್ರಿಂಕ್ಲರ್ ನೀರಾವರಿ,irrigation_guidance,crop,kn
+ನೀರು ನಿರ್ವಹಣೆ,ನೀರು ನಿರ್ವಹಣೆ,irrigation_guidance,crop,kn
+सिंचाई की जानकारी,सिंचाई की जानकारी,irrigation_guidance,crop,hi
+टपक सिंचाई,टपक सिंचाई,irrigation_guidance,crop,hi
+फसल को पानी कब दें,फसल को पानी कब दें,irrigation_guidance,crop,hi
+पानी बचाने के उपाय,पानी बचाने के उपाय,irrigation_guidance,crop,hi
+फव्वारा सिंचाई,फव्वारा सिंचाई,irrigation_guidance,crop,hi
+ड्रिप सिंचाई फायदे,ड्रिप सिंचाई फायदे,irrigation_guidance,crop,hi
+सिंचाई विधि,सिंचाई विधि,irrigation_guidance,crop,hi
+fertilizer recommendation,fertilizer recommendation,fertilizer_guidance,soil,en
+npk fertilizer,npk fertilizer,fertilizer_guidance,soil,en
+organic fertilizer,organic fertilizer,fertilizer_guidance,soil,en
+vermicompost,vermicompost,fertilizer_guidance,soil,en
+how to use urea,how use urea,fertilizer_guidance,soil,en
+biofertilizer,biofertilizer,fertilizer_guidance,soil,en
+natural manure,natural manure,fertilizer_guidance,soil,en
+nutrient deficiency in plants,nutrient deficiency plants,fertilizer_guidance,soil,en
+when to apply fertilizer,when apply fertilizer,fertilizer_guidance,soil,en
+compost making,compost making,fertilizer_guidance,soil,en
+urea dosage tips,urea dosage tips,fertilizer_guidance,soil,en
+manure guidance,manure guidance,fertilizer_guidance,soil,en
+ಗೊಬ್ಬರ ಬಳಕೆ,ಗೊಬ್ಬರ ಬಳಕೆ,fertilizer_guidance,soil,kn
+ಸಾವಯವ ಗೊಬ್ಬರ,ಸಾವಯವ ಗೊಬ್ಬರ,fertilizer_guidance,soil,kn
+ಎನ್ ಪಿ ಕೆ ಗೊಬ್ಬರ,ಎನ್ ಪಿ ಕೆ ಗೊಬ್ಬರ,fertilizer_guidance,soil,kn
+ಎರೆಹುಳು ಗೊಬ್ಬರ,ಎರೆಹುಳು ಗೊಬ್ಬರ,fertilizer_guidance,soil,kn
+ಯೂರಿಯಾ ಬಳಕೆ,ಯೂರಿಯಾ ಬಳಕೆ,fertilizer_guidance,soil,kn
+ಜೈವಿಕ ಗೊಬ್ಬರ,ಜೈವಿಕ ಗೊಬ್ಬರ,fertilizer_guidance,soil,kn
+ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ,ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ,fertilizer_guidance,soil,kn
+खाद की जानकारी,खाद की जानकारी,fertilizer_guidance,soil,hi
+जैविक खाद,जैविक खाद,fertilizer_guidance,soil,hi
+NPK उर्वरक,npk उर्वरक,fertilizer_guidance,soil,hi
+वर्मीकम्पोस्ट,वर्मीकम्पोस्ट,fertilizer_guidance,soil,hi
+यूरिया कब डालें,यूरिया कब डालें,fertilizer_guidance,soil,hi
+गोबर की खाद,गोबर की खाद,fertilizer_guidance,soil,hi
+उर्वरक सलाह,उर्वरक सलाह,fertilizer_guidance,soil,hi
+soil testing,soil testing,soil_testing,soil,en
+how to test soil,how test soil,soil_testing,soil,en
+soil ph test,soil ph test,soil_testing,soil,en
+test my soil,test soil,soil_testing,soil,en
+collect soil sample,collect soil sample,soil_testing,soil,en
+where to test soil,where test soil,soil_testing,soil,en
+soil lab near me,soil lab near,soil_testing,soil,en
+check soil nutrients,check soil nutrients,soil_testing,soil,en
+soil sampling steps,soil sampling steps,soil_testing,soil,en
+how to take soil sample,how take soil sample,soil_testing,soil,en
+ಮಣ್ಣು ಪರೀಕ್ಷೆ,ಮಣ್ಣು ಪರೀಕ್ಷೆ,soil_testing,soil,kn
+ಮಣ್ಣಿನ ಮಾದರಿ ಸಂಗ್ರಹ,ಮಣ್ಣಿನ ಮಾದರಿ ಸಂಗ್ರಹ,soil_testing,soil,kn
+ಮಣ್ಣಿನ pH ಪರೀಕ್ಷೆ,ಮಣ್ಣಿನ ph ಪರೀಕ್ಷೆ,soil_testing,soil,kn
+ಮಣ್ಣು ಪರೀಕ್ಷೆ ಹೇಗೆ,ಮಣ್ಣು ಪರೀಕ್ಷೆ ಹೇಗೆ,soil_testing,soil,kn
+ಮಣ್ಣು ಪರೀಕ್ಷಾ ಕೇಂದ್ರ,ಮಣ್ಣು ಪರೀಕ್ಷಾ ಕೇಂದ್ರ,soil_testing,soil,kn
+ಮಣ್ಣು ತಪಾಸಣೆ,ಮಣ್ಣು ತಪಾಸಣೆ,soil_testing,soil,kn
+मिट्टी की जाँच कैसे करें,मिट्टी की जाँच कैसे करें,soil_testing,soil,hi
+मृदा परीक्षण,मृदा परीक्षण,soil_testing,soil,hi
+मिट्टी का नमूना कैसे लें,मिट्टी का नमूना कैसे लें,soil_testing,soil,hi
+मिट्टी का pH,मिट्टी का ph,soil_testing,soil,hi
+मिट्टी जाँच प्रयोगशाला,मिट्टी जाँच प्रयोगशाला,soil_testing,soil,hi
+मिट्टी टेस्ट,मिट्टी टेस्ट,soil_testing,soil,hi
+improve soil fertility,improve soil fertility,soil_improvement,soil,en
+soil management,soil management,soil_improvement,soil,en
+acidic soil fix,acidic soil fix,soil_improvement,soil,en
+alkaline soil treatment,alkaline soil treatment,soil_improvement,soil,en
+soil erosion control,soil erosion control,soil_improvement,soil,en
+organic matter in soil,organic matter soil,soil_improvement,soil,en
+green manure,green manure,soil_improvement,soil,en
+poor soil quality,poor soil quality,soil_improvement,soil,en
+how to make soil fertile,how make soil fertile,soil_improvement,soil,en
+soil conservation,soil conservation,soil_improvement,soil,en
+lime and gypsum for soil,lime gypsum soil,soil_improvement,soil,en
+healthy soil tips,healthy soil tips,soil_improvement,soil,en
+ಮಣ್ಣಿನ ಫಲವತ್ತತೆ ಹೆಚ್ಚಿಸುವುದು ಹೇಗೆ,ಮಣ್ಣಿನ ಫಲವತ್ತತೆ ಹೆಚ್ಚಿಸುವುದು ಹೇಗೆ,soil_improvement,soil,kn
+ಮಣ್ಣಿನ ನಿರ್ವಹಣೆ,ಮಣ್ಣಿನ ನಿರ್ವಹಣೆ,soil_improvement,soil,kn
+ಮಣ್ಣು ಸುಧಾರಣೆ,ಮಣ್ಣು ಸುಧಾರಣೆ,soil_improvement,soil,kn
+ಹಸಿರೆಲೆ ಗೊಬ್ಬರ,ಹಸಿರೆಲೆ ಗೊಬ್ಬರ,soil_improvement,soil,kn
+ಮಣ್ಣಿನ ಸವಕಳಿ ತಡೆ,ಮಣ್ಣಿನ ಸವಕಳಿ ತಡೆ,soil_improvement,soil,kn
+ಆಮ್ಲೀಯ ಮಣ್ಣು,ಆಮ್ಲೀಯ ಮಣ್ಣು,soil_improvement,soil,kn
+मिट्टी की उर्वरता कैसे बढ़ाएँ,मिट्टी की उर्वरता कैसे बढ़ाएँ,soil_improvement,soil,hi
+मिट्टी सुधार के उपाय,मिट्टी सुधार के उपाय,soil_improvement,soil,hi
+अम्लीय मिट्टी का उपचार,अम्लीय मिट्टी का उपचार,soil_improvement,soil,hi
+मृदा प्रबंधन,मृदा प्रबंधन,soil_improvement,soil,hi
+हरी खाद,हरी खाद,soil_improvement,soil,hi
+क्षारीय मिट्टी सुधार,क्षारीय मिट्टी सुधार,soil_improvement,soil,hi
+leaf blight,leaf blight,disease_blight,disease,en
+late blight potato,late blight potato,disease_blight,disease,en
+early blight tomato,early blight tomato,disease_blight,disease,en
+brown spots on leaves,brown spots leaves,disease_blight,disease,en
+blight disease treatment,blight disease treatment,disease_blight,disease,en
+leaves turning brown and drying,leaves turning brown drying,disease_blight,disease,en
+fungal blight,fungal blight,disease_blight,disease,en
+black spots on tomato leaves,black spots tomato leaves,disease_blight,disease,en
+prevent leaf blight,prevent leaf blight,disease_blight,disease,en
+blight symptoms,blight symptoms,disease_blight,disease,en
+ಎಲೆ ಕೊಳೆ ರೋಗ,ಎಲೆ ಕೊಳೆ ರೋಗ,disease_blight,disease,kn
+ಅಂಗಮಾರಿ ರೋಗ,ಅಂಗಮಾರಿ ರೋಗ,disease_blight,disease,kn
+ಟೊಮ್ಯಾಟೊ ಎಲೆ ಚುಕ್ಕೆ,ಟೊಮ್ಯಾಟೊ ಎಲೆ ಚುಕ್ಕೆ,disease_blight,disease,kn
+ಆಲೂಗಡ್ಡೆ ಕೊಳೆ ರೋಗ,ಆಲೂಗಡ್ಡೆ ಕೊಳೆ ರೋಗ,disease_blight,disease,kn
+ಎಲೆ ಮೇಲೆ ಕಂದು ಚುಕ್ಕೆ,ಎಲೆ ಮೇಲೆ ಕಂದು ಚುಕ್ಕೆ,disease_blight,disease,kn
+ಅಂಗಮಾರಿ ತಡೆಗಟ್ಟುವಿಕೆ,ಅಂಗಮಾರಿ ತಡೆಗಟ್ಟುವಿಕೆ,disease_blight,disease,kn
+झुलसा रोग,झुलसा रोग,disease_blight,disease,hi
+पत्ती झुलसा,पत्ती झुलसा,disease_blight,disease,hi
+टमाटर पत्तियों पर भूरे धब्बे,टमाटर पत्तियों पर भूरे धब्बे,disease_blight,disease,hi
+आलू में पछेती झुलसा,आलू में पछेती झुलसा,disease_blight,disease,hi
+अगेती झुलसा,अगेती झुलसा,disease_blight,disease,hi
+झुलसा रोग से बचाव,झुलसा रोग से बचाव,disease_blight,disease,hi
+powdery mildew,powdery mildew,disease_rust_mildew,disease,en
+white powder on leaves,white powder leaves,disease_rust_mildew,disease,en
+leaf rust,leaf rust,disease_rust_mildew,disease,en
+orange spots on wheat,orange spots wheat,disease_rust_mildew,disease,en
+downy mildew,downy mildew,disease_rust_mildew,disease,en
+yellow fungus on leaves,yellow fungus leaves,disease_rust_mildew,disease,en
+fungal infection in crops,fungal infection crops,disease_rust_mildew,disease,en
+rust disease wheat,rust disease wheat,disease_rust_mildew,disease,en
+mildew prevention,mildew prevention,disease_rust_mildew,disease,en
+white fungus on leaf,white fungus leaf,disease_rust_mildew,disease,en
+ಬೂದಿ ರೋಗ,ಬೂದಿ ರೋಗ,disease_rust_mildew,disease,kn
+ಎಲೆ ತುಕ್ಕು ರೋಗ,ಎಲೆ ತುಕ್ಕು ರೋಗ,disease_rust_mildew,disease,kn
+ಎಲೆ ಮೇಲೆ ಬಿಳಿ ಪುಡಿ,ಎಲೆ ಮೇಲೆ ಬಿಳಿ ಪುಡಿ,disease_rust_mildew,disease,kn
+ಗೋಧಿ ತುಕ್ಕು ರೋಗ,ಗೋಧಿ ತುಕ್ಕು ರೋಗ,disease_rust_mildew,disease,kn
+ಬೂದಿ ರೋಗ ತಡೆಗಟ್ಟುವಿಕೆ,ಬೂದಿ ರೋಗ ತಡೆಗಟ್ಟುವಿಕೆ,disease_rust_mildew,disease,kn
+ಶಿಲೀಂಧ್ರ ರೋಗ,ಶಿಲೀಂಧ್ರ ರೋಗ,disease_rust_mildew,disease,kn
+चूर्णिल आसिता,चूर्णिल आसिता,disease_rust_mildew,disease,hi
+पत्तियों पर सफेद पाउडर,पत्तियों पर सफेद पाउडर,disease_rust_mildew,disease,hi
+गेहूँ में रतुआ रोग,गेहूँ में रतुआ रोग,disease_rust_mildew,disease,hi
+फफूँद रोग,फफूँद रोग,disease_rust_mildew,disease,hi
+पाउडरी मिल्ड्यू,पाउडरी मिल्ड्यू,disease_rust_mildew,disease,hi
+रतुआ रोग बचाव,रतुआ रोग बचाव,disease_rust_mildew,disease,hi
+pest control,pest control,disease_pest_control,disease,en
+insects eating leaves,insects eating leaves,disease_pest_control,disease,en
+aphids on crop,aphids crop,disease_pest_control,disease,en
+whitefly control,whitefly control,disease_pest_control,disease,en
+bollworm,bollworm,disease_pest_control,disease,en
+stem borer,stem borer,disease_pest_control,disease,en
+neem oil spray,neem oil spray,disease_pest_control,disease,en
+organic pest management,organic pest management,disease_pest_control,disease,en
+ipm,ipm,disease_pest_control,disease,en
+how to stop insects,how stop insects,disease_pest_control,disease,en
+sticky traps for pests,sticky traps pests,disease_pest_control,disease,en
+pheromone trap,pheromone trap,disease_pest_control,disease,en
+ಕೀಟ ನಿಯಂತ್ರಣ,ಕೀಟ ನಿಯಂತ್ರಣ,disease_pest_control,disease,kn
+ಗಿಡಕ್ಕೆ ಹುಳು ಬಿದ್ದಿದೆ,ಗಿಡಕ್ಕೆ ಹುಳು ಬಿದ್ದಿದೆ,disease_pest_control,disease,kn
+ಬೇವಿನ ಎಣ್ಣೆ ಸಿಂಪಡಣೆ,ಬೇವಿನ ಎಣ್ಣೆ ಸಿಂಪಡಣೆ,disease_pest_control,disease,kn
+ಬಿಳಿ ನೊಣ ನಿಯಂತ್ರಣ,ಬಿಳಿ ನೊಣ ನಿಯಂತ್ರಣ,disease_pest_control,disease,kn
+ಸಮಗ್ರ ಕೀಟ ನಿರ್ವಹಣೆ,ಸಮಗ್ರ ಕೀಟ ನಿರ್ವಹಣೆ,disease_pest_control,disease,kn
+ಹುಳು ನಿಯಂತ್ರಣ,ಹುಳು ನಿಯಂತ್ರಣ,disease_pest_control,disease,kn
+कीट नियंत्रण,कीट नियंत्रण,disease_pest_control,disease,hi
+फसल में कीड़े लग गए,फसल में कीड़े लग गए,disease_pest_control,disease,hi
+सफेद मक्खी,सफेद मक्खी,disease_pest_control,disease,hi
+नीम तेल का छिड़काव,नीम तेल का छिड़काव,disease_pest_control,disease,hi
+तना छेदक,तना छेदक,disease_pest_control,disease,hi
+कीड़ों से बचाव,कीड़ों से बचाव,disease_pest_control,disease,hi
+plant disease,plant disease,disease_general,disease,en
+my plant is dying,plant dying,disease_general,disease,en
+yellow leaves problem,yellow leaves problem,disease_general,disease,en
+leaf curl virus,leaf curl virus,disease_general,disease,en
+root rot,root rot,disease_general,disease,en
+crop disease diagnosis,crop disease diagnosis,disease_general,disease,en
+why are leaves yellowing,why leaves yellowing,disease_general,disease,en
+wilting plants,wilting plants,disease_general,disease,en
+plant health problem,plant health problem,disease_general,disease,en
+disease symptoms in crops,disease symptoms crops,disease_general,disease,en
+sick crop advice,sick crop advice,disease_general,disease,en
+ಸಸ್ಯ ರೋಗ,ಸಸ್ಯ ರೋಗ,disease_general,disease,kn
+ಎಲೆ ಹಳದಿ ಆಗುತ್ತಿದೆ,ಎಲೆ ಹಳದಿ ಆಗುತ್ತಿದೆ,disease_general,disease,kn
+ಬೇರು ಕೊಳೆ ರೋಗ,ಬೇರು ಕೊಳೆ ರೋಗ,disease_general,disease,kn
+ಗಿಡ ಒಣಗುತ್ತಿದೆ,ಗಿಡ ಒಣಗುತ್ತಿದೆ,disease_general,disease,kn
+ಎಲೆ ಮುರುಟು ರೋಗ,ಎಲೆ ಮುರುಟು ರೋಗ,disease_general,disease,kn
+ಬೆಳೆ ರೋಗ ಮಾಹಿತಿ,ಬೆಳೆ ರೋಗ ಮಾಹಿತಿ,disease_general,disease,kn
+पौधे की बीमारी,पौधे की बीमारी,disease_general,disease,hi
+पत्तियाँ पीली पड़ रही हैं,पत्तियाँ पीली पड़ रही हैं,disease_general,disease,hi
+पत्ता मरोड़ रोग,पत्ता मरोड़ रोग,disease_general,disease,hi
+पौधा मुरझा रहा है,पौधा मुरझा रहा है,disease_general,disease,hi
+जड़ सड़न रोग,जड़ सड़न रोग,disease_general,disease,hi
+फसल बीमारी,फसल बीमारी,disease_general,disease,hi
+weather today,weather today,weather_query,weather,en
+will it rain today,rain today,weather_query,weather,en
+weather forecast,weather forecast,weather_query,weather,en
+temperature today,temperature today,weather_query,weather,en
+farming weather advice,farming weather advice,weather_query,weather,en
+rain update,rain update,weather_query,weather,en
+humidity,humidity,weather_query,weather,en
+monsoon forecast,monsoon forecast,weather_query,weather,en
+mausam,mausam,weather_query,weather,en
+live weather update,live weather update,weather_query,weather,en
+check weather,check weather,weather_query,weather,en
+today rain chance,today rain chance,weather_query,weather,en
+ಇಂದಿನ ಹವಾಮಾನ,ಇಂದಿನ ಹವಾಮಾನ,weather_query,weather,kn
+ಮಳೆ ಬರುತ್ತದೆಯೇ,ಮಳೆ ಬರುತ್ತದೆಯೇ,weather_query,weather,kn
+ಹವಾಮಾನ ವರದಿ,ಹವಾಮಾನ ವರದಿ,weather_query,weather,kn
+ತಾಪಮಾನ,ತಾಪಮಾನ,weather_query,weather,kn
+ಮಳೆ ಮುನ್ಸೂಚನೆ,ಮಳೆ ಮುನ್ಸೂಚನೆ,weather_query,weather,kn
+ಇಂದಿನ ಮಳೆ ಮಾಹಿತಿ,ಇಂದಿನ ಮಳೆ ಮಾಹಿತಿ,weather_query,weather,kn
+आज का मौसम,आज का मौसम,weather_query,weather,hi
+क्या बारिश होगी,क्या बारिश होगी,weather_query,weather,hi
+मौसम पूर्वानुमान,मौसम पूर्वानुमान,weather_query,weather,hi
+तापमान कैसा है,तापमान कैसा है,weather_query,weather,hi
+बारिश की संभावना,बारिश की संभावना,weather_query,weather,hi
+मौसम अपडेट,मौसम अपडेट,weather_query,weather,hi
+pm kisan,pm kisan,scheme_pm_kisan,scheme,en
+pm kisan samman nidhi,pm kisan samman nidhi,scheme_pm_kisan,scheme,en
+6000 rupees farmer scheme,6000 rupees farmer scheme,scheme_pm_kisan,scheme,en
+pm kisan eligibility,pm kisan eligibility,scheme_pm_kisan,scheme,en
+how to apply pm kisan,how apply pm kisan,scheme_pm_kisan,scheme,en
+pm kisan status,pm kisan status,scheme_pm_kisan,scheme,en
+farmer income support scheme,farmer income support scheme,scheme_pm_kisan,scheme,en
+pmkisan portal,pmkisan portal,scheme_pm_kisan,scheme,en
+pm kisan ekyc,pm kisan ekyc,scheme_pm_kisan,scheme,en
+2000 installment scheme,2000 installment scheme,scheme_pm_kisan,scheme,en
+ಪಿಎಂ ಕಿಸಾನ್,ಪಿಎಂ ಕಿಸಾನ್,scheme_pm_kisan,scheme,kn
+ಪಿಎಂ ಕಿಸಾನ್ ಯೋಜನೆ,ಪಿಎಂ ಕಿಸಾನ್ ಯೋಜನೆ,scheme_pm_kisan,scheme,kn
+6000 ರೂಪಾಯಿ ಯೋಜನೆ,6000 ರೂಪಾಯಿ ಯೋಜನೆ,scheme_pm_kisan,scheme,kn
+ರೈತ ಸಮ್ಮಾನ್ ನಿಧಿ,ರೈತ ಸಮ್ಮಾನ್ ನಿಧಿ,scheme_pm_kisan,scheme,kn
+ಪಿಎಂ ಕಿಸಾನ್ ಅರ್ಜಿ,ಪಿಎಂ ಕಿಸಾನ್ ಅರ್ಜಿ,scheme_pm_kisan,scheme,kn
+ಕಿಸಾನ್ ಸಮ್ಮಾನ್,ಕಿಸಾನ್ ಸಮ್ಮಾನ್,scheme_pm_kisan,scheme,kn
+पीएम किसान,पीएम किसान,scheme_pm_kisan,scheme,hi
+पीएम किसान सम्मान निधि,पीएम किसान सम्मान निधि,scheme_pm_kisan,scheme,hi
+6000 रुपये वाली योजना,6000 रुपये वाली योजना,scheme_pm_kisan,scheme,hi
+किसान योजना आवेदन,किसान योजना आवेदन,scheme_pm_kisan,scheme,hi
+पीएम किसान पात्रता,पीएम किसान पात्रता,scheme_pm_kisan,scheme,hi
+पीएम किसान eKYC,पीएम किसान ekyc,scheme_pm_kisan,scheme,hi
+pmfby,pmfby,scheme_pmfby,scheme,en
+crop insurance scheme,crop insurance scheme,scheme_pmfby,scheme,en
+fasal bima yojana,fasal bima yojana,scheme_pmfby,scheme,en
+pradhan mantri fasal bima,pradhan mantri fasal bima,scheme_pmfby,scheme,en
+insurance for crop loss,insurance crop loss,scheme_pmfby,scheme,en
+how to claim crop insurance,how claim crop insurance,scheme_pmfby,scheme,en
+rain damage insurance,rain damage insurance,scheme_pmfby,scheme,en
+pmfby premium,pmfby premium,scheme_pmfby,scheme,en
+pmfby apply online,pmfby apply online,scheme_pmfby,scheme,en
+crop loss compensation,crop loss compensation,scheme_pmfby,scheme,en
+ಬೆಳೆ ವಿಮೆ,ಬೆಳೆ ವಿಮೆ,scheme_pmfby,scheme,kn
+ಫಸಲ್ ಬೀಮಾ ಯೋಜನೆ,ಫಸಲ್ ಬೀಮಾ ಯೋಜನೆ,scheme_pmfby,scheme,kn
+ಬೆಳೆ ನಷ್ಟ ವಿಮೆ,ಬೆಳೆ ನಷ್ಟ ವಿಮೆ,scheme_pmfby,scheme,kn
+ಪ್ರಧಾನ ಮಂತ್ರಿ ಫಸಲ್ ಬೀಮಾ,ಪ್ರಧಾನ ಮಂತ್ರಿ ಫಸಲ್ ಬೀಮಾ,scheme_pmfby,scheme,kn
+ಬೆಳೆ ವಿಮೆ ಅರ್ಜಿ,ಬೆಳೆ ವಿಮೆ ಅರ್ಜಿ,scheme_pmfby,scheme,kn
+ಬೆಳೆ ವಿಮೆ ಪ್ರೀಮಿಯಂ,ಬೆಳೆ ವಿಮೆ ಪ್ರೀಮಿಯಂ,scheme_pmfby,scheme,kn
+फसल बीमा योजना,फसल बीमा योजना,scheme_pmfby,scheme,hi
+प्रधानमंत्री फसल बीमा,प्रधानमंत्री फसल बीमा,scheme_pmfby,scheme,hi
+फसल नुकसान का मुआवजा,फसल नुकसान का मुआवजा,scheme_pmfby,scheme,hi
+pmfby आवेदन,pmfby आवेदन,scheme_pmfby,scheme,hi
+फसल बीमा कैसे कराएँ,फसल बीमा कैसे कराएँ,scheme_pmfby,scheme,hi
+बीमा प्रीमियम,बीमा प्रीमियम,scheme_pmfby,scheme,hi
+kcc,kcc,scheme_kcc,scheme,en
+kisan credit card,kisan credit card,scheme_kcc,scheme,en
+farmer loan,farmer loan,scheme_kcc,scheme,en
+low interest agriculture loan,low interest agriculture loan,scheme_kcc,scheme,en
+how to apply kisan credit card,how apply kisan credit card,scheme_kcc,scheme,en
+agricultural credit,agricultural credit,scheme_kcc,scheme,en
+kcc eligibility,kcc eligibility,scheme_kcc,scheme,en
+kcc bank loan,kcc bank loan,scheme_kcc,scheme,en
+short term farm loan,short term farm loan,scheme_kcc,scheme,en
+kcc card benefits,kcc card benefits,scheme_kcc,scheme,en
+ಕಿಸಾನ್ ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್,ಕಿಸಾನ್ ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್,scheme_kcc,scheme,kn
+ರೈತ ಸಾಲ ಯೋಜನೆ,ರೈತ ಸಾಲ ಯೋಜನೆ,scheme_kcc,scheme,kn
+ಕಡಿಮೆ ಬಡ್ಡಿ ಕೃಷಿ ಸಾಲ,ಕಡಿಮೆ ಬಡ್ಡಿ ಕೃಷಿ ಸಾಲ,scheme_kcc,scheme,kn
+ಕೆಸಿಸಿ ಕಾರ್ಡ್,ಕೆಸಿಸಿ ಕಾರ್ಡ್,scheme_kcc,scheme,kn
+ಕೃಷಿ ಸಾಲ,ಕೃಷಿ ಸಾಲ,scheme_kcc,scheme,kn
+ಕೆಸಿಸಿ ಅರ್ಜಿ,ಕೆಸಿಸಿ ಅರ್ಜಿ,scheme_kcc,scheme,kn
+किसान क्रेडिट कार्ड,किसान क्रेडिट कार्ड,scheme_kcc,scheme,hi
+केसीसी लोन,केसीसी लोन,scheme_kcc,scheme,hi
+किसान सस्ता ऋण,किसान सस्ता ऋण,scheme_kcc,scheme,hi
+खेती के लिए लोन,खेती के लिए लोन,scheme_kcc,scheme,hi
+केसीसी आवेदन,केसीसी आवेदन,scheme_kcc,scheme,hi
+केसीसी पात्रता,केसीसी पात्रता,scheme_kcc,scheme,hi
+soil health card scheme,soil health card scheme,scheme_soil_health_card,scheme,en
+free soil test government,free soil test government,scheme_soil_health_card,scheme,en
+shc portal,shc portal,scheme_soil_health_card,scheme,en
+government soil testing card,government soil testing card,scheme_soil_health_card,scheme,en
+soil health card benefits,soil health card benefits,scheme_soil_health_card,scheme,en
+shc scheme apply,shc scheme apply,scheme_soil_health_card,scheme,en
+soil health card download,soil health card download,scheme_soil_health_card,scheme,en
+soil health card 12 parameters,soil health card 12 parameters,scheme_soil_health_card,scheme,en
+soil health card,soil health card,scheme_soil_health_card,scheme,en
+ಮಣ್ಣು ಆರೋಗ್ಯ ಕಾರ್ಡ್ ಯೋಜನೆ,ಮಣ್ಣು ಆರೋಗ್ಯ ಕಾರ್ಡ್ ಯೋಜನೆ,scheme_soil_health_card,scheme,kn
+ಸರ್ಕಾರಿ ಮಣ್ಣು ಪರೀಕ್ಷೆ ಕಾರ್ಡ್,ಸರ್ಕಾರಿ ಮಣ್ಣು ಪರೀಕ್ಷೆ ಕಾರ್ಡ್,scheme_soil_health_card,scheme,kn
+ಮಣ್ಣು ಆರೋಗ್ಯ ಕಾರ್ಡ್,ಮಣ್ಣು ಆರೋಗ್ಯ ಕಾರ್ಡ್,scheme_soil_health_card,scheme,kn
+SHC ಯೋಜನೆ,shc ಯೋಜನೆ,scheme_soil_health_card,scheme,kn
+ಮಣ್ಣು ಆರೋಗ್ಯ ಕಾರ್ಡ್ ಸೌಲಭ್ಯ,ಮಣ್ಣು ಆರೋಗ್ಯ ಕಾರ್ಡ್ ಸೌಲಭ್ಯ,scheme_soil_health_card,scheme,kn
+मृदा स्वास्थ्य कार्ड योजना,मृदा स्वास्थ्य कार्ड योजना,scheme_soil_health_card,scheme,hi
+सरकारी मिट्टी जाँच कार्ड,सरकारी मिट्टी जाँच कार्ड,scheme_soil_health_card,scheme,hi
+मृदा स्वास्थ्य कार्ड,मृदा स्वास्थ्य कार्ड,scheme_soil_health_card,scheme,hi
+सॉइल हेल्थ कार्ड लाभ,सॉइल हेल्थ कार्ड लाभ,scheme_soil_health_card,scheme,hi
+SHC पोर्टल,shc पोर्टल,scheme_soil_health_card,scheme,hi
+government schemes for farmers,government schemes farmers,scheme_general,scheme,en
+subsidy for farming,subsidy farming,scheme_general,scheme,en
+agriculture schemes india,agriculture schemes india,scheme_general,scheme,en
+karnataka farmer schemes,karnataka farmer schemes,scheme_general,scheme,en
+drip irrigation subsidy,drip irrigation subsidy,scheme_general,scheme,en
+e-nam,e nam,scheme_general,scheme,en
+pmksy,pmksy,scheme_general,scheme,en
+list govt schemes,list govt schemes,scheme_general,scheme,en
+farmer welfare programs,farmer welfare programs,scheme_general,scheme,en
+online mandi portal,online mandi portal,scheme_general,scheme,en
+ಸರ್ಕಾರಿ ಕೃಷಿ ಯೋಜನೆಗಳು,ಸರ್ಕಾರಿ ಕೃಷಿ ಯೋಜನೆಗಳು,scheme_general,scheme,kn
+ರೈತರಿಗೆ ಸಬ್ಸಿಡಿ,ರೈತರಿಗೆ ಸಬ್ಸಿಡಿ,scheme_general,scheme,kn
+ಕರ್ನಾಟಕ ರೈತ ಯೋಜನೆಗಳು,ಕರ್ನಾಟಕ ರೈತ ಯೋಜನೆಗಳು,scheme_general,scheme,kn
+ಹನಿ ನೀರಾವರಿ ಸಬ್ಸಿಡಿ,ಹನಿ ನೀರಾವರಿ ಸಬ್ಸಿಡಿ,scheme_general,scheme,kn
+ಸರ್ಕಾರಿ ಯೋಜನೆಗಳ ಪಟ್ಟಿ,ಸರ್ಕಾರಿ ಯೋಜನೆಗಳ ಪಟ್ಟಿ,scheme_general,scheme,kn
+ಕೃಷಿ ಸಬ್ಸಿಡಿ,ಕೃಷಿ ಸಬ್ಸಿಡಿ,scheme_general,scheme,kn
+किसानों के लिए सरकारी योजनाएँ,किसानों के लिए सरकारी योजनाएँ,scheme_general,scheme,hi
+कृषि सब्सिडी,कृषि सब्सिडी,scheme_general,scheme,hi
+सरकारी सहायता योजना,सरकारी सहायता योजना,scheme_general,scheme,hi
+ड्रिप सिंचाई सब्सिडी,ड्रिप सिंचाई सब्सिडी,scheme_general,scheme,hi
+सरकारी योजनाओं की सूची,सरकारी योजनाओं की सूची,scheme_general,scheme,hi
+ई-नाम मंडी,ई नाम मंडी,scheme_general,scheme,hi

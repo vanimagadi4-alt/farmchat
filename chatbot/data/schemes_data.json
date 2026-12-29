@@ -1,0 +1,144 @@
+{
+  "schemes": [
+    {
+      "id": "pm_kisan",
+      "name": {"en": "PM-KISAN Samman Nidhi", "kn": "ಪಿಎಂ-ಕಿಸಾನ್ ಸಮ್ಮಾನ್ ನಿಧಿ", "hi": "पीएम-किसान सम्मान निधि"},
+      "portal": "https://pmkisan.gov.in",
+      "benefit": {
+        "en": "Rs. 6,000/year paid in 3 equal installments of Rs. 2,000 directly into bank accounts (DBT).",
+        "kn": "ಅರ್ಹ ರೈತ ಕುಟುಂಬಗಳಿಗೆ ವರ್ಷಕ್ಕೆ ರೂ. 6,000 (ರೂ. 2,000 ರ 3 ಕಂತುಗಳು) ನೇರ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ.",
+        "hi": "₹6,000 प्रति वर्ष (₹2,000 की 3 किस्तों में) सीधे बैंक खाते में (DBT)।"
+      },
+      "eligibility": {
+        "en": "Eligible landholding farmer families as per official PM-KISAN guidelines (eKYC & Aadhaar-seeded bank account mandatory).",
+        "kn": "ಅಧಿಕೃತ ಮಾರ್ಗಸೂಚಿಯಂತೆ ಅರ್ಹ ಭೂಹಿಡುವಳಿದಾರ ರೈತ ಕುಟುಂಬಗಳು (eKYC ಮತ್ತು ಆಧಾರ್ ಲಿಂಕ್ ಅಗತ್ಯ).",
+        "hi": "सरकारी दिशानिर्देशों के अनुसार पात्र भूमिधारक किसान परिवार (eKYC व आधार लिंक खाता अनिवार्य)।"
+      },
+      "how_to_apply": {
+        "en": "Apply online at pmkisan.gov.in ('New Farmer Registration') or visit your nearest CSC / Agriculture Office.",
+        "kn": "pmkisan.gov.in ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ಅಥವಾ ಹತ್ತಿರದ CSC / ಕೃಷಿ ಕಚೇರಿಯಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+        "hi": "pmkisan.gov.in पर ऑनलाइन या नजदीकी CSC / कृषि कार्यालय में आवेदन करें।"
+      }
+    },
+    {
+      "id": "pmfby",
+      "name": {"en": "PMFBY (Crop Insurance)", "kn": "PMFBY (ಬೆಳೆ ವಿಮೆ ಯೋಜನೆ)", "hi": "PMFBY (प्रधानमंत्री फसल बीमा)"},
+      "portal": "https://pmfby.gov.in",
+      "benefit": {
+        "en": "Financial protection against crop loss from natural calamities, pests, and diseases.",
+        "kn": "ಪ್ರಕೃತಿ ವಿಕೋಪ, ಕೀಟ ಮತ್ತು ರೋಗಗಳಿಂದಾಗುವ ಬೆಳೆ ನಷ್ಟಕ್ಕೆ ಆರ್ಥಿಕ ವಿಮಾ ರಕ್ಷಣೆ.",
+        "hi": "प्राकृतिक आपदा, कीट और रोगों से फसल नुकसान पर वित्तीय सुरक्षा।"
+      },
+      "eligibility": {
+        "en": "Farmers growing notified crops in notified areas (typical farmer premium: 2% Kharif, 1.5% Rabi, 5% commercial/horticultural).",
+        "kn": "ಅಧಿಸೂಚಿತ ಪ್ರದೇಶದ ರೈತರು (ಸಾಮಾನ್ಯ ಪ್ರೀಮಿಯಂ: ಮುಂಗಾರು 2%, ಹಿಂಗಾರು 1.5%, ವಾಣಿಜ್ಯ 5%).",
+        "hi": "अधिसूचित फसलों के किसान (सामान्य प्रीमियम: खरीफ 2%, रबी 1.5%, बागवानी/वाणिज्यिक 5%)।"
+      },
+      "how_to_apply": {
+        "en": "Enroll before seasonal deadline at pmfby.gov.in, bank branch, CSC, or district agriculture office.",
+        "kn": "ಕೊನೆಯ ದಿನಾಂಕದೊಳಗೆ pmfby.gov.in, ಬ್ಯಾಂಕ್ ಅಥವಾ CSC ಮೂಲಕ ನೋಂದಾಯಿಸಿ.",
+        "hi": "अंतिम तिथि से पहले pmfby.gov.in, बैंक या CSC केंद्र से पंजीकरण कराएँ।"
+      }
+    },
+    {
+      "id": "kcc",
+      "name": {"en": "Kisan Credit Card (KCC)", "kn": "ಕಿಸಾನ್ ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್ (KCC)", "hi": "किसान क्रेडिट कार्ड (KCC)"},
+      "portal": "https://www.myscheme.gov.in/schemes/kcc",
+      "benefit": {
+        "en": "Timely, affordable short-term agricultural credit for crop production, seeds, fertilizers, and allied activities.",
+        "kn": "ಬೀಜ, ಗೊಬ್ಬರ, ಕೃಷಿ ಮತ್ತು ಪಶುಸಂಗೋಪನೆಗೆ ಕಡಿಮೆ ಬಡ್ಡಿ ದರದ ಅಲ್ಪಾವಧಿ ಸಾಲ.",
+        "hi": "बीज, खाद, खेती व पशुपालन हेतु रियायती ब्याज दर पर अल्पकालिक ऋण।"
+      },
+      "eligibility": {
+        "en": "Owner cultivators, tenant farmers, oral lessees, and SHGs/JLGs engaged in farming/allied sectors.",
+        "kn": "ರೈತರು, ಗೇಣಿದಾರರು ಮತ್ತು ಸ್ವಸಹಾಯ ಸಂಘಗಳು.",
+        "hi": "किसान, बटाईदार और स्वयं सहायता समूह।"
+      },
+      "how_to_apply": {
+        "en": "Visit any commercial bank, cooperative bank, or RRB with land records, Aadhaar, and passport photo.",
+        "kn": "ಜಮೀನು ದಾಖಲೆ, ಆಧಾರ್ ಮತ್ತು ಫೋಟೋದೊಂದಿಗೆ ಹತ್ತಿರದ ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+        "hi": "भूमि कागजात, आधार व फोटो लेकर नजदीकी बैंक / सहकारी बैंक में आवेदन करें।"
+      }
+    },
+    {
+      "id": "shc",
+      "name": {"en": "Soil Health Card Scheme", "kn": "ಮಣ್ಣು ಆರೋಗ್ಯ ಕಾರ್ಡ್ ಯೋಜನೆ", "hi": "मृदा स्वास्थ्य कार्ड योजना"},
+      "portal": "https://soilhealth.dac.gov.in",
+      "benefit": {
+        "en": "Soil testing across 12 nutrient parameters with crop-wise fertilizer recommendations.",
+        "kn": "12 ಮಣ್ಣಿನ ಪೋಷಕಾಂಶಗಳ ಪರೀಕ್ಷೆ ಮತ್ತು ಬೆಳೆವಾರು ಗೊಬ್ಬರ ಶಿಫಾರಸು.",
+        "hi": "12 पोषक तत्वों की मिट्टी जाँच और फसलवार उर्वरक सिफारिश।"
+      },
+      "eligibility": {
+        "en": "All farmers across India.",
+        "kn": "ಭಾರತದ ಎಲ್ಲಾ ರೈತರು.",
+        "hi": "भारत के सभी किसान।"
+      },
+      "how_to_apply": {
+        "en": "Submit a soil sample at your nearest KVK/Agriculture Office or check soilhealth.dac.gov.in.",
+        "kn": "ಹತ್ತಿರದ KVK / ಕೃಷಿ ಇಲಾಖೆಗೆ ಮಣ್ಣಿನ ಮಾದರಿ ನೀಡಿ ಅಥವಾ soilhealth.dac.gov.in ಪರಿಶೀಲಿಸಿ.",
+        "hi": "नजदीकी KVK/कृषि कार्यालय में मिट्टी नमूना दें या soilhealth.dac.gov.in देखें।"
+      }
+    },
+    {
+      "id": "pmksy",
+      "name": {"en": "PMKSY (Per Drop More Crop)", "kn": "PMKSY (ಹನಿ ನೀರಾವರಿ ಯೋಜನೆ)", "hi": "PMKSY (प्रति बूंद अधिक फसल)"},
+      "portal": "https://pmksy.gov.in",
+      "benefit": {
+        "en": "Financial assistance/subsidy for adopting drip and sprinkler micro-irrigation systems.",
+        "kn": "ಹನಿ ಮತ್ತು ತುಂತುರು ನೀರಾವರಿ ಅಳವಡಿಕೆಗೆ ಸರ್ಕಾರಿ ಸಬ್ಸಿಡಿ ನೆರವು.",
+        "hi": "ड्रिप और स्प्रिंकलर सूक्ष्म सिंचाई प्रणाली अपनाने पर सरकारी सब्सिडी।"
+      },
+      "eligibility": {
+        "en": "Farmers with cultivable land and water source; subsidy share varies by state & farmer category.",
+        "kn": "ಕೃಷಿ ಭೂಮಿ ಮತ್ತು ನೀರಿನ ಮೂಲ ಹೊಂದಿರುವ ರೈತರು (ರಾಜ್ಯ ನಿಯಮದಂತೆ ಸಬ್ಸಿಡಿ).",
+        "hi": "खेती योग्य भूमि व जल स्रोत वाले किसान (राज्य के अनुसार सब्सिडी)।"
+      },
+      "how_to_apply": {
+        "en": "Apply through your state horticulture/agriculture portal or district office (e.g., Karnataka Raitha Mitra / RSK).",
+        "kn": "ರಾಜ್ಯ ತೋಟಗಾರಿಕೆ/ಕೃಷಿ ಪೋರ್ಟಲ್ ಅಥವಾ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರ (RSK) ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+        "hi": "राज्य कृषि/उद्यान पोर्टल या नजदीकी जिला कृषि कार्यालय में आवेदन करें।"
+      }
+    },
+    {
+      "id": "enam",
+      "name": {"en": "e-NAM (Online Agri Market)", "kn": "e-NAM (ಆನ್‌ಲೈನ್ ಕೃಷಿ ಮಾರುಕಟ್ಟೆ)", "hi": "e-NAM (ऑनलाइन कृषि बाजार)"},
+      "portal": "https://enam.gov.in",
+      "benefit": {
+        "en": "Pan-India electronic trading portal connecting APMCs for transparent price discovery.",
+        "kn": "ಪಾರದರ್ಶಕ ಬೆಲೆ ಮತ್ತು ಉತ್ತಮ ಮಾರುಕಟ್ಟೆಗಾಗಿ ದೇಶಾದ್ಯಂತ ಆನ್‌ಲೈನ್ ಕೃಷಿ ವ್ಯಾಪಾರ.",
+        "hi": "पारदर्शी भाव और बेहतर बिक्री के लिए देशभर की मंडियों को जोड़ने वाला ऑनलाइन पोर्टल।"
+      },
+      "eligibility": {
+        "en": "Farmers selling produce through e-NAM-integrated APMC mandis.",
+        "kn": "e-NAM ಸಂಪರ್ಕಿತ APMC ಮಾರುಕಟ್ಟೆಗಳಲ್ಲಿ ಮಾರಾಟ ಮಾಡುವ ರೈತರು.",
+        "hi": "e-NAM से जुड़ी APMC मंडियों में उपज बेचने वाले किसान।"
+      },
+      "how_to_apply": {
+        "en": "Register free at enam.gov.in or at your local APMC mandi with ID proof and bank details.",
+        "kn": "enam.gov.in ಅಥವಾ ಸ್ಥಳೀಯ APMC ಯಲ್ಲಿ ಉಚಿತವಾಗಿ ನೋಂದಾಯಿಸಿ.",
+        "hi": "enam.gov.in या स्थानीय APMC मंडी में निःशुल्क पंजीकरण करें।"
+      }
+    },
+    {
+      "id": "bhoomi_rsk",
+      "name": {"en": "Karnataka Raitha Mitra & Bhoomi", "kn": "ಕರ್ನಾಟಕ ರೈತ ಮಿತ್ರ & ಭೂಮಿ", "hi": "कर्नाटक रैता मित्र व भूमि पोर्टल"},
+      "portal": "https://raitamitra.karnataka.gov.in",
+      "benefit": {
+        "en": "Official Karnataka services for RTC/Pahani land records (Bhoomi), subsidies, seed distribution, and Krishi Bhagya updates.",
+        "kn": "RTC/ಪಹಣಿ ದಾಖಲೆ (ಭೂಮಿ), ಬೀಜ ವಿತರಣೆ, ಕೃಷಿ ಭಾಗ್ಯ ಮತ್ತು ರಾಜ್ಯ ಸಬ್ಸಿಡಿ ಮಾಹಿತಿ.",
+        "hi": "कर्नाटक के किसानों हेतु भूमि रिकॉर्ड (RTC), बीज वितरण और राज्य सब्सिडी जानकारी।"
+      },
+      "eligibility": {
+        "en": "Farmers in Karnataka (other states have equivalent portals via state agriculture departments).",
+        "kn": "ಕರ್ನಾಟಕ ರಾಜ್ಯದ ರೈತರು.",
+        "hi": "कर्नाटक राज्य के किसान (अन्य राज्यों के अपने पोर्टल हैं)।"
+      },
+      "how_to_apply": {
+        "en": "Visit https://raitamitra.karnataka.gov.in or your nearest Raitha Samparka Kendra (RSK).",
+        "kn": "https://raitamitra.karnataka.gov.in ಅಥವಾ ಹತ್ತಿರದ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರ (RSK) ಗೆ ಭೇಟಿ ನೀಡಿ.",
+        "hi": "https://raitamitra.karnataka.gov.in या नजदीकी RSK पर जाएँ।"
+      }
+    }
+  ]
+}

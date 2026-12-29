@@ -1,0 +1,124 @@
+{
+  "diseases": [
+    {
+      "id": "early_late_blight",
+      "crop": "Tomato / Potato",
+      "name": {"en": "Early & Late Blight", "kn": "ಅಂಗಮಾರಿ / ಕೊಳೆ ರೋಗ (Blight)", "hi": "अगेती और पछेती झुलसा"},
+      "symptoms": {
+        "en": "Dark brown spots with concentric rings (early blight) or water-soaked lesions turning black with white fungal growth under humid leaves (late blight).",
+        "kn": "ಎಲೆಗಳ ಮೇಲೆ ವೃತ್ತಾಕಾರದ ಕಂದು ಚುಕ್ಕೆಗಳು ಅಥವಾ ತೇವಾಂಶ ಹೆಚ್ಚಿದ್ದಾಗ ನೀರಿನಿಂದ ತೋಯ್ದಂತಹ ಕಪ್ಪು ಕಲೆಗಳು.",
+        "hi": "पत्तियों पर छल्लेदार गहरे भूरे धब्बे (अगेती) या नमी में पानी भीगे काले धब्बे व सफेद फफूँद (पछेती)।"
+      },
+      "prevention": {
+        "en": "Use certified disease-free seed, ensure good spacing and airflow, avoid overhead irrigation, remove infected leaves, rotate crops every season.",
+        "kn": "ರೋಗಮುಕ್ತ ಬೀಜ ಬಳಸಿ, ಗಿಡಗಳ ನಡುವೆ ಸರಿಯಾದ ಅಂತರವಿಡಿ, ರೋಗಗ್ರಸ್ತ ಎಲೆಗಳನ್ನು ನಾಶಮಾಡಿ, ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ.",
+        "hi": "प्रमाणित रोगमुक्त बीज लगाएँ, उचित दूरी रखें, ऊपर से सिंचाई से बचें, संक्रमित पत्ते हटाएँ व फसल चक्र अपनाएँ।"
+      },
+      "expert_note": {
+        "en": "Always consult a local KVK / agricultural officer before applying fungicides to confirm diagnosis and safe dosage.",
+        "kn": "ಶಿಲೀಂಧ್ರನಾಶಕ ಸಿಂಪಡಿಸುವ ಮುನ್ನ KVK / ಕೃಷಿ ಅಧಿಕಾರಿಗಳಿಂದ ನಿಖರ ರೋಗ ಪತ್ತೆ ಮಾಡಿಸಿ.",
+        "hi": "किसी भी फफूँदनाशक के उपयोग से पहले KVK या कृषि अधिकारी से सलाह अवश्य लें।"
+      }
+    },
+    {
+      "id": "powdery_mildew",
+      "crop": "Pea / Grapes / Chilli / Cucurbits",
+      "name": {"en": "Powdery Mildew", "kn": "ಬೂದಿ ರೋಗ (Powdery Mildew)", "hi": "चूर्णिल आसिता (पाउडरी मिल्ड्यू)"},
+      "symptoms": {
+        "en": "White talcum-like powdery patches on upper leaf surfaces, stems, and buds; leads to yellowing and curling.",
+        "kn": "ಎಲೆ ಮತ್ತು ಕಾಂಡಗಳ ಮೇಲೆ ಬಿಳಿ ಪುಡಿಯಂತಹ ಪದರ; ಎಲೆಗಳು ಹಳದಿಯಾಗಿ ಮುದುಡುತ್ತವೆ.",
+        "hi": "पत्तियों, तनों व कलियों पर सफेद पाउडर की परत; पत्ते पीले पड़कर मुड़ने लगते हैं।"
+      },
+      "prevention": {
+        "en": "Plant resistant varieties, avoid excess nitrogen, prune dense foliage for sunlight, maintain dry leaves during evening.",
+        "kn": "ರೋಗ ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಬೆಳೆಯಿರಿ, ಅತಿಯಾದ ಯೂರಿಯಾ ತಪ್ಪಿಸಿ, ಗಾಳಿ-ಬೆಳಕು ಬೀಳುವಂತೆ ನೋಡಿಕೊಳ್ಳಿ.",
+        "hi": "रोगरोधी किस्में चुनें, अधिक नाइट्रोजन न दें, घनी पत्तियों की छँटाई करें।"
+      },
+      "expert_note": {
+        "en": "Consult agricultural extension staff for recommended sulfur or bio-fungicide schedules.",
+        "kn": "ಸೂಕ್ತ ಚಿಕಿತ್ಸಾ ಕ್ರಮಕ್ಕಾಗಿ ಕೃಷಿ ವಿಸ್ತರಣಾ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "hi": "अनुशंसित उपचार के लिए कृषि विशेषज्ञ से संपर्क करें।"
+      }
+    },
+    {
+      "id": "wheat_rust",
+      "crop": "Wheat",
+      "name": {"en": "Leaf & Yellow Rust", "kn": "ತುಕ್ಕು ರೋಗ (Rust)", "hi": "गेहूँ का रतुआ रोग"},
+      "symptoms": {
+        "en": "Orange-yellow stripes or reddish-brown dusty pustules on leaf blades that rub off onto fingers.",
+        "kn": "ಎಲೆಗಳ ಮೇಲೆ ಕಿತ್ತಳೆ-ಹಳದಿ ಪಟ್ಟೆಗಳು ಅಥವಾ ಕಂದು ಬಣ್ಣದ ಪುಡಿ ಚುಕ್ಕೆಗಳು.",
+        "hi": "पत्तियों पर नारंगी-पीली धारियाँ या लाल-भूरे पाउडर जैसे धब्बे जो हाथ पर लग जाते हैं।"
+      },
+      "prevention": {
+        "en": "Sow recommended rust-resistant wheat varieties, avoid late sowing, monitor fields during cool foggy mornings.",
+        "kn": "ತುಕ್ಕು ರೋಗ ನಿರೋಧಕ ಗೋಧಿ ತಳಿಗಳನ್ನು ಬೆಳೆಯಿರಿ ಮತ್ತು ತಂಪು ಮಂಜಿನ ಸಮಯದಲ್ಲಿ ಹೊಲವನ್ನು ಗಮನಿಸಿ.",
+        "hi": "रतुआ रोधी किस्मों की समय पर बुवाई करें और कोहरे वाले मौसम में निगरानी रखें।"
+      },
+      "expert_note": {
+        "en": "Report sudden rust outbreaks immediately to your district agriculture office or KVK.",
+        "kn": "ತಕ್ಷಣವೇ ಜಿಲ್ಲಾ ಕೃಷಿ ಕಚೇರಿ ಅಥವಾ KVK ಗೆ ಮಾಹಿತಿ ನೀಡಿ.",
+        "hi": "अचानक प्रकोप होने पर तुरंत जिला कृषि कार्यालय या KVK को सूचित करें।"
+      }
+    },
+    {
+      "id": "rice_blast",
+      "crop": "Rice (Paddy)",
+      "name": {"en": "Rice Blast", "kn": "ಭತ್ತದ ಬೆಂಕಿ ರೋಗ (Blast)", "hi": "धान का झोंका (ब्लास्ट) रोग"},
+      "symptoms": {
+        "en": "Spindle-shaped (diamond) spots with grey centers and dark brown borders on leaves; neck rot causes empty panicles.",
+        "kn": "ಎಲೆಗಳ ಮೇಲೆ ಬೂದು ಮಧ್ಯಭಾಗದ ಕಂದು ಅಂಚಿನ ಕಣ್ಣಿನಾಕಾರದ ಚುಕ್ಕೆಗಳು; ತೆನೆ ಜೊಳ್ಳಾಗುತ್ತದೆ.",
+        "hi": "पत्तियों पर भूरे किनारे व धूसर केंद्र वाले आँख जैसे धब्बे; बालियाँ खाली रह सकती हैं।"
+      },
+      "prevention": {
+        "en": "Use blast-resistant varieties, avoid excessive nitrogen, treat seeds before sowing, maintain proper water levels.",
+        "kn": "ನಿರೋಧಕ ತಳಿ ಬಳಸಿ, ಅತಿಯಾದ ಯೂರಿಯಾ ತಪ್ಪಿಸಿ, ಬಿತ್ತನೆಗೆ ಮುನ್ನ ಬೀಜೋಪಚಾರ ಮಾಡಿ.",
+        "hi": "प्रतिरोधी किस्में लगाएँ, अधिक यूरिया से बचें, बुवाई से पहले बीजोपचार करें।"
+      },
+      "expert_note": {
+        "en": "Seek expert diagnosis at KVK to differentiate blast from brown spot before spraying.",
+        "kn": "ಔಷಧಿ ಸಿಂಪಡಿಸುವ ಮುನ್ನ KVK ತಜ್ಞರಿಂದ ನಿಖರ ಪರೀಕ್ಷೆ ಮಾಡಿಸಿ.",
+        "hi": "छिड़काव से पहले KVK विशेषज्ञ से सटीक पहचान कराएँ।"
+      }
+    },
+    {
+      "id": "leaf_curl_virus",
+      "crop": "Chilli / Tomato / Cotton",
+      "name": {"en": "Leaf Curl Virus", "kn": "ಎಲೆ ಮುರುಟು ರೋಗ (Leaf Curl)", "hi": "पत्ता मरोड़ विषाणु रोग"},
+      "symptoms": {
+        "en": "Upward or downward curling of leaves, thickened veins, stunted plant growth, fewer flowers and fruits.",
+        "kn": "ಎಲೆಗಳು ಮೇಲಕ್ಕೆ/ಕೆಳಕ್ಕೆ ಮುರುಟಿಕೊಳ್ಳುತ್ತವೆ, ಗಿಡದ ಬೆಳವಣಿಗೆ ಕುಂಠಿತವಾಗುತ್ತದೆ.",
+        "hi": "पत्तियाँ ऊपर/नीचे मुड़ना, नसें मोटी होना, पौधा बौना रहना व कम फल लगना।"
+      },
+      "prevention": {
+        "en": "Control whitefly/thrips vectors with yellow sticky traps, raise seedlings under insect-proof net, remove infected plants early.",
+        "kn": "ಹಳದಿ ಅಂಟು ಬಲೆ ಬಳಸಿ ಬಿಳಿ ನೊಣ ನಿಯಂತ್ರಿಸಿ, ಸಸಿಗಳನ್ನು ನೆಟ್‌ನಲ್ಲಿ ಬೆಳೆಯಿರಿ, ರೋಗಗ್ರಸ್ತ ಗಿಡ ಕಿತ್ತು ಹಾಕಿ.",
+        "hi": "पीले चिपचिपे ट्रैप से सफेद मक्खी रोकें, नेट हाउस में पौध तैयार करें व रोगी पौधे तुरंत हटाएँ।"
+      },
+      "expert_note": {
+        "en": "Viral diseases have no chemical cure; consult experts for vector management and tolerant hybrids.",
+        "kn": "ವೈರಸ್ ರೋಗಕ್ಕೆ ನೇರ ಔಷಧಿ ಇಲ್ಲ; ವಾಹಕ ಕೀಟ ನಿಯಂತ್ರಣಕ್ಕೆ ತಜ್ಞರ ಸಲಹೆ ಪಡೆಯಿರಿ.",
+        "hi": "विषाणु रोग का सीधा रासायनिक इलाज नहीं; कीट नियंत्रण हेतु विशेषज्ञ सलाह लें।"
+      }
+    },
+    {
+      "id": "root_rot",
+      "crop": "Pulses / Cotton / Vegetables",
+      "name": {"en": "Root Rot / Wilt", "kn": "ಬೇರು ಕೊಳೆ / ಬಾಡುವ ರೋಗ", "hi": "जड़ सड़न / उकठा रोग"},
+      "symptoms": {
+        "en": "Sudden drooping and yellowing of healthy plants even when soil has moisture; dark discolored decaying roots.",
+        "kn": "ಮಣ್ಣಿನಲ್ಲಿ ತೇವಾಂಶ ಇದ್ದರೂ ಗಿಡಗಳು ಹಠಾತ್ತನೆ ಬಾಡುತ್ತವೆ ಮತ್ತು ಬೇರುಗಳು ಕಪ್ಪಾಗಿ ಕೊಳೆಯುತ್ತವೆ.",
+        "hi": "नमी होने के बावजूद पौधों का अचानक मुरझाना व जड़ों का काला होकर सड़ना।"
+      },
+      "prevention": {
+        "en": "Improve field drainage, avoid waterlogging, practice 2–3 year crop rotation, use Trichoderma-treated seeds/FYM as advised.",
+        "kn": "ನೀರು ನಿಲ್ಲದಂತೆ ಬಸಿಕಾಲುವೆ ಮಾಡಿ, ಬೆಳೆ ಪರಿವರ್ತನೆ ಮತ್ತು ಟ್ರೈಕೋಡರ್ಮ ಬೀಜೋಪಚಾರ ಮಾಡಿ.",
+        "hi": "खेत का जल निकास सुधारें, फसल चक्र अपनाएँ व सलाह अनुसार ट्राइकोडर्मा का प्रयोग करें।"
+      },
+      "expert_note": {
+        "en": "Bring a freshly uprooted sample with soil to your local agricultural lab for pathogen identification.",
+        "kn": "ನಿಖರ ಪರೀಕ್ಷೆಗಾಗಿ ಬೇರು ಸಹಿತ ಗಿಡದ ಮಾದರಿಯನ್ನು ಕೃಷಿ ಪ್ರಯೋಗಾಲಯಕ್ಕೆ ತೋರಿಸಿ.",
+        "hi": "सटीक जाँच हेतु जड़ सहित ताजा पौधा नजदीकी कृषि प्रयोगशाला में दिखाएँ।"
+      }
+    }
+  ]
+}
