@@ -9,13 +9,6 @@ from __future__ import annotations
 import os
 from pathlib import Path
 
-try:
-    from dotenv import load_dotenv
-    load_dotenv()
-except ImportError:
-    pass
-
-
 # ---------------------------------------------------------------------------
 # Project Directories & File Paths
 # ---------------------------------------------------------------------------
@@ -25,6 +18,12 @@ MODELS_DIR = BASE_DIR / "models"
 DB_DIR = BASE_DIR / "database"
 ASSETS_DIR = BASE_DIR / "assets"
 FONTS_DIR = ASSETS_DIR / "fonts"
+
+try:
+    from dotenv import load_dotenv
+    load_dotenv(BASE_DIR / ".env")
+except ImportError:
+    pass
 
 INTENTS_PATH = DATA_DIR / "farming_intents.json"
 DATASET_CSV_PATH = DATA_DIR / "farming_dataset.csv"

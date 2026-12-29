@@ -62,11 +62,12 @@ class SmartFarmingChatbot:
 
     def load_resources(self) -> None:
         """Load intents JSON, trained ML model, TF-IDF vectorizer, and stored metrics."""
-        with open(self.intents_path, "r", encoding="utf-8") as f:
-            data = json.load(f)
-        self.responses_map = {
-            item["tag"]: item["responses"] for item in data.get("intents", [])
-        }
+        if self.intents_path.exists():
+            with open(self.intents_path, "r", encoding="utf-8") as f:
+                data = json.load(f)
+            self.responses_map = {
+                item["tag"]: item["responses"] for item in data.get("intents", [])
+            }
 
         if self.model_path.exists() and self.vectorizer_path.exists():
             self.model = joblib.load(self.model_path)

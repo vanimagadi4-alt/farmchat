@@ -8,27 +8,40 @@ Supports **English**, **ಕನ್ನಡ (Kannada)**, and **हिंदी (Hind
 
 ## Quick Start (Windows / VS Code)
 
-1. Open this folder (`C:\Users\DELL\OneDrive\Desktop\chatbot`) in **VS Code**.
+1. Open the project root (`C:\Users\DELL\OneDrive\Desktop\chatbot\farmchat`) in **VS Code**.
 2. Open the VS Code terminal and verify the virtual environment:
    ```powershell
-   .\.venv\Scripts\python.exe scripts\check_env.py
+   .\.venv\Scripts\python.exe .\chatbot\scripts\check_env.py
    ```
 3. *(Optional)* Retrain the AI model (pre-trained model is already included in `models/`):
    ```powershell
-   .\.venv\Scripts\python.exe ml\train_model.py
+   Set-Location .\chatbot
+   ..\.venv\Scripts\python.exe .\ml\train_model.py
    ```
 4. Test the chatbot in **terminal mode**:
    ```powershell
-   .\.venv\Scripts\python.exe cli_chatbot.py
+   ..\.venv\Scripts\python.exe .\cli_chatbot.py
    ```
 5. Launch the **Kivy Mobile App**:
    ```powershell
-   .\.venv\Scripts\python.exe main.py
+   ..\.venv\Scripts\python.exe .\main.py
    ```
 6. Run the **automated test suite**:
    ```powershell
-   .\.venv\Scripts\pytest.exe -v
+   ..\.venv\Scripts\python.exe -m pytest -v
    ```
+
+## Run in the local browser
+
+The desktop Kivy window requires native Windows DLL support. As a no-install browser
+fallback, start the mobile-style localhost interface:
+
+```powershell
+Set-Location C:\Users\DELL\OneDrive\Desktop\chatbot\farmchat
+.\.venv\Scripts\python.exe .\chatbot\web_app.py 8000
+```
+
+Then open <http://localhost:8000>.
 
 *(Optional)* For **live weather data**, copy `.env.example` to `.env`, add your free [OpenWeatherMap](https://openweathermap.org/api) API key, or enter it inside the app's **Settings** screen. Without an API key, the app runs smoothly in clearly labeled **Demo/Offline Mode**.
 

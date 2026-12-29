@@ -24,7 +24,7 @@ version = 1.0.0
 # (list) Application requirements
 # Note: Buildozer cross-compiles pure-Python & python-for-android recipes.
 # For scikit-learn/scipy on Android, see docs/06_ANDROID_APK_GUIDE.md
-requirements = python3,kivy==2.3.0,numpy,requests,urllib3,certifi,charset-normalizer,idna,sqlite3,joblib,pillow,android
+requirements = python3,kivy==2.3.2,numpy,scipy,scikit-learn,requests,urllib3,certifi,charset-normalizer,idna,sqlite3,joblib,pillow,python-dotenv,android
 
 # (str) Supported orientation (landscape, portrait or all)
 orientation = portrait
