@@ -216,7 +216,7 @@ class WeatherScreen(Screen):
                 row_card = RoundedCard(
                     orientation="horizontal",
                     size_hint_y=None,
-                    height=dp(48),
+                    height=dp(58),
                     padding=[dp(12), dp(6), dp(12), dp(6)],
                 )
                 row_card.add_widget(
@@ -240,12 +240,16 @@ class WeatherScreen(Screen):
                 )
                 row_card.add_widget(
                     Label(
-                        text=f"{day['temp_c']}°C / {day['humidity']}%",
-                        font_size=dp(12.5),
+                        text=(
+                            f"{day['temp_c']}°C / {day['humidity']}%\n"
+                            f"Rain {day.get('rain_mm', 0)} mm | "
+                            f"up to {round(day.get('rain_probability', 0) * 100)}%"
+                        ),
+                        font_size=dp(10.5),
                         bold=True,
                         color=config.COLORS["info"],
                         font_name=font,
-                        size_hint_x=0.28,
+                        size_hint_x=0.32,
                     )
                 )
                 self.content_box.add_widget(row_card)

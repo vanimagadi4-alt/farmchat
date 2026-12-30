@@ -73,6 +73,18 @@ class WeatherService:
 
             forecast_list = self._fetch_forecast(city_name, key)
             advice = generate_farming_advice(temp_c, humidity, condition, rain_mm, wind_kmh)
+            for day in forecast_list:
+                if day["rain_mm"] >= 5:
+                    advice.append(
+                        f"Rain forecast for {day['date']}: about {day['rain_mm']} mm; "
+                        "plan field drainage and postpone spraying."
+                    )
+                elif day["rain_probability"] >= 0.6:
+                    chance = round(day["rain_probability"] * 100)
+                    advice.append(
+                        f"Rain is possible on {day['date']} (up to {chance}% chance); "
+                        "check local conditions before spraying."
+                    )
 
             return {
                 "city": cur.get("name", city_name),
@@ -111,14 +123,34 @@ class WeatherService:
                 date_part = dt_txt.split(" ")[0]
                 if not date_part:
                     continue
-                if date_part not in daily or "12:00:00" in dt_txt:
-                    daily[date_part] = {
+                day = daily.setdefault(
+                    date_part,
+                    {
                         "date": date_part,
-                        "temp_c": round(float(item["main"]["temp"]), 1),
-                        "humidity": int(item["main"]["humidity"]),
-                        "condition": str(item["weather"][0]["description"]).title(),
-                    }
-            return list(daily.values())[:5]
+                        "rain_mm": 0.0,
+                        "rain_probability": 0.0,
+                    },
+                )
+                day["rain_mm"] += float(item.get("rain", {}).get("3h", 0.0))
+                day["rain_probability"] = max(
+                    day["rain_probability"], float(item.get("pop", 0.0))
+                )
+                if "temp_c" not in day or "12:00:00" in dt_txt:
+                    day.update(
+                        {
+                            "temp_c": round(float(item["main"]["temp"]), 1),
+                            "humidity": int(item["main"]["humidity"]),
+                            "condition": str(item["weather"][0]["description"]).title(),
+                        }
+                    )
+            return [
+                {
+                    **day,
+                    "rain_mm": round(day["rain_mm"], 1),
+                    "rain_probability": round(day["rain_probability"], 2),
+                }
+                for day in daily.values()
+            ][:5]
         except Exception:
             return []
 
@@ -150,6 +182,8 @@ class WeatherService:
                     "temp_c": round(temp_c + (idx % 3 - 1) * 1.1, 1),
                     "humidity": max(35, min(90, humidity + (idx % 2) * 6 - 2)),
                     "condition": cond,
+                    "rain_mm": 0.0,
+                    "rain_probability": 0.0,
                 }
             )
 
